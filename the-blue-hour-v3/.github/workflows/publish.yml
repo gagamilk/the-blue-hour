@@ -1,0 +1,75 @@
+name: The Blue Hour / Publish
+on:
+  schedule:
+    - cron: '40 7 * * *'
+      timezone: 'America/Anchorage'
+    - cron: '40 8 * * *'
+      timezone: 'America/Anchorage'
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: 'Deploy archive (free) or generate today (paid API)'
+        type: choice
+        options: [deploy_existing, generate_today]
+        default: deploy_existing
+concurrency:
+  group: blue-hour-publishing
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'workflow_dispatch' || vars.ENABLE_DAILY_PUBLISH == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate publishing engine
+        run: python -m unittest -v tests cloud_tests
+      - name: Generate only when requested
+        if: github.event_name == 'schedule' || inputs.operation == 'generate_today'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5.4-mini' }}
+          BLUE_HOUR_TIMEZONE: America/Anchorage
+        run: python publish.py
+      - name: Rebuild and validate public edition data
+        run: |
+          python publish.py --export
+          python cloud_check.py
+          node --check public/app.js
+          node --check public/editions.js
+      - name: Preserve archive before deployment
+        run: |
+          git add -- data/archive.json public/editions.js
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Publish Blue Hour archive"
+            git push origin HEAD
+          fi
+      - name: Upload only public website files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy The Blue Hour
+        id: deployment
+        uses: actions/deploy-pages@v4

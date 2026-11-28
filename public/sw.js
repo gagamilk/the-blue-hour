@@ -1,8 +1,8 @@
-/* The Blue Hour V5.0 — network-first offline reader. No personal data is cached by this worker. */
+/* The Blue Hour V5.1 — network-first offline reader. No personal data is cached by this worker. */
 'use strict';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = 'bh-offline:' + SCOPE.pathname + ':';
-const CACHE = PREFIX + 'v5.0.0';
+const CACHE = PREFIX + 'v5.1.0';
 const FILES = [
   "./",
   "index.html",
@@ -13,6 +13,8 @@ const FILES = [
   "workspace.js",
   "mobile-app.css",
   "mobile-app.js",
+  "push-config.js",
+  "push.js",
   "manifest.webmanifest",
   "assets/atlas.svg",
   "assets/botanical.svg",
@@ -70,5 +72,31 @@ self.addEventListener('fetch', event => {
       if(saved) { if(request.mode==='navigate'||url.pathname.endsWith('/editions.js')) await notifyOffline(); return saved; }
       return new Response('The Blue Hour is not available offline yet. Open it online first.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
     }
+  })());
+});
+
+// Push payloads never choose an external navigation target.
+self.addEventListener('push', event => {
+  let data={}; try { data=event.data ? event.data.json() : {}; } catch (_) {}
+  const test=data.test===true;
+  const date=typeof data.date==='string' && /^\d{4}-\d{2}-\d{2}$/.test(data.date) ? data.date : '';
+  event.waitUntil(self.registration.showNotification('THE BLUE HOUR', {
+    body:test?'Your test notification has arrived.':'Your morning edition has arrived. A new collection of ideas awaits you.',
+    icon:new URL('assets/app-icon-192.png',SCOPE).href,
+    tag:test?'bh-test':'bh-edition-'+(date||'latest'),
+    data:{date}, renotify:false
+  }));
+});
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  event.waitUntil((async()=>{
+    const home=new URL('./',SCOPE).href;
+    const windows=await self.clients.matchAll({type:'window',includeUncontrolled:true});
+    for (const client of windows) {
+      if(client.url.startsWith(SCOPE.href)) {
+        try { if(client.navigate) await client.navigate(home); await client.focus(); return; } catch (_) {}
+      }
+    }
+    if(self.clients.openWindow) await self.clients.openWindow(home);
   })());
 });

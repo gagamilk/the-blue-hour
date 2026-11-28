@@ -1,0 +1,12 @@
+'use strict';
+const {test}=require('node:test');const assert=require('node:assert/strict');const crypto=require('node:crypto');const {day,edition,publicKey,subscription,deliver}=require('./push.cjs');
+const e=crypto.createECDH('prime256v1');e.generateKeys();const raw=e.getPrivateKey();const privateKey=Buffer.concat([Buffer.alloc(32-raw.length),raw]).toString('base64url');const configuredKey=publicKey(privateKey);
+const subscriptionJSON=JSON.stringify({endpoint:'https://web.push.apple.com/example',keys:{p256dh:configuredKey,auth:Buffer.alloc(16,3).toString('base64url')}});
+function fixture(){let calls=0,claims=0;return {get calls(){return calls;},get claims(){return claims;},args:{date:'2026-11-28',test:false,privateKey,configuredKey,subscriptionJSON,webpush:{setVapidDetails(){},async sendNotification(s,p){calls++;assert.equal(s.endpoint,'https://web.push.apple.com/example');assert.ok(JSON.parse(p).test===false||JSON.parse(p).test===true);}},claimDate(){claims++;return true;}}};}
+test('Alaska local date and current AI edition only',()=>{assert.equal(day(new Date('2026-11-28T05:00:00Z')),'2026-11-27');assert.equal(edition([{id:'2026-11-28',mode:'ai'}],'2026-11-28'),'2026-11-28');assert.equal(edition([{id:'2026-11-28',mode:'demo'}],'2026-11-28'),'');assert.equal(edition([{id:'2026-11-27',mode:'ai'}],'2026-11-28'),'');});
+test('validates endpoint and secret keys',()=>{assert.equal(subscription(subscriptionJSON).keys.p256dh,configuredKey);assert.throws(()=>subscription(subscriptionJSON.replace('web.push.apple.com','127.0.0.1')));});
+test('daily claims before sending',async()=>{const f=fixture();assert.equal(await deliver(f.args),'accepted');assert.equal(f.calls,1);assert.equal(f.claims,1);});
+test('duplicate never sends',async()=>{const f=fixture();f.args.claimDate=()=>false;assert.equal(await deliver(f.args),'duplicate');assert.equal(f.calls,0);});
+test('test sends without daily claim',async()=>{const f=fixture();f.args.test=true;f.args.date='';assert.equal(await deliver(f.args),'accepted');assert.equal(f.calls,1);assert.equal(f.claims,0);});
+test('mismatched keys block before claim',async()=>{const f=fixture();f.args.configuredKey='wrong';await assert.rejects(deliver(f.args),/mismatch/);assert.equal(f.claims,0);});
+test('provider errors sanitized',async()=>{const f=fixture();f.args.webpush.sendNotification=async()=>{throw Object.assign(Error('SECRET endpoint'),{statusCode:410});};await assert.rejects(deliver(f.args),e=>e.message.includes('410')&&!e.message.includes('SECRET'));assert.equal(f.claims,1);});

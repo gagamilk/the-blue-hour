@@ -28,7 +28,7 @@ def check(archive=ARCHIVE, public=PUBLIC):
     assert js.startswith(prefix) and json.loads(js[len(prefix):].strip().removesuffix(';'))==issues, 'Browser export differs from archive'
     for path in public.rglob('*'):
         assert not path.is_symlink(), 'Symlink in public directory'
-        if path.is_file(): assert path.suffix in ('.html','.css','.js','.svg'), 'Unexpected public file'
+        if path.is_file(): assert path.suffix in ('.html','.css','.js','.svg','.png','.webmanifest'), 'Unexpected public file'
     return len(issues)
 
 if __name__=='__main__': print(f'Validated {check()} editions for cloud deployment.')

@@ -1,5 +1,280 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "Blue Hour Edition \u2014 2026-11-28",
+    "dek": "A grid-first issue for late shifts, cold air, and better judgment: control before drama, structure before flourish.",
+    "palette": [
+      "#0B1F3A",
+      "#102A4C",
+      "#3D5A80",
+      "#6E7F99",
+      "#E6EEF7"
+    ],
+    "colorName": "Cobalt Midnight Grid",
+    "word": "phronesis",
+    "wordMeaning": "Practical wisdom: the judgment to choose well when rules are incomplete and conditions keep changing.",
+    "closing": "The cleanest move is usually the least theatrical one: make the system sturdy, then let the work breathe inside it.",
+    "challenge": [
+      "Build one layout on a strict grid, then break exactly one rule on purpose.",
+      "Make a 10-second After Effects test using a grayscale map and a blend mode you do not usually reach for.",
+      "Name one cold-exposure hazard on your next shift and move it higher up the control hierarchy in your planning.",
+      "Listen to the featured song once for pace, once for texture, and note which pass changes your edit decisions."
+    ],
+    "moon": {
+      "phase": "Waning Gibbous",
+      "theme": "Afterglow and consolidation",
+      "note": "NASA\u2019s November 2026 skywatching notes place the full Moon on November 24, and date-specific sky data show a waning gibbous Moon on November 28; symbolically, it suits review, trimming, and steadying rather than launching."
+    },
+    "id": "2026-11-28",
+    "number": "004",
+    "date": "Saturday, November 28, 2026",
+    "shortDate": "28 NOV 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "Homie Don\u2019t Shake",
+      "artist": "Fcukers",
+      "note": "Late-night, slightly feral edit energy; a good fit for the last stretch of a gym session or a blue-lit timeline pass.",
+      "url": "https://music.apple.com/us/album/baggy%24%24-ep/1748112113?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Design",
+        "title": "Swiss structure, one intentional fracture",
+        "summary": "Wim Crouwel\u2019s legacy is a reminder that restraint can be an active design choice, not a lack of imagination.",
+        "paragraphs": [
+          "Cooper Hewitt\u2019s remembrance of Wim Crouwel points to the Swiss/International Typographic Style as grid-based, disciplined, and pared down. That matters because the style does not treat structure as a cage; it treats structure as the condition that makes clarity possible. [S1]",
+          "A usable principle falls out of that history: build the page on a strict grid, then let one element break it on purpose. The break reads as emphasis because the system around it is already coherent. In editorial work, that single violation can carry the emotional weight that an entire messy layout cannot. [S1]"
+        ],
+        "takeaway": "First make the order legible; then spend your disruption where it will be felt.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Remembering Wim Crouwel (1928\u20132019) | Cooper Hewitt, Smithsonian Design Museum",
+            "https://www.cooperhewitt.org/2019/09/20/remembering-wim-crouwel-1928-2019/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "After Effects",
+        "title": "Hazard-control compositing",
+        "summary": "Use blend modes and a displacement map as a controlled distortion workflow, not a random glitch recipe.",
+        "paragraphs": [
+          "Adobe\u2019s documentation explains that blending modes change how layers interact, while compositing tools such as displacement rely on luminance relationships to shape the image. That makes them useful for a controlled, legible kind of damage: the texture can look rough without becoming unreadable. [S2]",
+          "A practical test: place a grayscale precomp or solid as the map layer, then pair it with a blend mode like Multiply or Screen on the visible layer. Adjust the map\u2019s contrast first, then tune opacity. The exercise is to make the distortion feel intentional, as if the image had been engineered under pressure rather than accidentally corrupted. [S2]",
+          "If you want the result to stay usable in an edit, keep a clean version of the shot underneath and compare the two as you work. That way, the effect behaves like a control measure: it changes exposure and visibility without destroying the underlying structure. [S2]"
+        ],
+        "takeaway": "Treat distortion like a controlled condition, not an aesthetic accident.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Use blending modes and layer styles in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/work-with-layers/work-with-layer-blending-modes/blending-modes-layer-styles.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Listening",
+        "title": "Three doors for a blue-lit night",
+        "summary": "One current track, then three nearby discoveries that sit well with nocturnal, high-contrast listening.",
+        "paragraphs": [
+          "The featured cut is Fcukers\u2019 \u201cHomie Don\u2019t Shake,\u201d which Apple Music frames as late-night, even-later-morning music with an indie-sleaze edge. That description makes it especially useful for gym momentum, edit-room pacing, or the ride home after a long shift. [S3]",
+          "Nearby door one: The Mar\u00edas, especially \u201cNo One Noticed,\u201d for a softer but still nocturnal lane. Apple Music\u2019s artist page places them in the moody, atmospheric space that suits blue-hour listening without flattening into background music. [S4]",
+          "Nearby door two: Ethel Cain\u2019s \u201cAmerican Teenager,\u201d a track that sits inside a larger cinematic and haunted world. It\u2019s a good counterweight when you want something more expansive than pure pulse\u2014less chase scene, more slow burn. [S5]"
+        ],
+        "takeaway": "Use one song for energy, one for atmosphere, one for scale.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eBaggy$$ - EP - Album by Fcukers - Apple Music",
+            "https://music.apple.com/us/album/baggy%24%24-ep/1748112113?utm_source=openai"
+          ],
+          [
+            "\u200eThe Mar\u00edas - Apple Music",
+            "https://music.apple.com/us/artist/the-mar%C3%ADas/1244878938?utm_source=openai"
+          ],
+          [
+            "\u200eEthel Cain - Apple Music",
+            "https://music.apple.com/us/artist/ethel-cain/1474427879?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Subculture",
+        "title": "Vaporwave as provenance, not just vibe",
+        "summary": "Vaporwave is better understood as an internet-born scene with a traceable lineage than as a vague aesthetic label.",
+        "paragraphs": [
+          "A Virginia dissertation on vaporwave describes it as an early-2010s internet genre and subculture tied to nostalgia for 1980s and 1990s corporate media, obsolete consumer technology, and distributed online circulation. That provenance matters: it shows how a style can emerge from platforms, file-sharing habits, and shared irony rather than from a single creator or brand. [S6]",
+          "That history is why vaporwave still feels structurally interesting. It links sound, image, metadata, and memory into one loop, which makes it a useful reference point for anyone working in motion or editorial design: the artifact is the message, but so is the method of circulation. [S6]"
+        ],
+        "takeaway": "Treat the scene as an archive of distribution, not only an image filter.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Vaporwave Is Dead: Sound, Community, and Metadata in Internet Music Genres",
+            "https://libraetd.lib.virginia.edu/public_view/q811kk637?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Comics",
+        "title": "Silver Surfer, stripped to scale and sacrifice",
+        "summary": "Marvel\u2019s official reading lists make Silver Surfer a stronger fit here than a noir mirror-piece: cosmic distance, moral cost, and the problem of serving something larger than yourself.",
+        "paragraphs": [
+          "Marvel\u2019s reading materials describe Silver Surfer as Galactus\u2019s enigmatic herald, which gives the character a built-in tension between service and autonomy. That role makes him useful for thinking about leadership under asymmetrical power: what does it mean to carry a message from a force you do not control? [S7]",
+          "Marvel\u2019s *Silver Surfer: Black* reading list frames the series as a psychedelic story about restoring the Power Cosmic. The appeal is not just spectacle; it is the emotional distance required to keep acting ethically when the scale of the problem dwarfs any personal heroics. [S8]"
+        ],
+        "takeaway": "The Surfer\u2019s best stories ask whether duty can survive cosmic pressure.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ],
+          [
+            "Silver Surfer: Black | Series Spotlight | Marvel Comic Reading List",
+            "https://www.marvel.com/comics/guides/1683/silver-surfer-black?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Virtue ethics",
+        "title": "What good leadership looks like when the checklist fails",
+        "summary": "Virtue ethics is useful precisely where procedure ends and judgment begins.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy treats virtue, character, flourishing, and practical wisdom as core to virtue ethics. That makes it especially relevant to real leadership: not every situation can be solved by rule-following, because some situations demand judgment about what matters most and in what order. [S9]",
+          "For a reader who leads crews, edits, or builds under pressure, the philosophical question becomes practical fast: if the right action depends on phronesis, what does good leadership look like when no checklist survives weather, fatigue, or schedule conflict? The answer is not charisma. It is the capacity to see which duty is real, which risk is primary, and which shortcut is actually negligence. [S9]"
+        ],
+        "takeaway": "Character is not decoration around action; it is what makes action trustworthy.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Discipline",
+        "title": "Become the person who improves the system",
+        "summary": "Becoming is less about self-optimization theater than about judgment under constraint.",
+        "paragraphs": [
+          "A grounded version of \u201cbecoming\u201d starts with a refusal to perform competence. Instead, you learn to notice what the situation actually needs, then build the habit of meeting it without drama. That is virtue ethics in practice: character develops through repeated choices that sharpen judgment, not through a fantasy of perfect control. [S9]",
+          "OSHA\u2019s hazard-prevention guidance emphasizes involving workers in control decisions and using layered measures rather than one heroic fix. That maps cleanly onto leadership: real improvement is usually coordination, iteration, and follow-through, not a single impressive intervention. [S10]"
+        ],
+        "takeaway": "Growth is the ability to choose well under constraint, then help others do the same.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Field Notes",
+        "title": "Cold weather is a planning problem",
+        "summary": "OSHA does not have a specific cold-environment standard, but it does expect employers to protect workers from recognized cold hazards under the General Duty Clause; hierarchy of controls still applies.",
+        "paragraphs": [
+          "OSHA\u2019s winter weather guidance says there is no specific cold-environment standard, yet employers still have a duty to protect workers from recognized hazards. OSHA also recommends the hierarchy of controls, which means cold exposure should be addressed first through elimination or substitution where possible, then engineering controls, then administrative controls, and only then PPE. [S11][S10]",
+          "For Arctic work, the practical move is to plan exposure instead of reacting to it. That means identifying where the risk lives\u2014access, duration, shelter, recovery\u2014and designing the job so the crew is not depending on endurance as the primary control. PPE matters, but OSHA\u2019s framework keeps it in the right place: as a backstop, not the whole solution. [S10][S11]",
+          "The leadership part is equally plain. If the control plan only works when everyone feels sharp, warm, and lucky, it is not a control plan. It is wishful thinking with paperwork around it. The better question is whether the job still holds when cold, delay, and fatigue all show up together. [S10][S11]"
+        ],
+        "takeaway": "Cold stress is managed by design, not by grit.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Winter Weather - Preparedness | Occupational Safety and Health Administration",
+            "https://www.osha.gov/winter-weather%2Fpreparedness?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Use the hierarchy of controls in planning reviews for cold exposure: start with ways to remove or reduce exposure time and distance, then check shelter, sequencing, and recovery breaks before leaning on PPE alone. Keep the discussion at the hazard level, not the task-instruction level."
+          ],
+          [
+            "Question for the crew",
+            "Which part of today\u2019s cold-exposure plan is most likely to fail first: access, duration, shelter, or recovery?"
+          ],
+          [
+            "Leadership lens",
+            "A good HSE lead makes the safer choice easier to execute and harder to ignore."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "Skywatch",
+        "title": "Waning gibbous, with two quick lunar meetings",
+        "summary": "Astronomical data place the Moon in waning gibbous phase on 2026-11-28, with nearby lunar contacts that suit a reflective, consolidating mood.",
+        "paragraphs": [
+          "NASA\u2019s November 2026 skywatching notes place the full Moon on November 24, and date-specific sky data show November 28 as a waning gibbous Moon. Symbolically, that is a useful phase for review, trimming, and making decisions with less noise than a fresh cycle would bring. [S12][S13]",
+          "NASA\u2019s SKYCAL also lists Moon-Jupiter on November 27, Moon-Beehive early on November 28, and Moon-Regulus later that same day. If you read astrology as symbolic reflection rather than prediction, that cluster suggests breadth, relation, and a clean line of sight after the emotional peak has passed. [S13]",
+          "For a Cancer sun, Scorpio moon, Cancer rising reading, the mood is simple: water-sign sensitivity without sentimentality. The invitation is to notice what still has weight after the emotional weather moves through, then keep what is genuinely useful. [S12][S13]"
+        ],
+        "takeaway": "Use the waning phase to consolidate what actually holds.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "What's Up: November 2026 Skywatching Tips from NASA - NASA Science",
+            "https://science.nasa.gov/solar-system/skywatching/whats-up-november-2026-skywatching-tips-from-nasa/"
+          ],
+          [
+            "NASA - SKYCAL - Sky Events Calendar",
+            "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "Rabbit hole",
+        "title": "Vaporwave\u2019s weirdly durable afterlife",
+        "summary": "The best rabbit hole for this date is not a trend cycle but vaporwave\u2019s origin story: a genre built from nostalgia, obsolescence, and internet circulation.",
+        "paragraphs": [
+          "The value of vaporwave as a deep dive is that it refuses to stay in one lane. It is music, interface critique, design language, and online folklore all at once, which is why it keeps reappearing even after its peak cultural moment has passed. The dissertation source frames that history through distribution networks and retro media sampling, not through a single aesthetic slogan. [S6]",
+          "That makes vaporwave a strong companion to a blue-hour journal because it asks what happens when memory becomes a system. The visuals look effortless, but the scene depends on metadata, repetition, and a collective willingness to treat the obsolete as emotionally legible. [S6]",
+          "If you want a useful takeaway, it is this: the internet rarely kills a form outright; it metabolizes it, remixes it, and redistributes the residue. That is a better model for cultural endurance than hype ever is. [S6]"
+        ],
+        "takeaway": "Follow the residue: that is where subcultures reveal how they were made.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Vaporwave Is Dead: Sound, Community, and Metadata in Internet Music Genres",
+            "https://libraetd.lib.virginia.edu/public_view/q811kk637?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Liminal Blue, Built for a Cold Front",
     "dek": "A cobalt edition on empty spaces, better controls, nocturnal characters, and the work of keeping judgment ahead of heroics.",
     "palette": [

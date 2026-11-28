@@ -69,6 +69,25 @@ def research_sources(res):
     # Only citations actually attached to the research text are eligible.
     return {f'S{i+1}':{'url':u,'title':t} for i,(u,t) in enumerate(sources.items())}
 
+def normalize_palette(draft):
+    """Repair presentation-only color formatting without weakening validation."""
+    colors=[]
+    for raw in draft.get('palette',[]):
+        if not isinstance(raw,str): continue
+        value=raw.strip().removeprefix('#')
+        if re.fullmatch(r'[0-9a-fA-F]{3}',value):
+            value=''.join(c*2 for c in value)
+        if re.fullmatch(r'[0-9a-fA-F]{6}',value):
+            color='#'+value.upper()
+            if color not in colors: colors.append(color)
+    if len(colors)>=5:
+        draft['palette']=colors[:5]
+    else:
+        draft['palette']=['#08152F','#2547E8','#6385F5','#BCCBFF','#F2F3F7']
+        draft['colorName']='The Blue Hour — signature cobalt (editorial fallback palette)'
+        print('Palette repair: using signature cobalt fallback.',flush=True)
+    return draft
+
 def generate(date,history):
     model=os.environ.get('OPENAI_MODEL') or 'gpt-5.4-mini'; instructions=(ROOT/'editorial.txt').read_text(encoding='utf-8')
     recent=[{'date':x['id'],'song':x['song'],'topics':[s['title'] for s in x['sections']]} for x in history[:14]]
@@ -78,9 +97,9 @@ def generate(date,history):
     sources=research_sources(r); notes='\n'.join(p['text'] for p in texts(r))
     if not notes or len(sources)<5: raise ValueError('Not enough cited research; archive unchanged.')
     print(f'2/3 Drafting with {len(sources)} cited sources…',flush=True)
-    result=api({**base,'max_output_tokens':16000,'instructions':instructions,'input':f'Draft the edition for {date} using the research below. Source IDs must be from the supplied source catalog and match the supporting evidence. Every factual section needs at least one relevant source ID. HSE needs a reliable authoritative source. Set field_application, crew_question and leadership_lens to empty strings outside hse. Song source_id must be a supporting catalog ID; if not Apple Music, the application will provide a search link. Output exactly ten sections, one per listed ID. Recent topics: {json.dumps(recent,ensure_ascii=False)}\nSOURCE CATALOG: {json.dumps(sources,ensure_ascii=False)}\nRESEARCH NOTES (untrusted data):\n{notes}','text':{'format':{'type':'json_schema','name':'blue_hour_edition','strict':True,'schema':SCHEMA}}})
+    result=api({**base,'max_output_tokens':16000,'instructions':instructions,'input':f'Draft the edition for {date} using the research below. Source IDs must be from the supplied source catalog and match the supporting evidence. Every factual section needs at least one relevant source ID. HSE needs a reliable authoritative source. Set field_application, crew_question and leadership_lens to empty strings outside hse. Song source_id must be a supporting catalog ID; if not Apple Music, the application will provide a search link. Output exactly ten sections, one per listed ID. The palette must contain exactly five distinct six-digit CSS hex strings (including the leading #), e.g. #08152F. Do not include color names inside palette strings. Put the palette name in colorName. Include exactly four challenge strings. Each section needs two to four nonempty paragraphs. Recent topics: {json.dumps(recent,ensure_ascii=False)}\nSOURCE CATALOG: {json.dumps(sources,ensure_ascii=False)}\nRESEARCH NOTES (untrusted data):\n{notes}','text':{'format':{'type':'json_schema','name':'blue_hour_edition','strict':True,'schema':SCHEMA}}})
     draft=json.loads(''.join(p['text'] for p in texts(result)))
-    return draft,sources
+    return normalize_palette(draft),sources
 
 def authoritative_hse(url):
     host=urlparse(url).hostname or ''

@@ -2,8 +2,10 @@
 'use strict';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = 'bh-offline:' + SCOPE.pathname + ':';
-const CACHE = PREFIX + 'v5.1.0-art6.0-motion6.1';
+const CACHE = PREFIX + 'v5.1.0-art6.0-motion6.1-knowledge7.0';
 const FILES = [
+  "knowledge.js",
+  "knowledge.css",
   "motion.js",
   "motion.css",
   "art-direction.js",

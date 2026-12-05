@@ -1,5 +1,313 @@
 [
   {
+    "title": "Blue Hour Edition — 2026-12-05",
+    "dek": "A cobalt-mood field guide for the late shift: grid discipline, mask logic, nocturnal music, and a sky that is thinning toward new moon.",
+    "palette": [
+      "#08152F",
+      "#123B73",
+      "#2A68B8",
+      "#6EA8FF",
+      "#D9E6FF"
+    ],
+    "colorName": "Cobalt Midnight",
+    "word": "phronesis",
+    "wordMeaning": "Practical wisdom: the ability to see what matters in a situation, not just recite a rule after the fact.",
+    "closing": "Keep the structure visible long enough for judgment to work. Then move with it.",
+    "challenge": [
+      "Map one exposure on your worksite to the hierarchy of controls before the shift starts.",
+      "Build a short After Effects test using a mask and text-on-path workflow.",
+      "Queue one soft catalog track and one sharper contrast track for the same session.",
+      "Spend five minutes with the 2026-12-05 sky window: waning crescent, Venus near dawn, Mars and Jupiter before dawn."
+    ],
+    "moon": {
+      "phase": "Waning crescent",
+      "theme": "Thinning light, quieter judgment, fewer unnecessary moves.",
+      "note": "USNO’s phase timing places 2026-12-05 between third quarter and new moon; timeanddate also describes this date as a waning-crescent window, with a Moon-Venus close approach noted for Dec. 5–6."
+    },
+    "id": "2026-12-05",
+    "number": "010",
+    "date": "Saturday, December 5, 2026",
+    "shortDate": "05 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 7,
+    "song": {
+      "name": "Time Machine",
+      "artist": "Cuco",
+      "note": "A late-night drift track with nostalgic pull and enough motion to keep edit flow and gym momentum alive without turning sentimental. Catalog pick, not a new-release chase.",
+      "url": "https://music.apple.com/us/song/1620992696?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Frame before flourish.",
+        "title": "Müller-Brockmann still teaches the frame to think",
+        "summary": "Josef Müller-Brockmann remains the cleanest argument for grid discipline: structure first, expression second, and then only the right kind of fracture.",
+        "paragraphs": [
+          "MoMA identifies Müller-Brockmann as a Swiss designer whose posters helped define a rigorous modern visual language. The value now is not nostalgia; it is his method’s durability across print, interface, and motion systems.",
+          "The usable principle is simple: treat the grid as an aid, not a guarantee. Let it organize tension, make relationships legible, and earn the right to break it only after the structure is already clear.",
+          "For a restless studio mind, that means fewer decorative gestures and more intentional spacing. If the frame can hold the thought, the thought can get sharper."
+        ],
+        "takeaway": "Use the grid to reveal hierarchy, then break it deliberately—not as a shortcut, but as a decision.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Josef Müller-Brockmann | MoMA",
+            "https://www.moma.org/artists/4154-josef-muller-brockmann?utm_source=openai"
+          ],
+          [
+            "“The grid system is an aid, not a guarantee. It permits a number of possible uses and each designer can look for a solution appropriate to his personal style. But one must learn how to use the grid; it is an art that requires practice.”",
+            "https://www.uc.edu/content/dam/uc/cetl/docs/Type%20on%20a%20Grid%20Lecture.pdf?utm_source=openai#page=2"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "The cleanest trick is usually the most documented one.",
+        "title": "A mask-and-type drill that behaves",
+        "summary": "Adobe’s own After Effects docs support a practical drill: isolate with masks, then make text follow a path so the motion has a visible reason.",
+        "paragraphs": [
+          "Start with a text layer and a mask path. Adobe documents masks for isolating visible areas and text layers that follow a mask path through Path Options, so the workflow is not a hack; it is a canonical tool path.",
+          "Exercise: draw a simple curved mask, place a phrase on it, and animate position or tracking lightly rather than forcing the path to do all the work. Keep the movement small enough that the legibility survives.",
+          "If you want a second layer of discipline, use the same comp to test one reveal and one hide. The point is not spectacle; it is to make timing, containment, and readability cooperate."
+        ],
+        "takeaway": "A good motion test should show you where the eye gets lost before you send anything to a client.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Create masks",
+            "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/work-with-masks/create-masks.html?utm_source=openai"
+          ],
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Adobe Learn - Learn After Effects - Create Motion Graphics templates",
+            "https://www.adobe.com/learn/after-effects/web/create-motion-graphics?ntd=1&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night fuel, not algorithmic fog.",
+        "title": "One track, three compatible shadows",
+        "summary": "Cuco’s “Time Machine” anchors the night, while Lana Del Rey, Rauw Alejandro, and Miley Cyrus offer adjacent catalog lanes with different temperatures.",
+        "paragraphs": [
+          "Primary pick: Cuco’s “Time Machine” from *Fantasy Gateway*—a catalog song with a reflective edge that still moves. It works for edit flow, cooldown walks, and the hour when the room gets blue and quiet.",
+          "For nearby doors, Lana Del Rey’s catalog gives you the long-shadow late-night register; Rauw Alejandro’s “2/Catorce” shifts the energy warmer and more kinetic; Miley Cyrus’s catalog is the brighter, more forward-facing counterweight when the session needs lift.",
+          "Nothing here depends on novelty. These are catalog pulls, not release-chase placeholders, and they map well to the tastes of listeners who already move between nocturnal pop, left-field alt, and gym-ready momentum."
+        ],
+        "takeaway": "Build your session around temperature shifts, not just BPM.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "‎Time Machine - Song by Cuco - Apple Music",
+            "https://music.apple.com/us/song/1620992696?utm_source=openai"
+          ],
+          [
+            "‎Lana Del Rey - Apple Music",
+            "https://music.apple.com/us/artist/lana-del-rey/464296584?utm_source=openai"
+          ],
+          [
+            "‎2/Catorce - Single - Album by Rauw Alejandro & Mr. Naisgai - Apple Music",
+            "https://music.apple.com/us/album/2-catorce-single/1553555698?utm_source=openai"
+          ],
+          [
+            "‎Miley Cyrus - Apple Music",
+            "https://music.apple.com/us/artist/miley-cyrus/137057909?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Old interfaces never really die; they become a dialect.",
+        "title": "The old-web afterlife as a style language",
+        "summary": "The safest provenance-backed lane here is old-web / Geocities-style nostalgia: a subculture of bright layouts, loud individuality, and interface memory rather than polished minimalism.",
+        "paragraphs": [
+          "This is less a meme than a survival pattern. The appeal is in visible authorship: clashing backgrounds, animated badges, layout improvisation, and the feeling that a page was made by a person, not a platform.",
+          "For a design reader, the interesting part is how that language keeps returning whenever people get tired of smooth defaults. The web remembers its amateur era as a permission structure: make the page feel lived in.",
+          "That makes old-web nostalgia useful even when you do not want the full visual chaos. Borrow the clarity of personal curation; leave the clutter behind unless it is doing actual expressive work."
+        ],
+        "takeaway": "The subculture lesson is not “make it messy,” but “let the interface keep a trace of the maker.”",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "“The grid system is an aid, not a guarantee. It permits a number of possible uses and each designer can look for a solution appropriate to his personal style. But one must learn how to use the grid; it is an art that requires practice.”",
+            "https://www.uc.edu/content/dam/uc/cetl/docs/Type%20on%20a%20Grid%20Lecture.pdf?utm_source=openai#page=2"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visibility is a cost, not just a power.",
+        "title": "Daredevil and the strain of seeing too much",
+        "summary": "Marvel’s official series catalog keeps Daredevil active enough to make him a strong lens for perception, compensation, and pressure under constant exposure.",
+        "paragraphs": [
+          "Daredevil is a character built around strain: heightened perception, bodily vulnerability, and the problem of acting well when the world won’t stop arriving all at once. Marvel’s catalog confirms the character’s long publication life and current series presence.",
+          "That makes him useful for a visual-analysis read. His stories repeatedly turn the problem of attention into a moral one: what do you notice, what do you ignore, and what does compensation cost when the stakes stay high?",
+          "There’s no rumor needed here. The official catalog is enough to support a clean, present-tense reading of Daredevil as a figure of visibility pressure rather than mere superhero grit."
+        ],
+        "takeaway": "Daredevil works because the strain is never just physical; it is perceptual and ethical too.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "All Series | Marvel Comics",
+            "https://share.marvel.com/comics/series?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "The better question is almost never “what rule applies?”",
+        "title": "Virtue ethics asks who notices in time",
+        "summary": "Virtue ethics centers character, practical wisdom, and flourishing; the point is not rule-following with a nicer tone, but reliable judgment in context.",
+        "paragraphs": [
+          "The Stanford Encyclopedia frames virtue ethics around virtue, practical wisdom, and eudaimonia. That matters because the theory is not just about choosing the correct rule; it is about becoming the kind of person who sees what the situation actually requires.",
+          "The harder question is also the better one: what kind of person can notice the morally relevant feature in time, not just explain it afterward? That is where practical wisdom lives—inside timing, attention, and judgment.",
+          "For a creatively ambitious reader, this is useful beyond ethics class. It suggests that taste, leadership, and prevention all depend on the same skill: recognizing the right thing before the moment passes."
+        ],
+        "takeaway": "Virtue is not performance; it is dependable perception under pressure.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Decisiveness is not speed; it is preparation that already happened.",
+        "title": "Write the control decision before the heroics",
+        "summary": "A grounded leadership challenge: decide the control before you rely on improvisation, and check whether the fix actually worked.",
+        "paragraphs": [
+          "OSHA’s hazard-prevention guidance emphasizes planning, worker involvement, and reviewing controls for effectiveness. NIOSH’s hierarchy of controls places elimination and engineering ahead of administrative controls and PPE, which is the order worth remembering when conditions get messy.",
+          "The habit to build is small but serious: before the work starts, name the exposure, name the strongest control you can actually use, and then verify that the plan changed something real. That is leadership without theater.",
+          "In practice, this is the difference between sounding prepared and being prepared. It also keeps the team from inheriting a problem disguised as momentum."
+        ],
+        "takeaway": "Good leadership decides what to control before it asks anyone to be brave.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Cold is a planning problem first.",
+        "title": "North-Slope thinking: plan the exposure",
+        "summary": "OSHA and NIOSH both point toward the same discipline: recognize cold stress as a real hazard, then control exposure with the strongest measures available.",
+        "paragraphs": [
+          "OSHA notes that there is no specific cold-environment standard, but employers still have a duty to protect workers from recognized cold-stress hazards. OSHA also emphasizes weather monitoring, communication, wind chill awareness, and the ability to stop work or evacuate when conditions demand it.",
+          "NIOSH’s hierarchy of controls is the right organizing tool here: eliminate exposure when you can, engineer around it when you can’t, and then use administrative controls and PPE in support of that plan. That ordering matters because PPE is not the first line; it is the last one.",
+          "For Arctic work, the practical application is to plan exposure around weather and task timing first, not after the fact. If a plan depends on willpower to outrun temperature, wind, or visibility, it is not a control plan yet."
+        ],
+        "takeaway": "On the North Slope, the safest exposure is the one you engineered out before anyone feels tough enough to ignore it.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Winter Weather - Cold Stress | Occupational Safety and Health Administration",
+            "https://www.osha.gov/winter-weather%2Fcold-stress?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Before the shift, identify one exposure that can be eliminated, one that can be engineered down, and one that will still require administrative controls or PPE. Use the hierarchy of controls as the order of discussion, not as a slogan."
+          ],
+          [
+            "Question for the crew",
+            "What exposure can we eliminate, what can we engineer out, and what are we only managing with layers and willpower?"
+          ],
+          [
+            "Leadership lens",
+            "The job is not to look decisive; it is to choose the strongest workable control early and verify that it actually reduces risk."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "The sky is thinning, and the room feels it.",
+        "title": "Waning crescent with a Venus close approach",
+        "summary": "December 5, 2026 sits between third quarter and new moon, with a visible waning-crescent window and a Moon-Venus close approach around the same date.",
+        "paragraphs": [
+          "USNO’s phase timing places the Moon between third quarter on December 1 and new moon on December 8, which makes December 5 a waning-crescent night. Timeanddate’s December 2026 coverage matches that read.",
+          "The visible-planets data for December 5 shows Venus, Mars, Jupiter, and Saturn available at different hours from the Northern Hemisphere, with Venus prominent in the pre-dawn/morning stretch and Mars and Jupiter up before dawn.",
+          "Astrologically, you can treat Cancer sun, Scorpio moon, Cancer rising as a symbolic mood stack: protective, private, water-sign intense. That is interpretive language, not science, and it works best when used as reflection rather than prediction."
+        ],
+        "takeaway": "A waning crescent invites quieter choices: fewer declarations, more careful attention.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=p&nump=4&submit=Get+Data&utm_source=openai"
+          ],
+          [
+            "Night Sky Tonight: Visible Planets in Change",
+            "https://www.timeanddate.com/astronomy/night/%4010408964?utm_source=openai"
+          ],
+          [
+            "The Moon in December 2026",
+            "https://www.timeanddate.com/news/astronomy/moon-december-2026?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole with structure, not just depth.",
+        "title": "Müller-Brockmann’s grid as a control surface",
+        "summary": "The deep rabbit hole is the grid itself: a system that turns visual chaos into something legible enough to think inside.",
+        "paragraphs": [
+          "Müller-Brockmann’s grid practice is more than a retro design look. MoMA’s collection context and the classic grid reference together show why the method survived: it makes structure visible before style starts improvising.",
+          "That same logic travels well. In motion, it keeps timing intelligible. In editorial work, it prevents decorative drift. In HSE, it rhymes with the hierarchy of controls: visible structure before heroic improvisation.",
+          "The reason this matters now is that most creative systems are overloaded with options and under-fed with discipline. A grid is not a cage; it is a way to keep the frame honest long enough for better judgment to happen."
+        ],
+        "takeaway": "A strong system does not remove freedom; it makes freedom usable.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Josef Müller-Brockmann | MoMA",
+            "https://www.moma.org/artists/4154-josef-muller-brockmann?utm_source=openai"
+          ],
+          [
+            "“The grid system is an aid, not a guarantee. It permits a number of possible uses and each designer can look for a solution appropriate to his personal style. But one must learn how to use the grid; it is an art that requires practice.”",
+            "https://www.uc.edu/content/dam/uc/cetl/docs/Type%20on%20a%20Grid%20Lecture.pdf?utm_source=openai#page=2"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "The Grid Before the Weather",
     "dek": "A cobalt edition for the first dark week of December: structure first, weak signals early, and no romance about cold that can be planned around.",
     "palette": [

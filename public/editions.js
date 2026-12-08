@@ -1,5 +1,309 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "Threshold Work",
+    "dek": "A cobalt edition for the last blue hour before the week turns: grid discipline, motion blur, nocturnal listening, and the habit of noticing before the weather or the workflow starts speaking for you.",
+    "palette": [
+      "#08152F",
+      "#123A63",
+      "#1D5D9B",
+      "#5C7FA8",
+      "#DCE7F3"
+    ],
+    "colorName": "Cobalt Midnight",
+    "word": "phronesis",
+    "wordMeaning": "practical wisdom; the judgment to choose well in the moment, not just to know the rule",
+    "closing": "Structure is not the opposite of feeling; it is how feeling stays usable under pressure.",
+    "challenge": [
+      "Build one page or frame with a strict grid and do not break it unless the content forces you to.",
+      "In After Effects, make a short text move with motion blur on, then compare it to the same move with frame blending.",
+      "Rewrite one safety note from PPE-first language to hierarchy-first language.",
+      "Spend one minute sketching the Moon as a waning crescent and write down what threshold work looks like tomorrow."
+    ],
+    "moon": {
+      "phase": "Waning Crescent",
+      "theme": "Thresholds",
+      "note": "For 2026-12-07 in the USNO data set, the Moon is a waning crescent at about 2% illumination; the closest primary phase is the New Moon on 2026-12-08 local context, with the annual phase table placing it at 2026-12-09 00:52 UT. Planetary transits were not available in the research set, so they are left unclaimed here rather than guessed."
+    },
+    "id": "2026-12-07",
+    "number": "012",
+    "date": "Monday, December 7, 2026",
+    "shortDate": "07 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "Video Games",
+      "artist": "Lana Del Rey",
+      "note": "A catalog drift track with a slow-glow pull: good for late edits, gym cooldowns, and the kind of night where momentum has to stay elegant rather than loud.",
+      "url": "https://music.apple.com/us/artist/lana-del-rey/464296584?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "The frame can be a decision system.",
+        "title": "M\u00fcller-Brockmann Still Teaches the Frame to Think",
+        "summary": "Josef M\u00fcller-Brockmann remains a durable anchor for structure-first editorial design. The useful idea is not nostalgia for Swiss style; it is the grid as a way to decide what matters before decoration starts negotiating.",
+        "paragraphs": [
+          "MoMA\u2019s collection framing makes M\u00fcller-Brockmann a safe evergreen reference for a design language built on order, restraint, and legibility. That matters because the grid is not only a layout device; it is a method for reducing indecision when the page, poster, or timeline has too many voices at once. [S1]",
+          "For this edition, the usable principle is simple: let alignment carry meaning. If the type wants to shout, slow it down; if the image wants to drift, give it a disciplined boundary. A good grid does not flatten expression. It keeps expression from becoming noise. [S1]",
+          "That principle travels well into motion and editorial systems: when the structure is clear, small deviations become expressive instead of accidental. You can feel the difference between a page that is merely styled and one that has been argued into balance. [S1]"
+        ],
+        "takeaway": "Use the grid as a judgment tool, not just a decorative scaffold.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Josef M\u00fcller-Brockmann | MoMA",
+            "https://production-gcp.moma.org/artists/4154-josef-muller-brockmann?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Motion blur is a control surface, not a polish pass.",
+        "title": "A Clean After Effects Drill for Moving Type",
+        "summary": "Adobe\u2019s own guidance treats motion blur as the tool that keeps movement from looking strobe-like, and its reference manual separates frame blending and Pixel Motion Blur as distinct options. That makes this a practical, official drill rather than a style trick.",
+        "paragraphs": [
+          "Start with a short type move: two keyframes, modest distance, and a clean easing curve. Turn on motion blur for the layer and the comp, then preview the same move without it. Adobe\u2019s learning material is explicit that motion blur helps animated movement read as smoother and more fluid. [S2]",
+          "For a second pass, test frame blending or Pixel Motion Blur on footage that actually needs it, especially if frame-rate differences are part of the problem. The point is to learn what each tool solves, not to stack every smoothing feature on top of every clip. Adobe separates these tools for a reason. [S3]",
+          "Exercise: animate one word entering frame over 12\u201316 frames, once with sharp edges and once with motion blur enabled. Compare legibility at rest and during movement. If the blur starts to feel like a smudge, the easing or distance is probably wrong before the blur is. [S2][S3]"
+        ],
+        "takeaway": "Let motion blur disguise movement, not rescue bad timing.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Adobe Learn - Learn After Effects - Create fluid text animations using motion blur and easing",
+            "https://www.adobe.com/learn/after-effects/web/create-fluid-text-animations?utm_source=openai"
+          ],
+          [
+            "After Effects",
+            "https://helpx.adobe.com/content/dam/help/en/pdf/after_effects_reference.pdf?as_campaign=prodesigntools&as_camptype=&as_channel=affiliate&as_source=partnerize&mv=affiliate&mv2=pz&utm_source=openai#page=297"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night energy without the sentimental fog.",
+        "title": "One Track, Three Nearby Doors",
+        "summary": "Lana Del Rey is the primary pull here, but the useful move is the neighboring listening range: one slower glow track, one colder current, one more kinetic edit companion. The point is to keep the room nocturnal without making it collapse into one mood.",
+        "paragraphs": [
+          "Primary pick: \u201cVideo Games\u201d by Lana Del Rey. Apple Music\u2019s catalog framing makes it a stable evergreen choice, and it works here as a slower-burn counterweight to harder, more forward-leaning nights. It gives the edit room to breathe without losing the midnight tone. [S6]",
+          "If the session needs more voltage, pull toward 2hollis for the gym-and-edit lane. If it needs more straight-line pulse, Fcukers can supply a sharper after-hours edge. The contrast is useful: one track for atmosphere, one for acceleration, one for the in-between state where you still want elegance. [S4][S8]",
+          "For a softer adjacent door, keep Cuco in mind as a catalog lane when the night wants warmth instead of abrasion. I\u2019m not treating that as a new-release signal; it is simply a nearby emotional register for the same hour. [S7]"
+        ],
+        "takeaway": "Build a short listening ladder: glow, pulse, drift.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eLana Del Rey - Apple Music",
+            "https://music.apple.com/us/artist/lana-del-rey/464296584?utm_source=openai"
+          ],
+          [
+            "\u200e2hollis - Apple Music",
+            "https://music.apple.com/us/artist/2hollis/1535847112?utm_source=openai"
+          ],
+          [
+            "\u200en\u00fcyork - Single - Album by Fcukers - Apple Music",
+            "https://music.apple.com/us/album/n%C3%BCyork-single/6789592346?utm_source=openai"
+          ],
+          [
+            "\u200eCuco - Apple Music",
+            "https://music.apple.com/us/artist/cuco/1457270880?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "A niche internet mood with academic roots.",
+        "title": "Liminal Spaces, Before the Meme Becomes the Whole Story",
+        "summary": "Liminal spaces have more provenance than most internet aesthetics: the concept comes from anthropology and later expands into spatial and cultural analysis. That gives it more staying power than a trend-only label.",
+        "paragraphs": [
+          "The strongest way to write about liminal-space imagery is to treat it as threshold experience first and meme second. The academic literature traces liminality from van Gennep and Turner into broader spatial thinking, which means the empty hallway or fluorescent waiting room is not just eerie; it is structurally about transition. [S9]",
+          "Weirdcore can sit nearby as a community-documented aesthetic, but liminality gives you the cleaner backbone. It explains why these images feel emotionally charged even when nothing dramatic is happening: the scene is suspended between functions, identities, or states of use. [S10][S9]",
+          "That is why this corner of internet culture lasts. It does not depend on one joke landing; it depends on a recognizable human condition\u2014the discomfort of being between definitions. [S9]"
+        ],
+        "takeaway": "The internet keeps remixing thresholds because thresholds already carry meaning.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "From liminal spaces to the spatialities of liminality",
+            "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.12791?utm_source=openai"
+          ],
+          [
+            "Weirdcore \u2014 Edgepedia",
+            "https://www.edgepedia.org/weirdcore?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Cosmic silence, not rumor weather.",
+        "title": "Silver Surfer as a Study in Sacrifice and Distance",
+        "summary": "Marvel\u2019s official character and reading-list pages support Silver Surfer as a strong visual-analysis lane: the herald of Galactus, enigmatic, cosmic, and built for questions about duty and sacrifice rather than hype.",
+        "paragraphs": [
+          "Marvel\u2019s own pages make Silver Surfer an evidence-backed choice for character analysis. The figure is presented as the herald of Galactus and appears in official reading-list framing that emphasizes his cosmic role rather than any rumor-cycle speculation. [S11][S12]",
+          "Visually, he works because he is almost all surface and motion: a body reduced to reflection, a figure whose scale is always bigger than the scene around him. That makes him ideal for reading as a character of distance\u2014someone who moves through vastness while carrying ethical weight. [S11]",
+          "If you want a Marvel angle that feels clean instead of crowded, this is the lane. Silver Surfer lets the discussion stay on form, burden, and consequence. [S12]"
+        ],
+        "takeaway": "Use Silver Surfer when you want Marvel analysis with clear visual and moral stakes.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Silver Surfer Comics | Silver Surfer Comic Book List | Marvel",
+            "https://www.marvel.com/comics/characters/1009592/silver_surfer?utm_source=openai"
+          ],
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "A better question than \u201cWhat should I do?\u201d",
+        "title": "Virtue Ethics Asks Who You Become Under Pressure",
+        "summary": "Virtue ethics centers character, practical wisdom, and the shape of a life rather than isolated rule compliance. That makes it especially useful for work that involves timing, judgment, and repeated small decisions.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy frames virtue ethics around the question of what sort of person one should become, not only which action is allowed. That shift matters because it moves ethics from checklist thinking to character formation. [S13]",
+          "Its most useful term here is phronesis: practical wisdom, the discernment to choose well in context. In a week like this, that means noticing what the situation needs before trying to prove you can handle it. [S13]",
+          "So the philosophical question is not merely, \u201cDid I follow the rule?\u201d It is, \u201cAm I becoming someone who can judge well when the rules are not enough on their own?\u201d [S13]"
+        ],
+        "takeaway": "Virtue ethics turns moral life into a training of perception and character.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "The habit is the point.",
+        "title": "Become the Person Who Notices Early",
+        "summary": "A grounded leadership practice can sit right between virtue ethics and hazard control: notice the weak signal, say it early, and choose the boring fix before the exciting problem grows teeth.",
+        "paragraphs": [
+          "The best leadership move is often not dramatic. It is building a reflex for early recognition, then backing that recognition with a calm, documented response. That is one of the places where virtue ethics and safety thinking align: both care about disciplined judgment under pressure. [S13][S14]",
+          "For creative work, the same pattern applies. The person who notices the awkward cut, the unstable alignment, or the wrong tone early is the one who saves the project from a later rescue mission. Becoming, here, means training attention before trying to train outcome. [S13]",
+          "The practical gain is quiet but real: less heroics, more reliability. People trust the person who catches the problem before it becomes a story. [S13][S14]"
+        ],
+        "takeaway": "Aim to be early, calm, and specific.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Exposure is a planning problem.",
+        "title": "Field Notes: Control the Hazard Before It Controls the Shift",
+        "summary": "OSHA and NIOSH both support the hierarchy of controls as the central decision frame: eliminate, substitute, engineer, administer, then use PPE. The key point is not that PPE is useless; it is that relying on it first is usually the weakest option in the chain.",
+        "paragraphs": [
+          "OSHA\u2019s safety-management guidance says hazards should be identified and evaluated through a hierarchy of controls, and NIOSH states the preferred order as elimination, substitution, engineering controls, administrative controls, and PPE. NIOSH also notes that the top three levels are generally more effective because they reduce exposure without heavy dependence on human behavior. [S14][S15]",
+          "For industrial work in cold, windy conditions, that means the first question is not \u201cWhat gear do we have?\u201d It is \u201cWhat exposure can we remove, reduce, isolate, or schedule differently before we start asking people to endure it?\u201d That distinction matters because the safest control is often the one that prevents exposure rather than manages it after the fact. [S14][S15][S16]",
+          "OSHA\u2019s recommended-practices material also helps distinguish compliance from method: the hierarchy is a control-decision framework, not a replacement for site procedures or job-specific requirements. Use it to sharpen planning, pre-job review, and hazard recognition\u2014not to bypass the controls your site has already defined. [S16]"
+        ],
+        "takeaway": "Plan exposure out of the job wherever possible, then layer the remaining controls in order.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/topics/hierarchy/default.html?utm_source=openai"
+          ],
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf?utm_source=openai#page=1"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Before the crew starts, ask which hazard can be eliminated, which can be engineered out, and which still requires admin controls or PPE. Use the hierarchy to structure the conversation, not to improvise around site procedure."
+          ],
+          [
+            "Question for the crew",
+            "Which part of today\u2019s exposure can we remove or reduce before anyone puts on extra PPE to compensate?"
+          ],
+          [
+            "Leadership lens",
+            "Good HSE leadership makes the safer choice easier to see and harder to skip."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "The sky is in its own threshold state.",
+        "title": "December 7 Under a Waning Crescent",
+        "summary": "The US Naval Observatory places the Moon on 2026-12-07 at a waning crescent phase with about 2% illumination in the New York context supplied in the research. Planetary transits were not available from the supplied research set, so they are left unfilled rather than invented.",
+        "paragraphs": [
+          "For 2026-12-07, the USNO data show a waning crescent Moon at roughly 2% illumination, with the New Moon arriving at the edge of the date boundary in the local context used for the calculation. That makes the night feel like a threshold rather than a climax. [S17][S18]",
+          "Astrologically, this is symbolic reflection only: Cancer sun, Scorpio moon, Cancer rising gives the tone of the edition a private, tidal interior. That symbolism fits the day\u2019s subject matter\u2014structure, noticing, and what happens when things are nearly complete but not yet fully closed. [S17]",
+          "No authoritative planetary-transit data were pulled into the research set, so that piece stays unavailable instead of guessed. In a journal like this, leaving a blank is better than turning uncertainty into ornament. [S20]"
+        ],
+        "takeaway": "A waning crescent is a good image for work that is nearly finished but still exacting.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Complete Sun and Moon Data for One Day",
+            "https://aa.usno.navy.mil/calculated/rstt/oneday?date=2026-12-07&dst=true&label=New+York%2C+NY&lat=40.7128&lon=-74.0060&submit=Get+Data&tz=5.00&tz_label=false&tz_sign=-1&utm_source=openai"
+          ],
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?year=2026&utm_source=openai"
+          ],
+          [
+            "NASA - SKYCAL - Sky Events Calendar",
+            "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "The rabbit hole with actual depth.",
+        "title": "Why Liminality Keeps Outlasting the Aesthetic Cycle",
+        "summary": "The most durable rabbit hole in the research is liminality itself. It has genuine academic provenance, a clear conceptual spine, and enough flexibility to explain why threshold imagery keeps returning in design, internet culture, and mood writing.",
+        "paragraphs": [
+          "Liminality survives because it names a real human condition before it names a visual style. The literature shows how the idea moved from rites of passage into broader spatial and cultural analysis, which is why hallways, lobbies, transit zones, and half-used interiors can feel charged even when nothing is happening. [S9]",
+          "That also explains why threshold imagery works so well in editorial culture. A liminal space does not need a plot; it needs a transition. It asks the viewer to feel the suspension between roles, which is exactly the emotional grammar of late-night work, winter work, and any project that sits between intention and execution. [S9]",
+          "The internet likes to flatten these spaces into atmosphere, but the stronger reading is structural. Liminality is not just a vibe; it is a condition of being in-between, and that is a condition most people recognize immediately even if they do not have the term for it. [S9][S10]"
+        ],
+        "takeaway": "Thresholds endure because they describe how transition feels before it explains how it looks.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "From liminal spaces to the spatialities of liminality",
+            "https://rgs-ibg.onlinelibrary.wiley.com/doi/10.1111/area.12791?utm_source=openai"
+          ],
+          [
+            "Weirdcore \u2014 Edgepedia",
+            "https://www.edgepedia.org/weirdcore?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Waning Light, Hard Edges",
     "dek": "A cobalt dispatch for a thin moon, a cleaner grid, and the kind of judgment that shows up before the incident report does.",
     "palette": [

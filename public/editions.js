@@ -1,5 +1,293 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "The Blue Hour \u2014 December 8, 2026",
+    "dek": "A threshold-night edition on rule sets, controlled variation, and the discipline of noticing before the weather, the timeline, or the hazard makes the decision for you.",
+    "palette": [
+      "#071A33",
+      "#123A66",
+      "#1F5F8B",
+      "#6FA8C9",
+      "#D9E6F2"
+    ],
+    "colorName": "Cobalt Threshold",
+    "word": "liminal",
+    "wordMeaning": "Occupying a threshold state between one condition and another; useful when a room, a workflow, or a life phase has not fully resolved into its next form.",
+    "closing": "Control before drama: the best work here is the work that quietly reduces surprise.",
+    "challenge": [
+      "Build one frame, card, or slide using a strict rule set plus one intentional deviation.",
+      "Animate a single word in After Effects with a text animator and selector, then simplify the result.",
+      "Rewrite one safety conversation so the first option you name is elimination or substitution, not PPE.",
+      "Spend two minutes with the moon note as a threshold image, not a forecast."
+    ],
+    "moon": {
+      "phase": "Waning crescent",
+      "theme": "Threshold, review, and quiet subtraction",
+      "note": "The U.S. Naval Observatory\u2019s phase table places the next new moon at 2026-12-09 00:52 UT, so 2026-12-08 reads as a waning-crescent night. No primary-source planetary transits were researched for this date, so none are claimed here."
+    },
+    "id": "2026-12-08",
+    "number": "013",
+    "date": "Tuesday, December 8, 2026",
+    "shortDate": "08 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "Flowers",
+      "artist": "Miley Cyrus",
+      "note": "A catalog anchor with clean, self-possessed momentum\u2014steady enough for a late edit, a gym reset, or any hour that needs forward motion without theatrical strain.",
+      "url": "https://music.apple.com/us/artist/miley-cyrus/137057909?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "The frame gets sharper when the rules arrive first.",
+        "title": "Vera Moln\u00e1r and the productive boundary",
+        "summary": "Moln\u00e1r\u2019s work is a strong reminder that variation lands harder when it is constrained on purpose, not sprayed on as decoration.",
+        "paragraphs": [
+          "MoMA identifies Vera Moln\u00e1r as a Hungarian-born French artist who worked steadily with computation from the late 1960s, including plotter-drawn work such as \u003ci>Molndrian\u003c/i> (1974). The useful takeaway is not nostalgia for early computers; it is the discipline of making systems visible.",
+          "MoMA\u2019s description of her \u201cmachine imaginaire\u201d supports a practical design principle: build the rule structure first, then allow bounded deviation. That gives the image tension without dissolving the logic.",
+          "For editors, motion designers, and typographic systems alike, the lesson is simple: if the deviation is doing all the work, the frame is too weak. If the rule is too rigid, the work never breathes. Moln\u00e1r lives in the narrow productive band between those two failures."
+        ],
+        "takeaway": "Use rules as a scaffold for surprise, not as a leash on it.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Vera Molnar | MoMA",
+            "https://www.moma.org/artists/37083-vera-molnar?utm_source=openai"
+          ],
+          [
+            "artworks, and raise important questions about the overlap between art made with computers and Conceptual art. And the wide-ranging philosophical concerns of **Agnes Denes** (Hungarian, born 1938) roots the production of art in a lineage of systems thinking and technological possibilities that influenced thinkers including R. Buckminster Fuller.",
+            "https://press.moma.org/wp-content/files_mf/thinkingmachines_pressrelease_final60.pdf?utm_source=openai#page=3"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "A small drill that behaves like a clean system.",
+        "title": "Animate text with a selector, not a mess",
+        "summary": "Adobe\u2019s official After Effects guidance makes text animation legible: use text animators, selectors, source text changes, and transform controls with intention.",
+        "paragraphs": [
+          "Adobe\u2019s help page on animating text in After Effects lays out the core options plainly: you can animate text through transforms, presets, source-text changes, and text animators with selectors. That makes this a reliable drill rather than a mystery workflow.",
+          "A practical exercise: make one word enter with per-character motion using a text animator and a selector, then keyframe the selector rather than endlessly changing the animator\u2019s final values. If you want every character affected, remove the default selector; if you want a stagger, keep it and shape the range.",
+          "The point is not to overload the comp. The point is to give type a readable control structure, so timing, emphasis, and reveal are doing visible work instead of hiding inside random keyframes."
+        ],
+        "takeaway": "Animate the selector like a control surface; let the type stay readable.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "For the late shift, the gym cooldown, and the edit that needs posture.",
+        "title": "One clean pop lane, then two nearby doors",
+        "summary": "Miley Cyrus\u2019s catalog gives the edition a steady, self-possessed anchor; Rauw Alejandro and Marc Segu\u00ed widen the lane without breaking the temperature.",
+        "paragraphs": [
+          "Miley Cyrus \u2014 \u201cFlowers\u201d is the anchor here: a catalog track with a clean center of gravity, useful when you want the room to keep moving without becoming noisy. It fits the edition\u2019s quieter kind of momentum.",
+          "For nearby doors, Rauw Alejandro\u2019s Apple Music page makes \u201cDILUVIO\u201d a solid catalog pull if you want a smoother, more kinetic lane; his profile also points to broader pop-reggaet\u00f3n range. Marc Segu\u00ed\u2019s page lists \u201cdame luz\u201d as a 2026 single, which keeps the recommendation current without pretending it is more settled than it is.",
+          "If your palette tonight is closer to gym energy than drift, lean Rauw. If you want the room to stay softer but still forward, Marc Segu\u00ed works. If you want the strongest \u201cI\u2019m not asking permission\u201d posture, stay with Miley."
+        ],
+        "takeaway": "Anchor the night with one song that has posture, then choose adjacent tracks by temperature.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eMiley Cyrus - Apple Music",
+            "https://music.apple.com/us/artist/miley-cyrus/137057909?utm_source=openai"
+          ],
+          [
+            "\u200eRauw Alejandro - Apple Music",
+            "https://music.apple.com/us/artist/rauw-alejandro/1107186883?utm_source=openai"
+          ],
+          [
+            "\u200eMarc Segui - Apple Music",
+            "https://music.apple.com/mm/artist/marc-segui/1426549767?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Not just nostalgia: provenance matters.",
+        "title": "Vaporwave as media archaeology",
+        "summary": "Vaporwave endures because it is more than a vibe\u2014it is an internet-born genre and visual language with a documented origin story.",
+        "paragraphs": [
+          "Academic sources describe vaporwave as an internet-born microgenre and aesthetic that emerged in the early 2010s, using the internet itself as a cultural and visual medium. That provenance matters because it explains why the style keeps resurfacing even after the original joke has gone stale.",
+          "The stronger reading is not \u201cold web pretty.\u201d It is that vaporwave reworks residual corporate and consumer imagery into a critique of the systems that produced it. That gives it conceptual weight: memory, irony, and commerce are all inside the same frame.",
+          "For designers and meme-literate editors, the useful distinction is simple. If the image only borrows pastel chrome and static, it is imitation. If it uses those surfaces to say something about digitized longing, it is still doing work."
+        ],
+        "takeaway": "Treat vaporwave as a documented cultural form, not a cosmetic filter.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Vaporwave Aesthetics: Internet Nostalgia and the Utopian Impulse",
+            "https://www.repository.cam.ac.uk/items/a33d041f-0e86-47a2-9763-3b37a147d0aa?utm_source=openai"
+          ],
+          [
+            "VaporwavePolitics, Protest, and Identity",
+            "https://online.ucpress.edu/jpms/article-abstract/30/4/123/106377/VaporwavePolitics-Protest-and-Identity?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Marvel\u2019s cleanest lane for scale, witness, and sacrifice.",
+        "title": "Silver Surfer as a visual ethics problem",
+        "summary": "The Silver Surfer works best when read through Marvel\u2019s catalog and reading lists as a figure of distance, witness, and cost.",
+        "paragraphs": [
+          "Marvel\u2019s official Silver Surfer character page shows an active catalog, including recent collections such as \u003ci>Silver Surfer: Ghost Light\u003c/i> (2023) and \u003ci>Silver Surfer Rebirth\u003c/i> (2022). That makes the character a live editorial subject rather than a rumor board.",
+          "Marvel\u2019s reading-list framing around the \u201cComing of Galactus\u201d adds the right interpretive pressure: the Surfer is not just powerful, he is positioned between scale and conscience. The body becomes a lens for cosmic responsibility.",
+          "Visually, that tension is why the character keeps rewarding analysis. Chrome skin, empty space, and a moving horizon turn him into a study of distance under pressure\u2014an image language that is almost built for blue-hour thinking."
+        ],
+        "takeaway": "Use the Surfer as a study in scale, witness, and moral cost.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Silver Surfer Comics | Silver Surfer Comic Book List | Marvel",
+            "https://www.marvel.com/comics/characters/1009592/silver_surfer?utm_source=openai"
+          ],
+          [
+            "Stan Lee | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/546/stan-lee?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Character is what remains when the conditions stop being neat.",
+        "title": "Virtue ethics under unstable weather",
+        "summary": "Virtue ethics is not rule-following with better vocabulary; it asks what kind of person can judge well when the environment is changing.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy treats virtue ethics as one of the major approaches in normative ethics and emphasizes character, practical wisdom, and the question of what sort of person one should become. That makes it especially useful when rules exist but cannot do all the thinking.",
+          "The interesting question for this date is not whether you know the policy. It is whether you can still choose well when fatigue, uncertainty, and time pressure start narrowing the field of possible actions.",
+          "Virtue ethics matters because it refuses to separate judgment from the person doing the judging. The habit of noticing early, speaking plainly, and resisting performative certainty is not a side issue; it is the ethical center."
+        ],
+        "takeaway": "Practical wisdom is the ability to choose well before the situation forces your hand.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "The best leaders are trained, not merely motivated.",
+        "title": "Write the control decision early",
+        "summary": "Becoming the kind of person who helps under pressure means deciding before the moment becomes theatrical.",
+        "paragraphs": [
+          "Virtue ethics supports a grounded leadership note: becoming is about habits, discernment, and moral education, not just having the right principles on paper. The person who acts well under pressure usually rehearsed the judgment before the pressure arrived.",
+          "A practical version of that idea is to write the control decision early. Before the weather, the shift, or the deadline compresses options, decide what you will eliminate, what you will redesign, and what you will refuse to leave to improvisation.",
+          "That habit is also creative. The same person who can name the highest-value control in a work setting can usually name the strongest visual move in a timeline. Judgment travels."
+        ],
+        "takeaway": "Pre-decide the important move so pressure cannot fake urgency into bad choices.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "The hierarchy exists so you don\u2019t have to solve everything with effort.",
+        "title": "Field Notes: control the hazard before it controls the shift",
+        "summary": "OSHA and NIOSH both point to the hierarchy of controls as the backbone of hazard prevention: eliminate first, then substitute, engineer, administer, and only then rely on PPE.",
+        "paragraphs": [
+          "OSHA\u2019s hazard-prevention guidance says employers should identify and evaluate control options using a hierarchy of controls, involve workers, use a hazard-control plan, protect workers during emergencies and nonroutine activities, and evaluate whether controls still work. CDC/NIOSH presents the standard order clearly: elimination, substitution, engineering controls, administrative controls, then PPE as the least effective layer.",
+          "That matters in Arctic or other severe environments because cold, wind, visibility, fatigue, and compressed schedules can tempt teams to jump straight to personal gear and call it a plan. The hierarchy forces a harder question: what can be removed, isolated, redesigned, or changed before we depend on human endurance?",
+          "OSHA also notes industrial-hygiene monitoring when indicated, which is a useful reminder that control claims should be checked, not assumed. The best safety move is often the least dramatic one: change the system so the exposure shrinks before people have to fight it."
+        ],
+        "takeaway": "Start with elimination or substitution whenever the work and the site actually allow it.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fhierarchy%2Fdefault.html&utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Use the hierarchy during pre-task planning to identify the highest-level control available before anyone defaults to reminders, supervision, or PPE. If the hazard can be removed, isolated, or redesigned out of the work, that answer belongs on the table first. When exposures are uncertain, verify with appropriate monitoring or review rather than assuming the control is doing its job."
+          ],
+          [
+            "Question for the crew",
+            "What is the highest-level control we can change before we start talking about reminders, supervision, or PPE?"
+          ],
+          [
+            "Leadership lens",
+            "Good HSE leadership makes the safer choice easier to reach than the riskier one."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "A threshold night, not a forecast machine.",
+        "title": "December 8 under a waning crescent",
+        "summary": "The moon is in a waning-crescent phase, which makes the date feel like subtraction, review, and quiet preparation rather than culmination.",
+        "paragraphs": [
+          "The U.S. Naval Observatory lists the next new moon at 2026-12-09 00:52 UT. That places 2026-12-08 in the waning-crescent phase by direct inference from the official phase table.",
+          "Symbolically, the waning crescent is the moon of narrowing light, and that fits the day\u2019s broader theme: reduce noise, choose what matters, and let the unnecessary fall away.",
+          "No primary-source planetary transit table was researched here, so this edition does not claim transits. Astrology here is used as symbolic reflection, not prediction."
+        ],
+        "takeaway": "Treat the night as a threshold: fewer claims, cleaner choices.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=p&nump=4&submit=Get+Data"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "One rabbit hole with enough room for design, music, and memory.",
+        "title": "Vaporwave as a style language for digital afterlife",
+        "summary": "The best deep dive tonight is vaporwave\u2019s strange durability: a genre that behaves like media archaeology, critique, and aesthetic residue all at once.",
+        "paragraphs": [
+          "Vaporwave persists because it solved a problem most trends never touch: how to make the leftovers of digital consumer culture feel legible without pretending they are innocent. Academic writing describes it as internet-born and deeply tied to the internet as a medium, not just a distribution channel.",
+          "That is why it keeps crossing into design, music, and meme culture. The same surface can read as parody, mourning, or critique depending on how it is framed. It is one of the few internet styles that can still explain the internet while looking like a dream of it.",
+          "For a creative practice, the lesson is practical: if you are borrowing old interfaces, do something with the borrow. Use them to say where desire came from, what got flattened, and what still refuses to disappear."
+        ],
+        "takeaway": "The most durable styles are the ones that can hold critique inside the aesthetic.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Vaporwave Aesthetics: Internet Nostalgia and the Utopian Impulse",
+            "https://www.repository.cam.ac.uk/items/a33d041f-0e86-47a2-9763-3b37a147d0aa?utm_source=openai"
+          ],
+          [
+            "VaporwavePolitics, Protest, and Identity",
+            "https://online.ucpress.edu/jpms/article-abstract/30/4/123/106377/VaporwavePolitics-Protest-and-Identity?utm_source=openai"
+          ],
+          [
+            "The Routledge Companion to Digital Ethnography",
+            "https://fenix.iseg.ulisboa.pt/downloadFile/844558074127565/Hjorth%20et%20al.%202016.pdf?utm_source=openai#page=106"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Threshold Work",
     "dek": "A cobalt edition for the last blue hour before the week turns: grid discipline, motion blur, nocturnal listening, and the habit of noticing before the weather or the workflow starts speaking for you.",
     "palette": [

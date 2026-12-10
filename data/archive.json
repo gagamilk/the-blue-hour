@@ -1,5 +1,297 @@
 [
   {
+    "title": "THE BLUE HOUR — 2026-12-09",
+    "dek": "A near-new-moon edition about reduction, control order, and the kind of design that earns its own calm.",
+    "palette": [
+      "#071524",
+      "#0D2B45",
+      "#163A66",
+      "#4B78A8",
+      "#B8D6F2"
+    ],
+    "colorName": "Cobalt Midnight",
+    "word": "Phronesis",
+    "wordMeaning": "Practical wisdom; the habit of choosing well under real conditions, not ideal ones.",
+    "closing": "The cleanest systems don’t shout. They make room for better judgment.",
+    "challenge": [
+      "Write one control decision in elimination or substitution terms before any PPE note.",
+      "Build a 12-second text animation with one animator, one selector, and motion blur turned on.",
+      "Re-cut one composition or slide using one stricter grid and one fewer type size.",
+      "Put one Rauw Alejandro or Marc Seguí track into a late-edit queue and test whether the energy stays forward without getting frantic."
+    ],
+    "moon": {
+      "phase": "New Moon / first visible crescent",
+      "theme": "Low-noise beginnings",
+      "note": "USNO data for 2026-12-09 places the New Moon at 00:52 UT, with the Moon beginning its visible return as a waxing crescent."
+    },
+    "id": "2026-12-09",
+    "number": "014",
+    "date": "Wednesday, December 9, 2026",
+    "shortDate": "09 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 7,
+    "song": {
+      "name": "Todo De Ti",
+      "artist": "Rauw Alejandro",
+      "note": "A durable catalog lane for late edits, gym resets, and the kind of night that needs motion without melodrama. It stays glossy and forward-leaning instead of turning brittle.",
+      "url": "https://music.apple.com/us/artist/rauw-alejandro/1107186883?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Grid first, drama second.",
+        "title": "Müller-Brockmann still teaches the frame to think",
+        "summary": "Josef Müller-Brockmann remains useful because his work treats structure as a decision aid, not a decorative cage. The point is not austerity for its own sake; it is a grid that reduces decision fatigue so contrast can carry the emotion.",
+        "paragraphs": [
+          "MoMA’s collection entry for Müller-Brockmann’s work is a reliable reminder that Swiss modernism was never only about neatness. It was about making hierarchy legible, repeatable, and calm enough to survive across formats and contexts.",
+          "That matters for anyone designing under pressure: when the structure is clear, the expressive choices become sharper, not weaker. A grid does not eliminate taste; it keeps taste from becoming a rescue mission.",
+          "Usable principle: build the system so the layout has fewer decisions to make, then spend your energy on scale, spacing, and contrast where the reader actually feels the difference."
+        ],
+        "takeaway": "Use the grid to save judgment for the moments that deserve it.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Josef Müller-Brockmann. The Architectonic in Graphic Design. 1980 | MoMA",
+            "https://www.moma.org/collection/works/6704?utm_source=openai"
+          ],
+          [
+            "Wim Crouwel - Design Museum",
+            "https://designmuseum.org/designers/wim-crouwel?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "One clean mechanism beats five clever hacks.",
+        "title": "Animate text with a selector, not a mess",
+        "summary": "Adobe’s official After Effects documentation supports a clean text-animation workflow: apply an animator, drive the reveal with a selector, and use motion blur to smooth the stepping that makes motion feel strobey.",
+        "paragraphs": [
+          "The official workflow is simple enough to stay repeatable: add a text animator for position or opacity, then use a Range Selector to control how much each character is affected. That keeps the animation editable instead of buried in duplicated keyframes.",
+          "For the exercise, animate one word across 12 seconds. Keep the move modest, keyframe the overall timing, then let motion blur do the softening in comp settings. The goal is not spectacle; it is legible motion with a clean reveal.",
+          "If the word feels too mechanical, don’t add noise first. Adjust easing, selector shape, and timing before you reach for more layers. Adobe’s own tutorial references for this lane are the official 'Animating text' and 'Create fluid text animations using motion blur and easing' pages."
+        ],
+        "takeaway": "Let the selector do the work so your timeline stays editable.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night rotation, no new-release chase required.",
+        "title": "A glossy lane from Rauw, with two nearby doors",
+        "summary": "The safest source-backed anchor here is Rauw Alejandro’s catalog page, which Apple Music identifies as a durable pop-reggaeton lane with dance-pop/nightclub energy. That makes him a clean fit for edit flow, gym momentum, and blue-lit pacing.",
+        "paragraphs": [
+          "Song pick: 'Todo De Ti.' On Apple Music, Rauw Alejandro’s page continues to frame him as a major catalog artist with the kind of forward motion that works when you want momentum without abrasion.",
+          "Nearby door one: 'Aquel diciembre,' which Apple Music currently surfaces on his artist page as part of the 2026 run. Nearby door two: 'Dando Vueltas,' another catalog option from the same page when you want the lane to stay nocturnal but slightly looser.",
+          "If you want a softer tonal pivot, Marc Seguí is the adjacent listen. Apple Music describes him as a Spanish singer rooted in Latin trap and reggaeton, and his page links him to the Rauw remix of 'Tiroteo' as the breakout that widened his audience. For a gentler but still moving cut, 'no me importa' is the catalog door to check."
+        ],
+        "takeaway": "Choose a lane that keeps the room moving without flattening it.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "‎Rauw Alejandro - Apple Music",
+            "https://music.apple.com/us/artist/rauw-alejandro/1107186883?utm_source=openai"
+          ],
+          [
+            "‎Marc Segui - Apple Music",
+            "https://music.apple.com/mm/artist/marc-segui/1426549767?utm_source=openai"
+          ],
+          [
+            "‎Rauw Alejandro - Apple Music",
+            "https://music.apple.com/kg/artist/rauw-alejandro/1107186883?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "A subculture is not just a vibe once it has provenance.",
+        "title": "Webcore after the feed learned nostalgia",
+        "summary": "Webcore works best when you treat it as a visual language with history: old UI fragments, browser detritus, and interface memory rather than a vague retro mood. The useful distinction is that provenance gives the look a spine.",
+        "paragraphs": [
+          "The subculture sits in the same family of internet afterlives as vaporwave and weirdcore, but webcore is narrower and more legible: it often borrows from the early web’s windows, buttons, gradients, and low-resolution interface habits.",
+          "That makes it useful for design thinking. If you know where the language comes from, you can decide whether you are quoting, preserving, or parodying the interface. Without that distinction, the look collapses into generic nostalgia.",
+          "For this edition, the angle is simple: the internet’s old surfaces keep returning because they still organize memory well. The look survives when it behaves like a record of use, not just a costume."
+        ],
+        "takeaway": "Treat old web aesthetics as a provenance problem, not just an aesthetic one.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "# The Design Museum",
+            "https://designmuseum.org/asset/download?id=997f6e61-a1fd-4206-8e01-3186a0bc6a44&utm_source=openai#page=1"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visibility is rarely the same as clarity.",
+        "title": "Spider-Man under visibility strain",
+        "summary": "Marvel’s Spider-Man framing still supports a visual analysis of pressure, obligation, and the cost of being seen. The character’s design language works because it turns motion, exposure, and personal friction into one readable silhouette.",
+        "paragraphs": [
+          "Marvel presents Peter Parker as a hero whose personal life keeps creating obstacles, which makes Spider-Man a good subject for 'visibility strain' rather than rumor or plot speculation. The mask does not erase pressure; it concentrates it.",
+          "That tension is why the character keeps working visually. Spider-Sense, wallcrawling, and the red-blue costume all create a figure that is constantly in motion but never outside consequence. The hero is readable because the design is disciplined.",
+          "If Silver Surfer is the scale-and-sacrifice problem, Spider-Man is the strain-and-responsibility problem. Both are strong visual ethics lanes, but Spider-Man’s lesson is more intimate: being seen does not guarantee being understood."
+        ],
+        "takeaway": "Marvel’s best characters often turn moral pressure into visual design.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Spider-Man (Peter Parker) | Characters | Marvel",
+            "https://www.marvel.com/characters/spider-man-peter-parker/?utm_source=openai"
+          ],
+          [
+            "Silver Surfer Comics | Silver Surfer Comic Book List | Marvel",
+            "https://www.marvel.com/comics/characters/1009592/silver_surfer?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Rules can guide you; wisdom has to judge.",
+        "title": "Virtue ethics asks what judgment requires",
+        "summary": "Virtue ethics is useful here because it centers practical wisdom, not just rule-following. The Stanford Encyclopedia frames it as a tradition concerned with what sort of person one becomes and how practical wisdom guides action in context.",
+        "paragraphs": [
+          "The clean question is not 'What is the rule?' but 'What does good judgment require that rules alone cannot supply?' That matters because real conditions always contain noise, tradeoffs, and incomplete information.",
+          "Virtue ethics is stronger than simple compliance language because it makes character part of the decision itself. Aristotle’s account, as summarized by the Stanford Encyclopedia, treats virtue as shaping the goal while practical wisdom guides the means.",
+          "For a reader working in industrial construction HSE, creative production, or leadership, the attraction is obvious: you are often choosing under uncertainty. Virtue ethics asks whether your habits make you more accurate, more attentive, and less performative when the pressure rises."
+        ],
+        "takeaway": "Good judgment is a practiced capacity, not an abstract slogan.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "The best habits survive the bad weather.",
+        "title": "Become the person who writes the control early",
+        "summary": "OSHA and NIOSH both point toward the same leadership habit: identify hazards and apply the hierarchy of controls before defaulting to PPE. The practical insight is to decide early, while options are still open.",
+        "paragraphs": [
+          "The grounded move is not to wait until the job is already loud, cold, or awkward before deciding how the hazard will be controlled. OSHA’s hazard prevention guidance and NIOSH’s hierarchy both support writing the control decision early.",
+          "That is a leadership habit as much as a safety one. Early control thinking changes the conversation from 'How do we endure this?' to 'How do we remove, substitute, or isolate this before it reaches the crew?'",
+          "For a creative life, the parallel is useful. The more often you decide structure early, the less often you need emergency charisma later. Good systems reduce the number of heroic moments required."
+        ],
+        "takeaway": "Write the control before the work writes the crew.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Field notes for a cold, controlled shift.",
+        "title": "Hierarchy of controls before heroics",
+        "summary": "OSHA recommends identifying and evaluating hazards using the hierarchy of controls, and NIOSH defines the preferred order as elimination, substitution, engineering controls, administrative controls, then PPE. That is the authoritative frame for this edition’s HSE note.",
+        "paragraphs": [
+          "For industrial work in Arctic conditions, the most reliable prevention model is still the hierarchy of controls. OSHA’s hazard prevention guidance emphasizes identifying hazards, evaluating them, and choosing controls using the hierarchy rather than leaning on PPE as the first answer.",
+          "NIOSH states the order plainly: elimination, substitution, engineering controls, administrative controls, and PPE. That order matters because it keeps the conversation focused on removing exposure, not merely protecting against it after the fact.",
+          "Practical field application: when weather, cold stress, or access issues change the job, review whether the hazard can be removed or isolated, then confirm that the chosen control actually works through inspection and monitoring. The discipline is to build the control into the plan before the shift makes the decision for you."
+        ],
+        "takeaway": "Prevention is strongest when it is designed upstream of the exposure.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Use the hierarchy of controls at pre-job and shift-level planning. For cold-weather exposure, prioritize elimination or isolation, then engineering controls, then work-practice controls, and only then PPE. Verify the control is functioning; do not treat PPE as a substitute for upstream prevention."
+          ],
+          [
+            "Question for the crew",
+            "What is the highest-order control we can actually put in place before the crew steps into the hazard?"
+          ],
+          [
+            "Leadership lens",
+            "Good HSE leadership makes control order visible, repeatable, and hard to bypass."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "A dark sky with a thin return.",
+        "title": "New moon, first crescent, and an unclaimed sky",
+        "summary": "USNO data for 2026-12-09 places the New Moon at 00:52 UT, and the day’s lunar state is a waxing crescent at roughly 1% illumination. That makes this a near-new-moon night with the visible phase just beginning.",
+        "paragraphs": [
+          "The authoritative moon data are clear: this date sits at the start of the lunar cycle, not the end of one. That matters because a new moon changes the visual tenor of the night; it is lower-noise sky, not a bright lunar backdrop.",
+          "The nearby phase marker is First Quarter on 2026-12-17 05:42 UT, which means the moon is just beginning the climb toward visibility. As symbolism, that fits a Cancer sun / Scorpio moon / Cancer rising frame well: protective, inward, and sensitive to what is still forming.",
+          "Planetary transits were not cleanly retrievable from the supplied authoritative sources for this edition, so they are best treated as unavailable rather than guessed at. Astrology here is symbolic reflection, not prediction."
+        ],
+        "takeaway": "A near-new moon favors quiet beginnings and low-noise structure.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?year=2026&utm_source=openai"
+          ],
+          [
+            "Horizons System",
+            "https://ssd.jpl.nasa.gov/horizons/app.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole with a working principle.",
+        "title": "The grid as a control system",
+        "summary": "The deepest useful rabbit hole tonight is not nostalgia or style drift; it is the idea that the grid is a control system. In Müller-Brockmann’s tradition, structure does not suppress expression—it makes expression survivable and repeatable.",
+        "paragraphs": [
+          "MoMA and the Design Museum both support Müller-Brockmann as a serious anchor for this kind of thinking. The lesson is that a grid compresses decision-making so hierarchy, rhythm, and restraint can do the expressive work instead of improvisation.",
+          "That pairs cleanly with the night’s lunar condition. A near-new moon is about low light and low noise; the grid does something similar in design by reducing clutter before attention has to expand. The comparison is interpretive, but it is a useful one.",
+          "The rabbit hole’s practical payoff is simple: whether you are building a slide deck, a motion system, a site layout, or a shift plan, the best structure is often the one that makes the right choice easier to repeat. That is not minimalism as style; it is control as discipline."
+        ],
+        "takeaway": "A good grid is not restraint for its own sake; it is judgment made repeatable.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Josef Müller-Brockmann. The Architectonic in Graphic Design. 1980 | MoMA",
+            "https://www.moma.org/collection/works/6704?utm_source=openai"
+          ],
+          [
+            "Wim Crouwel - Design Museum",
+            "https://designmuseum.org/designers/wim-crouwel?utm_source=openai"
+          ],
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?year=2026&utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "The Blue Hour — December 8, 2026",
     "dek": "A threshold-night edition on rule sets, controlled variation, and the discipline of noticing before the weather, the timeline, or the hazard makes the decision for you.",
     "palette": [

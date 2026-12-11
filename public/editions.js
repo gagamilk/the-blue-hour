@@ -1,5 +1,315 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "December 10, 2026 \u2014 Discernment in the Grid",
+    "dek": "A cobalt edition on order, exposure, and the kind of judgment that survives weather, noise, and the feed.",
+    "palette": [
+      "#08152F",
+      "#102C57",
+      "#1F4E79",
+      "#4F6FA8",
+      "#B7C9E2"
+    ],
+    "colorName": "Cobalt Midnight",
+    "word": "discernment",
+    "wordMeaning": "The practical judgment that separates signal from noise and chooses the right constraint, control, or cadence before improvisation takes over.",
+    "closing": "The cleanest line is rarely the loudest one; it\u2019s the one that still works after the weather changes.",
+    "challenge": [
+      "Redraw one recurring design or work process as a simple grid: what belongs in the frame, what belongs outside it, and what belongs last.",
+      "In After Effects, build a two-line text reveal using a Range Selector and motion blur; keep the result readable at 100% and 50% scale.",
+      "Before your next shift or meeting, write the first control you would change if the hazard were yours to own.",
+      "Name one decision this week where discernment matters more than speed, and act on the slower, clearer option."
+    ],
+    "moon": {
+      "phase": "Waxing crescent",
+      "theme": "A small but deliberate build toward clarity",
+      "note": "NASA\u2019s December 2026 skywatching notes place New Moon on Dec. 5 and First Quarter on Dec. 12, which makes Dec. 10 a waxing crescent day by phase-table inference. NASA also does not flag a special Dec. 10 planetary transit in the December skywatching article."
+    },
+    "id": "2026-12-10",
+    "number": "015",
+    "date": "Thursday, December 10, 2026",
+    "shortDate": "10 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 6,
+    "song": {
+      "name": "Warhorse",
+      "artist": "2hollis",
+      "note": "A nocturnal, forward-leaning catalog pull for edit flow and gym momentum\u2014sharp enough to move, steady enough to hold form.",
+      "url": "https://music.apple.com/us/artist/2hollis/1535847112"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Swiss order, still useful",
+        "title": "M\u00fcller-Brockmann still teaches the frame to think",
+        "summary": "Josef M\u00fcller-Brockmann remains a durable anchor because his grid logic is not decorative; it is an ordering system that makes the page answerable to the reader.",
+        "paragraphs": [
+          "The Museum f\u00fcr Gestaltung identifies M\u00fcller-Brockmann as a pioneer of Swiss Style, and the wider design literature around him frames the grid as a way to make work more objective, clear, and accountable. That is why his language survives past fashion cycles: it reduces noise without flattening intent.",
+          "For a restless creative practice, the usable principle is simple: let structure do some of the decision-making before style enters the room. A grid is not a cage; it is a contract between content, proportion, and attention."
+        ],
+        "takeaway": "Use the grid as an accountability tool, not an aesthetic mask.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Editions Museum f\u00fcr Gestaltung Z\u00fcrich: Josef M\u00fcller-Brockmann. Edition I + II",
+            "https://eshop.museum-gestaltung.ch/?id=9286&lang=en&op=product&utm_source=openai"
+          ],
+          [
+            "Josef M\u00fcller-Brockmann - Kenneth Reitz",
+            "https://kennethreitz.org/knowledge/typography/type-designers/josef-muller-brockmann?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Selector over spaghetti",
+        "title": "Animate text with a selector, not a mess",
+        "summary": "Adobe\u2019s official After Effects guidance points to animators and selectors as the clean way to control text animation, with motion blur used to smooth the result.",
+        "paragraphs": [
+          "Adobe\u2019s text-animation documentation says it is normal to animate the selector while setting ending values for animator properties. That keeps the logic legible: the layer owns the text, the selector owns the reveal, and the timing stays adjustable without rebuilding the whole setup.",
+          "A practical drill is the letter-by-letter reveal from Adobe Learn. Build a text layer, add an animator, then use the Range Selector to reveal characters one at a time. Finish with motion blur and easing so the move feels fluent rather than mechanical."
+        ],
+        "takeaway": "Make the selector carry the timing and let motion blur do the softening.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Adobe Learn - Learn After Effects - Animate text letter by letter",
+            "https://www.adobe.com/learn/after-effects/web/animate-letter-by-letter?learnIn=1&utm_source=openai"
+          ],
+          [
+            "Adobe Learn - Learn After Effects - Create fluid text animations using motion blur and easing",
+            "https://www.adobe.com/learn/after-effects/web/create-fluid-text-animations?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night voltage, not sentimentality",
+        "title": "One track, three nearby doors",
+        "summary": "Warhorse gives the edition its forward lean; the adjacent doors stay in the same nocturnal lane without collapsing into the same emotional register.",
+        "paragraphs": [
+          "The clean source-backed pick is 2hollis\u2019 \"Warhorse,\" which appears on his official Apple Music page as a song associated with the 2026 Pirouette album. It fits the brief for edit flow and gym momentum: charged, mobile, and not over-litigated.",
+          "Two nearby doors: The Hellp\u2019s \"Here I Am\" brings sharper after-hours voltage, and Cuco\u2019s \"Amor De Siempre\" keeps the night soft without losing movement. Together they make a useful triangle\u2014clean propulsion, darker edge, and a more drift-friendly counterweight."
+        ],
+        "takeaway": "Choose the lane that matches the hour: propulsion, edge, or drift.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200e2hollis - Apple Music",
+            "https://music.apple.com/us/artist/2hollis/1535847112"
+          ],
+          [
+            "\u200eThe Hellp - Apple Music",
+            "https://music.apple.com/us/artist/the-hellp/1143680187"
+          ],
+          [
+            "\u200eCuco - Apple Music",
+            "https://music.apple.com/us/artist/cuco/1457270880?uo=4"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Provenance beats vibe",
+        "title": "Swiss-grid discourse as an internet subculture",
+        "summary": "When nothing date-specific is worth foregrounding, the better rabbit hole is an older internet obsession that still has teeth: design people arguing about grids as if they were ethics.",
+        "paragraphs": [
+          "The research notes point to Swiss-grid discourse as the safer evergreen lane. That makes sense: the internet has repeatedly turned orderly systems into identity markers, then into memes, then back into tools once the joke wears thin.",
+          "What keeps this subculture interesting is that it never stays merely nostalgic. A grid can be treated as a control surface, a theory of attention, or a way to resist the feed\u2019s appetite for chaos. In that sense, it behaves less like a trend and more like a durable language."
+        ],
+        "takeaway": "The internet\u2019s best subcultures are the ones that still explain how things work.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Editions Museum f\u00fcr Gestaltung Z\u00fcrich: Josef M\u00fcller-Brockmann. Edition I + II",
+            "https://eshop.museum-gestaltung.ch/?id=9286&lang=en&op=product&utm_source=openai"
+          ],
+          [
+            "Josef M\u00fcller-Brockmann - Kenneth Reitz",
+            "https://kennethreitz.org/knowledge/typography/type-designers/josef-muller-brockmann?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Cosmic scale, moral pressure",
+        "title": "Silver Surfer under visibility strain",
+        "summary": "Marvel\u2019s official reading lists keep the Silver Surfer anchored as Galactus\u2019s herald, which makes him a strong lens for sacrifice, distance, and the cost of seeing too much.",
+        "paragraphs": [
+          "Marvel\u2019s reading-list page explicitly frames Silver Surfer as the herald of Galactus and identifies Fantastic Four (1961) #48 as the first appearance of Silver Surfer and Galactus. That official anchor matters because it keeps the analysis tied to the comics rather than rumor or retroactive fan haze.",
+          "Visually, the character works because he turns scale into conscience. He is reflective, literally and morally: a body that catches light, a figure who registers what power costs, and a reminder that visibility can be a burden as much as a status."
+        ],
+        "takeaway": "Silver Surfer is at his strongest when treated as a visual ethics problem.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ],
+          [
+            "Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Judgment, not just rule-following",
+        "title": "Virtue ethics asks what discernment requires",
+        "summary": "Virtue ethics is useful here because it asks what sort of person one should be when procedure is necessary but not sufficient.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy describes virtue ethics as centered on virtues, vices, moral character, and moral wisdom or discernment. It is not primarily about ticking off rules; it is about the kind of practical judgment that makes rules usable in real conditions.",
+          "That makes it a strong lens for work, leadership, and creative decision-making alike. The question is not only, \"What is allowed?\" but \"What does good judgment require when the situation is messy, incomplete, or time-sensitive?\""
+        ],
+        "takeaway": "Character shows up in how you choose under pressure, not in how you sound after the fact.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Own the first move",
+        "title": "Become the person who notices earlier",
+        "summary": "The grounded challenge is not ambition for its own sake; it is disciplined attention to the first usable control.",
+        "paragraphs": [
+          "OSHA and NIOSH both rank controls in the same order: elimination, substitution, engineering controls, administrative controls, then PPE. That order matters because it shifts the burden away from hoping people endure risk and toward designing risk out earlier.",
+          "The leadership move is to write the control decision early. If the hazard changes, the answer should already be sitting on paper or in the plan\u2014not waiting to be invented mid-shift. That habit is both practical and ethical: it reduces improvisation and respects the people who carry the work."
+        ],
+        "takeaway": "Better judgment starts before the job starts.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Hierarchy of Controls",
+            "https://www.cdc.gov/niosh/learning/safetyculturehc/module-3/2.html?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf?utm_source=openai#page=1"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Winter work is a planning problem",
+        "title": "Plan exposure before the weather writes the plan",
+        "summary": "OSHA and NIOSH both treat hazard control as a ranked system, and OSHA is explicit that engineering and work-practice controls are primary for toxic exposures.",
+        "paragraphs": [
+          "OSHA\u2019s hierarchy of controls lists elimination, substitution, engineering controls, administrative controls, and PPE in that order; NIOSH uses the same ranking as the preferred way to protect workers. OSHA also states that engineering and work-practice controls are the primary means to reduce exposure to toxic chemicals as far as feasible, with respiratory protection used when those controls are infeasible or while they are being implemented.",
+          "For an Arctic industrial context, the practical field application is to treat winter exposure as a planning problem first. That means checking which controls can be moved earlier in the chain: can the hazard be removed, reduced, isolated, or reorganized before anyone is asked to rely on toughness or PPE as the main answer? This is a systems question, not a slogan."
+        ],
+        "takeaway": "The best cold-weather control is the one that keeps the weather from becoming the plan.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Hierarchy of Controls",
+            "https://www.cdc.gov/niosh/learning/safetyculturehc/module-3/2.html?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf?utm_source=openai#page=1"
+          ],
+          [
+            "Chemical Hazards and Toxic Substances - Controlling Exposure | Occupational Safety and Health Administration",
+            "https://www.osha.gov/chemical-hazards/controlling-exposure?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Map the hazard before the shift: identify the highest-level control available, then confirm what changes in equipment, sequencing, access, or exposure time are needed before PPE enters the conversation. Keep the discussion inside site procedures and stop short of task-level improvisation."
+          ],
+          [
+            "Question for the crew",
+            "What is the first control we can change before we ask people to carry the risk?"
+          ],
+          [
+            "Leadership lens",
+            "Model ranked controls out loud. If the team hears elimination, substitution, or engineering framed as the default search pattern, they are more likely to stop treating PPE as the opening move."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "Waxing toward the quarter",
+        "title": "A small moon, a clean interval",
+        "summary": "December 10, 2026 falls between NASA\u2019s listed New Moon and First Quarter dates, so the Moon reads as waxing crescent by phase-table inference.",
+        "paragraphs": [
+          "NASA\u2019s December 2026 skywatching page lists New Moon on Dec. 5 and First Quarter on Dec. 12, with the full Moon later in the month on Dec. 23. That places Dec. 10 in the waxing crescent window by straightforward inference from the phase table.",
+          "Symbolically, that fits the rest of the issue: not a climax, but a measurable gain in light. Cancer gets the mood of shelter, Scorpio the instinct for depth, and Cancer rising the emphasis on care and atmosphere\u2014but astrology here is reflection, not prediction."
+        ],
+        "takeaway": "This is a night for building signal, not demanding certainty.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "What's Up: December 2026 Skywatching Tips from NASA - NASA Science",
+            "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/"
+          ],
+          [
+            "NASA RP 1349 - Moon Phases",
+            "https://eclipse.gsfc.nasa.gov/TYPE/moonphase.html"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "The rabbit hole that still pays rent",
+        "title": "The grid as ethical and operational design",
+        "summary": "The most durable deep dive is not a meme but a system: how the grid became a way to reduce noise, assign responsibility, and keep meaning legible across mediums.",
+        "paragraphs": [
+          "M\u00fcller-Brockmann\u2019s grid remains interesting because it works across design, motion, and planning. It is an ordering device that can be read as ethical as much as visual: make relationships legible, reduce arbitrary drift, and force the page\u2014or the plan\u2014to account for itself.",
+          "That is why the grid keeps resurfacing in modern practice, from editorial layouts to motion systems to safety planning. Once you notice it, you start seeing the same logic everywhere: the good structure does not just look clean; it makes better decisions easier to repeat."
+        ],
+        "takeaway": "A good system is one that still makes sense when attention gets tired.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Editions Museum f\u00fcr Gestaltung Z\u00fcrich: Josef M\u00fcller-Brockmann. Edition I + II",
+            "https://eshop.museum-gestaltung.ch/?id=9286&lang=en&op=product&utm_source=openai"
+          ],
+          [
+            "Josef M\u00fcller-Brockmann - Kenneth Reitz",
+            "https://kennethreitz.org/knowledge/typography/type-designers/josef-muller-brockmann?utm_source=openai"
+          ],
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "THE BLUE HOUR \u2014 2026-12-09",
     "dek": "A near-new-moon edition about reduction, control order, and the kind of design that earns its own calm.",
     "palette": [

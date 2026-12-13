@@ -1,5 +1,315 @@
 [
   {
+    "title": "Blue Hour Edition — 2026-12-12",
+    "dek": "A cobalt dispatch on grids, selectors, cold-weather judgment, and the quiet discipline of noticing early.",
+    "palette": [
+      "#0B1D3A",
+      "#102A54",
+      "#163B73",
+      "#1E4B8F",
+      "#6E8FCB"
+    ],
+    "colorName": "Cobalt Midnight",
+    "word": "interval",
+    "wordMeaning": "a measured gap or spacing that gives structure, rhythm, and room for judgment",
+    "closing": "Good systems don’t erase pressure; they reduce the amount of improvisation pressure can demand.",
+    "challenge": [
+      "Sketch one page twice: once with a strict grid, once with loosened alignment, and note which version reads faster.",
+      "Build a 10-second After Effects type test using only a text selector change, not extra keyframes.",
+      "Audit one winter task and name its primary controls in OSHA’s hierarchy before you name any PPE.",
+      "Pick one weak signal you usually miss early, and write the first observable cue that would make it harder to ignore."
+    ],
+    "moon": {
+      "phase": "Waxing Crescent",
+      "theme": "small beginnings, disciplined pace, and the value of clean spacing",
+      "note": "For 2026-12-12, the lunar data point is a waxing crescent; planetary transits were not reliably sourced in this pass, so they’re left unclaimed."
+    },
+    "id": "2026-12-12",
+    "number": "016",
+    "date": "Saturday, December 12, 2026",
+    "shortDate": "12 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 7,
+    "song": {
+      "name": "Warhorse",
+      "artist": "2hollis",
+      "note": "A nocturnal catalog pull with forward motion and clean muscle—useful when the edit needs to move without losing its frame.",
+      "url": "https://music.apple.com/us/artist/2hollis/1535847112?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "The frame does not just hold content; it argues for it.",
+        "title": "Müller-Brockmann and the Useful Grid",
+        "summary": "Josef Müller-Brockmann remains the cleanest argument for the grid as an editorial tool rather than a decorative style.",
+        "paragraphs": [
+          "The Swiss-grid tradition still matters because it treats hierarchy as a problem of legibility, not ornament. In that sense, the grid is a decision system: it reduces ambiguity, organizes emphasis, and keeps the page from improvising around its own content. [S1][S11]",
+          "A practical principle follows from that: use the grid to make the page feel objective before it feels expressive. When the structure is clear, the design can afford restraint; when it is vague, decoration starts doing the work of thinking. [S1][S11]"
+        ],
+        "takeaway": "Let structure do some of the persuasion before you reach for style.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "The Swiss Grid",
+            "https://swissgrid.posterhouse.org/?utm_source=openai"
+          ],
+          [
+            "Josef Muller-Brockmann",
+            "https://researchprofiles.herts.ac.uk/en/publications/josef-muller-brockmann/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Selector first, chaos later.",
+        "title": "A Clean After Effects Drill for Moving Type",
+        "summary": "Adobe’s text-animation tools make a simple, controllable exercise: animate character behavior with a text animator and selector rather than keyframing every letter by hand.",
+        "paragraphs": [
+          "Adobe’s documentation shows that you can add text selectors via Animation > Add Text Selector and control character influence with Range, Wiggly, or Expression selectors. The useful habit here is to think in selectors, not clutter: many text motions only need a selector move, not a pile of extra animator keyframes. [S2]",
+          "Try a write-on exercise with Opacity on a text animator, then animate Start and End on a Range Selector until the phrase reveals itself cleanly. Keep the motion readable at the sentence level; the goal is control, not fireworks. Adobe’s reference material supports that exact selector-driven approach. [S2][S3]"
+        ],
+        "takeaway": "When text motion gets messy, move the control up a level.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "After Effects",
+            "https://helpx.adobe.com/content/dam/help/en/pdf/after_effects_reference.pdf?as_campaign=prodesigntools&as_camptype=&as_channel=affiliate&as_source=partnerize&clickref=&mv=affiliate&mv2=pz&utm_source=openai#page=468"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night forward motion, without losing shape.",
+        "title": "Three Doors Off the Current",
+        "summary": "A catalog-first set for edit flow and gym energy, with nearby lanes that keep the room nocturnal instead of sentimental.",
+        "paragraphs": [
+          "The anchor today is 2hollis’s “Warhorse,” which appears on the artist’s official Apple Music page as a 2026 track from *Pirouette*. It fits the kind of blue-lit momentum that wants to stay sharp, not glossy for its own sake. [S4]",
+          "If you want adjacent doors, Cuco’s “On Time” is a current-catalog option, while Lana Del Rey’s “Video Games” remains a stable catalog pull. Both can sit beside a harder, more kinetic track without flattening the mood. [S5][S6]",
+          "For gym edits, the useful contrast is energy versus drift: one track carries pace, another preserves atmosphere. That tension is the point, especially when the session or timeline needs motion without melodrama. [S4][S5][S6]"
+        ],
+        "takeaway": "Build a three-track lane: one push track, one drift track, one control track.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "‎2hollis - Apple Music",
+            "https://music.apple.com/us/artist/2hollis/1535847112?utm_source=openai"
+          ],
+          [
+            "‎Cuco - Apple Music",
+            "https://music.apple.com/us/artist/cuco/1457270880?utm_source=openai"
+          ],
+          [
+            "‎Video Games (Remastered) - Song with Lyrics by Lana Del Rey - Apple Music",
+            "https://music.apple.com/us/song/1442452472?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "A meme that arrived with a floor plan and a warning label.",
+        "title": "Planking and the Weird Life of a Provenance Meme",
+        "summary": "Planking is one of those internet behaviors that became a meme with a traceable origin, a social life, and a real-world safety tail.",
+        "paragraphs": [
+          "Know Your Meme identifies planking as the “Lying Down Game,” frames it as a participatory photo meme, and traces its 2011 resurgence on Facebook. That makes it a rare internet object with a provenance story you can actually follow instead of only a vibe. [S8]",
+          "The interesting part is that the meme’s spread eventually touched dangerous copycat behavior, which gives it a second life as an example of how online performance can cross into physical risk. In other words, it is not just a joke about stillness; it is a case study in how fast formats move through bodies. [S9][S8]"
+        ],
+        "takeaway": "Some memes are not only aesthetic artifacts; they are behavior patterns with consequences.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Planking | Know Your Meme",
+            "https://knowyourmeme.com/memes/planking?utm_source=openai"
+          ],
+          [
+            "Lying Down Game | Know Your Meme",
+            "https://knowyourmeme.com/memes/lying-down-game?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "The cleanest Marvel problems are visual before they are narrative.",
+        "title": "When Visibility Becomes the Conflict",
+        "summary": "Rather than chase rumors, this edition uses Marvel as a visual-analysis lane: distance, sacrifice, and what it costs to be seen clearly.",
+        "paragraphs": [
+          "A strong Marvel reading here is not about breaking news; it is about the ethics of visibility. Characters like Spider-Man or Silver Surfer can be read through strain, distance, and the burden of being legible to others while carrying more than they can say. [S9]",
+          "That lens is useful because it keeps the analysis grounded in form: silhouette, spacing, and the way a figure holds itself against a field. Marvel’s best images often work because they stage moral pressure visually before the script explains it. [S9]"
+        ],
+        "takeaway": "Use Marvel as a laboratory for seeing how image, sacrifice, and legibility interact.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Lying Down Game | Know Your Meme",
+            "https://knowyourmeme.com/memes/lying-down-game?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Judgment is not a slogan; it is a practiced habit.",
+        "title": "Virtue Ethics and the Discipline of Noticing",
+        "summary": "Virtue ethics asks what kind of person can reliably judge well under pressure, not just which rule applies in a vacuum.",
+        "paragraphs": [
+          "The useful philosophical question is simple: what kind of person notices weak signals early, and what habits make that noticing more reliable under stress? That is a virtue-ethics question because it centers formation, not mere compliance. [S11]",
+          "The grid metaphor fits here too. Good judgment, like good layout, depends on disciplined spacing: between impulse and action, between signal and noise, between what is urgent and what is merely loud. The point is not perfect certainty; it is steadier perception. [S1][S11]"
+        ],
+        "takeaway": "Judgment improves when attention is trained before the moment arrives.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "The Swiss Grid",
+            "https://swissgrid.posterhouse.org/?utm_source=openai"
+          ],
+          [
+            "Josef Muller-Brockmann",
+            "https://researchprofiles.herts.ac.uk/en/publications/josef-muller-brockmann/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "The most durable control is the one you choose early.",
+        "title": "Become the Person Who Writes the Control Early",
+        "summary": "A grounded leadership habit: decide what the system will depend on before the system is under pressure.",
+        "paragraphs": [
+          "The practical insight from both the grid and the selector is that early decisions carry load later. If you define structure before the work gets noisy, the work doesn’t need to invent its own rules midstream. [S1][S2]",
+          "That is a useful becoming question: what habit would make you less reactive tomorrow? Often the answer is not intensity, but precommitment—naming the control, setting the sequence, and letting the system absorb some of the burden. [S1][S2]"
+        ],
+        "takeaway": "Lead by reducing the amount of improvisation required when conditions change.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "The Swiss Grid",
+            "https://swissgrid.posterhouse.org/?utm_source=openai"
+          ],
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Cold weather is a planning problem, not a toughness test.",
+        "title": "Field Notes: Plan the Exposure Before the Weather Does",
+        "summary": "OSHA’s cold-stress guidance frames winter work as a recognized hazard problem with a hierarchy of controls, not a matter of grit.",
+        "paragraphs": [
+          "OSHA says workers exposed to cold can face frostbite, hypothermia, trench foot, and chilblains. Its guidance recommends engineering controls, safe work practices, PPE, warm-up breaks, dry clothing, and monitoring workers; it also notes that OSHA does not have a specific cold-stress standard, though employers still have a duty to protect workers from recognized hazards under the OSH Act. [S12][S13]",
+          "OSHA’s hierarchy of controls ranks elimination, substitution, engineering controls, administrative controls, and PPE from most to least effective. For Arctic or winter work, that means planning exposure time, building in warm breaks, keeping clothing dry, and watching for symptoms instead of treating PPE as the whole answer. [S14][S15]",
+          "Practical field application: before the shift, identify which control is carrying the most risk reduction, what happens if that control fails, and where the backup lives in the plan. That keeps the crew focused on prevention rather than rescue. [S12][S14][S15]"
+        ],
+        "takeaway": "Cold stress belongs in the plan long before it shows up on the skin.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Cold Stress Guide | Occupational Safety and Health Administration",
+            "https://www.osha.gov/emergency-preparedness/guides/cold-stress?utm_source=openai"
+          ],
+          [
+            "Winter Weather - Cold Stress | Occupational Safety and Health Administration",
+            "https://www.osha.gov/winter-weather%2Fcold-stress?utm_source=openai"
+          ],
+          [
+            "OSHA Job Hazard Analysis Resource Guide",
+            "https://www.osha.gov/sites/default/files/resource_jha_guide.pdf?utm_source=openai#page=2"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Before winter work starts, map the main cold-stress controls in order: what is eliminated, what is engineered, what is administrative, and what still depends on PPE. Build warm-up breaks, dry-clothing checks, symptom awareness, and supervisor monitoring into the plan rather than treating them as extras."
+          ],
+          [
+            "Question for the crew",
+            "What control are we depending on first today, and what breaks if that first layer fails?"
+          ],
+          [
+            "Leadership lens",
+            "The strongest cold-weather leadership is visible before the shift starts: it turns hazard recognition into a plan, and the plan into behavior."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "A small moon fits the season.",
+        "title": "Waxing Crescent, with Transits Left Unclaimed",
+        "summary": "The date lands in a waxing-crescent moon phase, with planetary transits not reliably sourced in this pass.",
+        "paragraphs": [
+          "The U.S. Naval Observatory lists a new moon on 2026-12-09 00:52 UT, placing 2026-12-12 in the waxing-crescent window rather than anywhere near a full moon. Timeanddate’s December 2026 lunar calendar for Washington, DC corroborates that the moon is waxing crescent on Dec. 12. [S16][S17]",
+          "Astrologically, that is a symbolic interval for accumulation, initiation, and careful pacing. It is not science or prediction; it is a reflective frame for the Cancer sun, Scorpio moon, Cancer rising lens you asked for. [S16][S17]",
+          "Reliable planetary-transit data were not available in the source set for this pass, so they are left unclaimed rather than improvised. That restraint is consistent with the rest of the edition: name what can be verified, and leave the rest alone. [S16][S18]"
+        ],
+        "takeaway": "Let the moon be a cue for pacing, not a claim about fate.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=t&nump=5&submit=Get+Data&utm_source=openai"
+          ],
+          [
+            "Moonrise, Moonset, and Moon Phase in Washington DC, December 2026",
+            "https://www.timeanddate.com/moon/usa/washington-dc?month=12&utm_source=openai"
+          ],
+          [
+            "Moon Phases 2026 – Lunar Calendar for Gaithersburg, Maryland, USA",
+            "https://www.timeanddate.com/moon/phases/usa/gaithersburg?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole with straight edges.",
+        "title": "The Swiss Grid as an Engine for Clear Thinking",
+        "summary": "The deepest thread in this edition is the grid itself: a system that makes hierarchy legible, lowers ambiguity, and travels across mediums.",
+        "paragraphs": [
+          "The Swiss grid survives because it solves a stubborn problem: how to keep content clear when the content changes. In that sense, it is less a visual style than a decision discipline, one that makes order visible before anyone notices the design. [S1][S11]",
+          "That idea scales surprisingly well beyond graphic design. Whether you are animating type, planning exposure in cold weather, or deciding what a team should rely on first, the underlying question is the same: where does control live, and how early can you make it explicit? [S2][S14][S15]",
+          "The grid’s real power is ethical as much as visual. It favors accountability, reduces hidden improvisation, and makes the structure answerable to the work rather than the other way around. That is why it keeps resurfacing in design discourse long after the original formal language was set down. [S1][S11]"
+        ],
+        "takeaway": "The best systems don’t just look orderly; they make judgment easier to practice.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "The Swiss Grid",
+            "https://swissgrid.posterhouse.org/?utm_source=openai"
+          ],
+          [
+            "Josef Muller-Brockmann",
+            "https://researchprofiles.herts.ac.uk/en/publications/josef-muller-brockmann/?utm_source=openai"
+          ],
+          [
+            "OSHA Job Hazard Analysis Resource Guide",
+            "https://www.osha.gov/sites/default/files/resource_jha_guide.pdf?utm_source=openai#page=2"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "December 10, 2026 — Discernment in the Grid",
     "dek": "A cobalt edition on order, exposure, and the kind of judgment that survives weather, noise, and the feed.",
     "palette": [

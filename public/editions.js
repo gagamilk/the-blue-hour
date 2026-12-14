@@ -1,5 +1,301 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "Blue Hour Edition \u2014 December 13, 2026",
+    "dek": "A cobalt dispatch for the week\u2019s thin moon: one controlled disturbance in the layout, one clean motion workflow, and one way to notice the hazard before it notices you.",
+    "palette": [
+      "#071A33",
+      "#123B6E",
+      "#2D6FB7",
+      "#78A9D6",
+      "#D9E7F5"
+    ],
+    "colorName": "Midnight Cobalt",
+    "word": "threshold",
+    "wordMeaning": "the point of entering or beginning; the place where a condition starts to change",
+    "closing": "Build the frame so it can absorb a little disorder, and build your day so the first weak signal counts as real.",
+    "challenge": [
+      "Set up one layout with a single intentional deviation instead of perfect symmetry.",
+      "Animate a one-line title with one selector only, then stop and check readability before adding complexity.",
+      "Before your next shift, name one control you would move earlier in the plan.",
+      "Save one liminal-space image that feels architectural, not merely eerie."
+    ],
+    "moon": {
+      "phase": "waxing crescent",
+      "theme": "first light after the reset",
+      "note": "NASA\u2019s 2026 lunar calendar places December 13 between new moon and first quarter; planetary transits were not available in the authoritative sources used here. Astrology is symbolic reflection, not prediction."
+    },
+    "id": "2026-12-13",
+    "number": "017",
+    "date": "Sunday, December 13, 2026",
+    "shortDate": "13 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "Video Games",
+      "artist": "Lana Del Rey",
+      "note": "A catalog anchor for late edits and low-lit focus\u2014slow-glow, not slump. Three nearby doors: Cuco\u2019s \u201cTime Machine,\u201d The Hellp\u2019s \u201cHere I Am,\u201d and Miley Cyrus\u2019s \u201cFlowers,\u201d all sourced from their Apple Music pages.",
+      "url": "https://music.apple.com/us/artist/lana-del-rey/464296584?uo=4&utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Order first. Then the crack in the pattern.",
+        "title": "Vera Moln\u00e1r and the Productive Disturbance",
+        "summary": "Vera Moln\u00e1r is the right antidote to dead-grid thinking: a system-based artist whose work lets a small, controlled amount of disorder do real compositional work.",
+        "paragraphs": [
+          "The V&A describes Moln\u00e1r as a generative-art pioneer, and Thaddaeus Ropac frames her practice as rule-governed, chance-aware, and built on the tension between structure and variation. That combination is useful because it refuses the false choice between rigidity and chaos.",
+          "The design principle here is simple enough to use: build the system first, then allow one controlled disturbance per layout or sequence. In practice, that can mean a slight offset, a single broken alignment, or one unexpected tonal shift that keeps the whole field alive.",
+          "For an editor, typographer, or motion designer, Moln\u00e1r is a reminder that discipline is not sameness. It is a framework sturdy enough to survive one deliberate exception without collapsing into noise."
+        ],
+        "takeaway": "Use structure as a platform for one meaningful deviation, not as a cage.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Degrees of Disruption: Vera Molnar and Generative Art - Display at V&A South Kensington \u00b7 V&A",
+            "https://www.vam.ac.uk/exhibitions/degrees-of-disruption-vera-molnar-and-generative-art?utm_source=openai"
+          ],
+          [
+            "Vera Molnar | 1% Disorder | Thaddaeus Ropac",
+            "https://ropac.net/exhibitions/819-vera-molnar?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Readable first. Fancy second.",
+        "title": "A Clean After Effects Text Drill",
+        "summary": "Adobe\u2019s official text workflow is still the cleanest place to start: one animator, one selector, one readable pass before anything ornamental enters the room.",
+        "paragraphs": [
+          "Adobe\u2019s After Effects docs say text animation is built from animators and selectors, with the selector determining how much each character is affected. That means you can keep the setup legible instead of stacking chaos on top of chaos.",
+          "Try a Position animator on a single text layer with a Range Selector, then preview the motion before adding a second selector. The point is not speed; it is making sure the first pass reads clearly enough to support a second layer of movement.",
+          "Adobe also recommends motion blur for smoother, more natural animation, and its official text-animation pages remain the reference for this workflow. The discipline is to make the type move with intent, not to make the controls multiply before you can read the result."
+        ],
+        "takeaway": "Build with one selector, verify legibility, then scale the complexity.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Assorted animation tools in After Effects",
+            "https://helpx.adobe.com/my_en/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night voltage, but still composed.",
+        "title": "One Track, Three Nearby Doors",
+        "summary": "Lana Del Rey\u2019s \u201cVideo Games\u201d stays the center of gravity here, with three catalog-adjacent discoveries that keep the same nocturnal mood without collapsing into copycat drift.",
+        "paragraphs": [
+          "\u201cVideo Games\u201d works as a catalog anchor because it carries slow momentum without losing shape. It is the kind of track that can sit under an edit, a long drive, or a late session without demanding a hard emotional peak.",
+          "Nearby, Cuco\u2019s \u201cTime Machine\u201d brings a nostalgic glide, The Hellp\u2019s \u201cHere I Am\u201d adds sharper nocturnal voltage, and Miley Cyrus\u2019s \u201cFlowers\u201d keeps the energy self-possessed and forward-leaning. These are useful not as a playlist thesis, but as three different ways to keep motion alive after dark.",
+          "For gym energy, the lane is steady rather than explosive; for edit inspiration, it is about clean pacing and atmospheric control. The contrast matters: catalog anchors keep a room coherent, while adjacent tracks widen the palette without changing the temperature too much."
+        ],
+        "takeaway": "Keep one anchor track and use adjacent songs to tune the room, not to replace it.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eLana Del Rey - Apple Music",
+            "https://music.apple.com/us/artist/lana-del-rey/464296584?uo=4&utm_source=openai"
+          ],
+          [
+            "\u200eCuco - Apple Music",
+            "https://music.apple.com/us/artist/cuco/1457270880?utm_source=openai"
+          ],
+          [
+            "\u200eThe Hellp - Apple Music",
+            "https://music.apple.com/us/artist/the-hellp/1143680187?utm_source=openai"
+          ],
+          [
+            "\u200eMiley Cyrus - Apple Music",
+            "https://music.apple.com/us/artist/miley-cyrus/137057909?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Not just empty rooms\u2014context in a new frame.",
+        "title": "Liminal Spaces as Provenance, Not Vibe",
+        "summary": "The stronger reading of liminal-space imagery is not \u201cweird empty places,\u201d but a familiar place removed from its usual context until it feels suspended between states.",
+        "paragraphs": [
+          "Know Your Meme traces liminal-space imagery to the post-Backrooms wave, while the J-STAGE paper defines it as an internet meme that blurs the boundary between the ordinary and the extraordinary. That provenance matters because it explains why the images feel so charged: they are ordinary spaces rendered out of context.",
+          "The best liminal images are not merely spooky. They make architecture, waiting, vacancy, and transit feel like evidence of a missing script. The affect comes from the gap between what the space is supposed to do and what it is doing now.",
+          "That is why the meme has outlasted several aesthetic cycles. It gives people a language for uncertainty that is spatial rather than verbal\u2014something you can recognize immediately, even when you can\u2019t quite name it."
+        ],
+        "takeaway": "Liminal space survives because it turns context loss into a visual grammar.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Liminal Spaces / Images With Elegiac Auras / Dreamcore | Know Your Meme",
+            "https://knowyourmeme.com/memes/cultures/liminal-spaces-images-with-elegiac-auras-dreamcore?utm_source=openai"
+          ],
+          [
+            "\u5916\u90e8\u3078\u901a\u305a\u308b\u30ea\u30df\u30ca\u30eb\u30b9\u30da\u30fc\u30b9 \u30ce\u30b9\u30bf\u30eb\u30b8\u30a2\u306b\u304a\u3051\u308b\u30c8\u30e9\u30a6\u30de\u69cb\u9020\u3068\u82b8\u8853\u7684\u5c55\u958b",
+            "https://www.jstage.jst.go.jp/article/cocreationology/6/1/6_1/_article/-char/en?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Distance, responsibility, and what the frame can hold.",
+        "title": "Silver Surfer, Spider-Man, and Visibility",
+        "summary": "Marvel\u2019s official materials make Silver Surfer the cleaner analysis lane here: not rumor, just the long arc of a herald moving between power and consequence.",
+        "paragraphs": [
+          "Marvel\u2019s reading-list page identifies Silver Surfer as Galactus\u2019s herald and ties the character to *Fantastic Four* #48. That origin is useful because it frames him as both messenger and witness\u2014someone shaped by proximity to force larger than himself.",
+          "Spider-Man, in Marvel\u2019s character framing, carries a different pressure: responsibility, danger-sense, and agile response under visibility strain. Put together, the two characters give a useful contrast between cosmic distance and street-level urgency.",
+          "That contrast is why the Surfer remains such a sharp visual-analysis subject. He is almost always defined by scale, sacrifice, and the cost of carrying knowledge across a vast field, while Spider-Man turns the same question inward: what do you do when the problem is immediate and you can\u2019t look away?"
+        ],
+        "takeaway": "Marvel\u2019s official framing gives you a clean study in scale: cosmic sacrifice versus local responsibility.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ],
+          [
+            "SPIDER-MAN (PETER PARKER) (MARVEL RIVALS)",
+            "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_MarvelRivals_20241220.pdf?utm_source=openai#page=15"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "The first weak signal is never just operational.",
+        "title": "Thresholds and Virtue Ethics",
+        "summary": "Threshold is a good philosophical word because it names both entry and onset: the point where something begins to matter, not just the point where it becomes obvious.",
+        "paragraphs": [
+          "Merriam-Webster\u2019s definition gives threshold a double life: a doorway sill and the point at which a process or effect begins. That makes it a strong symbolic word for virtue ethics, where character is often revealed before the big event, at the edge of what looks easy to ignore.",
+          "The question is not whether you can handle the crisis once it arrives. The question is whether you treat the first weak signal as morally important\u2014or merely as a nuisance that can wait until later.",
+          "Virtue ethics is interested in what kind of person you are becoming through repeated attention, repeated judgment, and repeated restraint. On that view, the threshold is where character starts to show, not where it gets announced."
+        ],
+        "takeaway": "Character is visible at the point where you first decide whether the weak signal matters.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Threshold Definition & Meaning - Merriam-Webster",
+            "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1556789/download-documents?artifactId=7AzaLC4FVKvpza0l7YgihaJrxUA53MbZCNC8joUiRST8_orKcqGQNJ0&utm_source=openai#page=1"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Leadership is visible before conditions turn rough.",
+        "title": "Write the Change Early",
+        "summary": "A grounded challenge for the day: decide what you would actually change before the shift starts, not after the weather or workload makes the choice for you.",
+        "paragraphs": [
+          "OSHA\u2019s recommended practices emphasize using the hierarchy of controls to prioritize stronger hazard controls rather than depending on weaker last-step measures. The practical lesson is not theatrical courage; it is early decision-making.",
+          "That means naming the change before conditions worsen. If something needs a control moved earlier, a step removed, or a plan simplified, leadership shows up in the moment you write it down\u2014not after you have already run out of margin.",
+          "For creative work, the same logic holds. The best edits, systems, and teams are usually the ones that decide sooner, because waiting for friction to force the issue is still a decision\u2014just a late one."
+        ],
+        "takeaway": "Decide earlier than your discomfort wants you to.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Recommended Practices for Safety and Health Programs",
+            "https://www.osha.gov/sites/default/files/publications/OSHA3885.pdf?utm_source=openai#page=25"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Cold is not a mood; it is an exposure variable.",
+        "title": "North-Slope Thinking: Plan the Exposure",
+        "summary": "For Arctic and North Slope work, OSHA and NIOSH both frame cold as a hazard that needs planning, not a comfort issue that can be negotiated later.",
+        "paragraphs": [
+          "OSHA\u2019s cold-stress guidance says employers should know the wind chill temperature so they can gauge exposure risk and plan work safely. NIOSH\u2019s hierarchy-of-controls guidance also makes clear that hazard control should follow the preferred order of elimination, substitution, engineering controls, work practices, and then PPE.",
+          "The field lesson is straightforward: treat cold stress as an exposure problem. On the North Slope, weather is not background; it is part of the job\u2019s risk profile, and the plan needs to account for it before the shift starts.",
+          "Practical application: check wind chill, think through exposure time, and compare control options before the crew is committed. Crew question: what control would you move earlier if the weather window shrank by half? Leadership lens: controls beat heroics, and planning beats improvisation."
+        ],
+        "takeaway": "Plan the exposure before the weather writes the plan.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fhierarchy%2Fdefault.html&utm_source=openai"
+          ],
+          [
+            "Winter Weather - Cold Stress | Occupational Safety and Health Administration",
+            "https://www.osha.gov/winter-weather/cold-stress?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Check wind chill as part of pre-job planning, evaluate exposure time against the hazard, and choose the strongest feasible controls before committing the crew to the window."
+          ],
+          [
+            "Question for the crew",
+            "What control would you move earlier if the weather window shrank by half?"
+          ],
+          [
+            "Leadership lens",
+            "Controls beat heroics; leadership shows up in the early, boring decisions that reduce exposure before the shift begins."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "A thin moon, a quiet hinge.",
+        "title": "Waxing Crescent on December 13",
+        "summary": "NASA\u2019s 2026 lunar calendar places December 13 between new moon and first quarter, which makes it a waxing-crescent date.",
+        "paragraphs": [
+          "The authoritative moon-phase sources checked here support the date clearly: NASA\u2019s calendar puts December 13, 2026 in the waxing-crescent interval, and timeanddate shows the same lunation with the new moon at the start of the cycle and first quarter approaching a few days later.",
+          "That gives the day a fitting symbolic tone for a Cancer sun, Scorpio moon, Cancer rising lens: private, inward, and attentive to what is just beginning to take shape. Astrology here is interpretive only, not predictive science.",
+          "Planetary transits were not available in the authoritative sources used for this edition, so they remain unclaimed. The moon, at least, is doing the quiet kind of work: visible enough to orient you, small enough to leave room for the next phase."
+        ],
+        "takeaway": "The moon is in the beginning phase; the rest of the sky was not reliably sourced here.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "2026 NASA Science Calendar",
+            "https://assets.science.nasa.gov/content/dam/science/cds/creative/calendars/2026/2026%20NASA%20Science%20Planning%20Guide%20%28print%20resolution%29.pdf?emrc=6a2c415b0937f#page=27"
+          ],
+          [
+            "Moon Phases 2026 \u2013 Lunar Calendar",
+            "https://www.timeanddate.com/moon/phases/?n=0"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole with useful aftertaste.",
+        "title": "Liminal Space as an Interface for Memory",
+        "summary": "The best deep dive today is liminal space as a study in context collapse: ordinary architecture turned into an emotional interface by the removal of purpose, people, and noise.",
+        "paragraphs": [
+          "The J-STAGE paper and Know Your Meme together show why liminal-space imagery keeps working. It is not just nostalgia for empty hallways or fluorescent rooms; it is a visual system for uncertainty, where familiar spaces are made strange by the loss of function.",
+          "That makes it useful beyond internet culture. Designers can borrow its logic when they want to suggest waiting, transition, or suspended attention without spelling those states out directly. The environment itself becomes the message.",
+          "The rabbit hole is worth keeping because it treats vacancy as information. Once you see that, empty rooms stop being empty; they become evidence of a passage, a pause, or a threshold that has already been crossed."
+        ],
+        "takeaway": "Liminal space endures because it makes transition visible.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Liminal Spaces / Images With Elegiac Auras / Dreamcore | Know Your Meme",
+            "https://knowyourmeme.com/memes/cultures/liminal-spaces-images-with-elegiac-auras-dreamcore?utm_source=openai"
+          ],
+          [
+            "\u5916\u90e8\u3078\u901a\u305a\u308b\u30ea\u30df\u30ca\u30eb\u30b9\u30da\u30fc\u30b9 \u30ce\u30b9\u30bf\u30eb\u30b8\u30a2\u306b\u304a\u3051\u308b\u30c8\u30e9\u30a6\u30de\u69cb\u9020\u3068\u82b8\u8853\u7684\u5c55\u958b",
+            "https://www.jstage.jst.go.jp/article/cocreationology/6/1/6_1/_article/-char/en?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Blue Hour Edition \u2014 2026-12-12",
     "dek": "A cobalt dispatch on grids, selectors, cold-weather judgment, and the quiet discipline of noticing early.",
     "palette": [

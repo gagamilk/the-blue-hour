@@ -1,5 +1,321 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "December 15, 2026 \u2014 The frame, the cue, the control",
+    "dek": "A cobalt dispatch for the middle of winter: one restrained palette, one catalog track, and ten ways to keep clarity from dissolving into mood.",
+    "palette": [
+      "#0B1F3A",
+      "#123B67",
+      "#1E5A8A",
+      "#7FA9C9",
+      "#D9E6F2"
+    ],
+    "colorName": "cobalt midnight frost",
+    "word": "phronesis",
+    "wordMeaning": "practical wisdom: judgment trained to choose well under messy conditions, not just to intend well.",
+    "closing": "Clarity is not the absence of pressure; it is the habit of choosing the right frame, the right control, and the right cue before the room gets louder.",
+    "challenge": [
+      "Repeat one visual motif twice, then break it once.",
+      "Turn one cold-stress control into a pre-start crew question.",
+      "Build a 20-second motion test around rhythm, not ornament.",
+      "Keep today\u2019s moon note source-bound: waxing crescent, no unverified planet claims."
+    ],
+    "moon": {
+      "phase": "waxing crescent",
+      "theme": "threshold light",
+      "note": "The U.S. Naval Observatory\u2019s phase table places December 15, 2026 between the Dec. 9 new moon and the Dec. 17 first quarter; NASA\u2019s December skywatching notes also put the Geminids at their peak a little earlier, so this is a quiet crescent night rather than a peak event night. Planetary transits were unavailable from the verified source set."
+    },
+    "id": "2026-12-15",
+    "number": "018",
+    "date": "Tuesday, December 15, 2026",
+    "shortDate": "15 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "n\u00fcyork",
+      "artist": "Fcukers",
+      "note": "A current-catalog pull with after-hours voltage; useful for edit flow and gym momentum without flattening the room.",
+      "url": "https://music.apple.com/us/album/n%C3%BCyork-single/6789592346?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Reduction that still moves",
+        "title": "Saul Bass and the useful break",
+        "summary": "Saul Bass remains a strong evergreen model for editorial restraint: clear forms, high contrast, and an idea that survives across posters, title sequences, and record covers.",
+        "paragraphs": [
+          "MoMA identifies Saul Bass as an American designer with work spanning film posters and record-cover design, which is part of why he still reads as more than a style reference. He is a cross-medium thinker: the same reduction that works in a title sequence can also hold on a printed page. [S1]",
+          "Use MoMA\u2019s design vocabulary as the practical takeaway: rhythm is repetition, emphasis is contrast and scale. In a winter edition like this one, that becomes a concrete rule\u2014repeat one visual element enough to establish order, then break it once so the reader knows where to look. [S2]",
+          "That principle is useful because it scales from a headline system to a motion comp to a thumbnail. The point is not \u201cminimalism\u201d as a vibe; it is controlled emphasis that keeps a composition legible under low light and low patience. [S2]"
+        ],
+        "takeaway": "Build with repetition first, then earn attention with one deliberate interruption.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Saul Bass | MoMA",
+            "https://www.moma.org/artists/372-saul-bass?utm_source=openai"
+          ],
+          [
+            "THE PRINCIPLES OF DESIGN",
+            "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Vocabulary_for_Discussing_Art.pdf?utm_source=openai#page=2"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Rhythm before ornament",
+        "title": "A selector-style motion drill",
+        "summary": "A clean motion pass can be built around rhythm and emphasis rather than layer clutter: one repeated movement, one timed break, one readable hierarchy.",
+        "paragraphs": [
+          "Set up a short text comp and animate it as a system rather than as a stack of individual tricks. The logic comes from MoMA\u2019s definitions of rhythm and emphasis: repeat a line, shape, or timing pattern so the eye recognizes order, then use scale or contrast to mark the moment that matters. [S2]",
+          "Practical exercise: build a three-line type move with the same easing on all lines, then offset only the last line by a small amount so it lands as the accent. Keep the motion simple enough that you can tell, at a glance, whether the hierarchy is doing its job. [S2]",
+          "I\u2019m not naming a new official AE tutorial here because none was supplied in the source catalog. Treat that absence as part of the discipline: technique can still be rigorous when the reference frame is design logic instead of a link chase. [S2]"
+        ],
+        "takeaway": "Make the timeline readable before you make it impressive.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "THE PRINCIPLES OF DESIGN",
+            "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Vocabulary_for_Discussing_Art.pdf?utm_source=openai#page=2"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night pull",
+        "title": "One track, three nearby doors",
+        "summary": "Fcukers\u2019 \u201cn\u00fcyork\u201d is the anchor: current-catalog, nocturnal, and active enough for an edit session or a gym reset. The adjacent doors keep the same after-hours voltage without pretending they are the same record.",
+        "paragraphs": [
+          "Primary pick: Fcukers \u2014 \u201cn\u00fcyork.\u201d Apple Music lists it as a 2026 single, and the artist page confirms it belongs to the group\u2019s current catalog rather than a rumor or a misread post. [S3, S23]",
+          "Nearby door one: The Hellp \u2014 \u201cHere I Am.\u201d Apple Music\u2019s song page lists it as a single, and it fits the sharper, more angular end of the late-night lane. [S4]",
+          "Nearby door two: Cuco \u2014 \u201cTime Machine.\u201d Apple Music\u2019s *Fantasy Gateway* page includes the track, which gives the section a more reflective pull without turning it into a slowdown. Nearby door three, if you want a softer turn, is Dream, Ivory\u2019s catalog on *When You Come Back I Have So Much To Tell You*\u2014useful if the night needs atmosphere more than bite. [S5, S7]"
+        ],
+        "takeaway": "Keep the anchor track current, then choose adjacent songs by energy and texture, not by label similarity.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200en\u00fcyork - Single - Album by Fcukers - Apple Music",
+            "https://music.apple.com/us/album/n%C3%BCyork-single/6789592346?utm_source=openai"
+          ],
+          [
+            "\u200eHere I Am - Song by The Hellp - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1845205471?utm_source=openai"
+          ],
+          [
+            "\u200eFantasy Gateway - Album by Cuco - Apple Music",
+            "https://music.apple.com/us/album/fantasy-gateway/1620992391?at=10l4PB&ct=bestAlbumsAM&uo=4&utm_source=openai"
+          ],
+          [
+            "\u200eWhen You Come Back I Have So Much To Tell You - Album by Dream, Ivory - Apple Music",
+            "https://music.apple.com/us/album/when-you-come-back-i-have-so-much-to-tell-you/1806517685?utm_source=openai"
+          ],
+          [
+            "\u200eFcukers - Apple Music",
+            "https://music.apple.com/us/artist/fcukers/1679474991?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Provenance over aesthetic mush",
+        "title": "Vaporwave as a source problem",
+        "summary": "Vaporwave lasts because it is more than a look: scholarship treats it as an online subculture built from recycled commercial media, internet circulation, and estranged nostalgia.",
+        "paragraphs": [
+          "A useful way to frame vaporwave is as provenance, not vibe. Scholarly sources describe it as a music subculture that reworks late-capitalist imagery and sound, with its internet-native circulation part of the form itself rather than a side effect. [S8, S9]",
+          "That matters because the style can be flattened into pastel wallpaper if its source logic is forgotten. The stronger reading is historical: consumer culture, corporate branding, and early web aesthetics get sampled, looped, and made strange until the interface itself starts to feel haunted. [S10]",
+          "In other words, vaporwave endures when it stays legible as a record of digital afterlife. Once it becomes only palette and chrome, it loses the provenance that made it interesting in the first place. [S8, S10]"
+        ],
+        "takeaway": "Treat the subculture as a chain of sources and recirculations, not just a mood board.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "VaporwavePolitics, Protest, and Identity",
+            "https://online.ucpress.edu/jpms/article-abstract/30/4/123/106377/VaporwavePolitics-Protest-and-Identity?utm_source=openai"
+          ],
+          [
+            "Reconstructed NostalgiaAesthetic Commonalities and Self-Soothing in Chillwave, Synthwave, and\u00a0Vaporwave",
+            "https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and?utm_source=openai"
+          ],
+          [
+            "online subculture,\u201d Georgina Born and Christopher Haworth remark, \u201cembodies the participatory, user-generated content ethos of \u2018web 2.0\u2019.\u201d\u2075\u2078 Both musically and visually, its aesthetic is inspired by Western commercial culture of the late-1980s and 1990s, with an emphasis on corporate branding, consumerism, new technology (especially from Asia), and the early World Wide Web. Vaporwave's retrofuturist imagery has led to it being regarded as both nostalgic and utopian; its nostalgia being for the technologically liberated future envisaged in the 1990s, which never quite materialised.\u2075\u2079",
+            "https://ojs.wgtn.ac.nz/jnzs/article/download/9910/8704?utm_source=openai#page=12"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Cosmic scale, visible cost",
+        "title": "Spider-Man and Silver Surfer as visual problems",
+        "summary": "Marvel\u2019s official material gives two strong analytical lanes: Spider-Man as public selfhood under risk, and Silver Surfer as the cleanest example of scale, distance, and sacrifice.",
+        "paragraphs": [
+          "Marvel\u2019s character material describes Peter Parker gaining wall-crawling, Spider-Sense, and proportional abilities after the radioactive spider bite, and using them with a responsibility frame. That makes Spider-Man a useful visual-analysis subject: he is not just a hero in motion, he is a figure whose visibility is always part of the conflict. [S12]",
+          "For the cosmic end of the spectrum, Marvel\u2019s reading list for *The Heralds of Galactus* identifies Silver Surfer as an enigmatic herald and places him in the same large-scale moral universe as Galactus. That makes him a clean study in distance: power, service, and isolation rendered as design language. [S11]",
+          "The comparison is useful because both figures turn form into ethics. Spider-Man shows what it means to act in public under pressure; Silver Surfer shows what it costs to stay legible when the scale of the problem gets much larger than the body. [S11, S12]"
+        ],
+        "takeaway": "Marvel works best here when the character design is read as a moral structure, not just a costume.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ],
+          [
+            "SPIDER-MAN (PETER PARKER) (MARVEL RIVALS)",
+            "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_MarvelRivals_20241220.pdf?utm_source=openai#page=15"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Judgment before rules",
+        "title": "Virtue ethics and the messy middle",
+        "summary": "Virtue ethics is the right frame when the right intention is clear but the means are not. The question is not whether you want the good; it is whether your habits can carry it there.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy centers virtue, practical wisdom, and flourishing as core ideas in virtue ethics. That makes the view especially useful for people who work in complex systems: it asks not only what is right, but what kind of person can reliably do right under pressure. [S14]",
+          "SEP also distinguishes virtue ethics from rule-first and outcome-first theories by making practical wisdom central. In plain terms, phronesis is the ability to read the situation well enough to choose the fitting action, not merely the familiar one. [S14, S15]",
+          "That leads to the real question: what does practical wisdom require when the motive is decent but the situation is unclear? A good answer is usually slower than impulse and more disciplined than confidence. [S14]"
+        ],
+        "takeaway": "Virtue ethics asks whether your judgment is trained enough to survive complexity.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/archives/sum2026/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Aristotle\u2019s Ethics",
+            "https://plato.stanford.edu/archives/fall2024/entries/aristotle-ethics/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "A small discipline with large reach",
+        "title": "Write the control early",
+        "summary": "The grounded challenge for the day is simple: don\u2019t wait for conditions to force the decision. Write the control early, before the problem starts making choices for you.",
+        "paragraphs": [
+          "This is a leadership habit, not a slogan. NIOSH and OSHA both organize hazard thinking around upstream control: eliminate, substitute, engineer, administrate, then protect. The order matters because better judgment usually shows up as earlier control, not louder response. [S16, S19]",
+          "The insight pairs naturally with virtue ethics: practical wisdom is anticipatory. You notice the weak signal sooner, define the constraint earlier, and refuse to confuse heroics with competence. [S14, S16]",
+          "For creative work, the same rule applies. If the structure is blurry at the beginning, the edit or the project will spend its energy compensating for that blur later. Put the control in writing while the work is still small enough to steer. [S16]"
+        ],
+        "takeaway": "Good judgment is the habit of choosing upstream.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/archives/sum2026/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fhierarchy%2Fdefault.html&utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls",
+            "https://www.cdc.gov/niosh/learning/safetyculturehc/module-3/2.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Cold is a planning problem",
+        "title": "North-slope thinking: plan the exposure",
+        "summary": "OSHA\u2019s cold-stress guidance and NIOSH\u2019s hierarchy of controls both point to the same operational idea: in winter, exposure management is a planning job, not a morale test.",
+        "paragraphs": [
+          "OSHA says it does not have a specific cold-stress standard, but the employer still has a duty under the General Duty Clause to protect workers from recognized cold hazards that can cause serious harm. For this edition, that distinction matters: the guidance is authoritative, but it is not a site-specific substitute for your procedures or weather plan. [S18]",
+          "OSHA recommends training, monitoring workers, frequent warm breaks, scheduling work for the warmest part of the day where feasible, the buddy system, warm sweet beverages, and engineering controls such as radiant heaters. NIOSH\u2019s hierarchy of controls supports the same logic: prioritize elimination and engineering before leaning on PPE alone. [S18, S16, S19]",
+          "Practical application: if the shift is windy, wet, and cold, don\u2019t reduce the hazard to \u201cdress warmer.\u201d Build the exposure plan first\u2014warm-up cadence, staffing, task timing, and shelter access\u2014then check whether the controls fit the actual conditions. [S18, S16]"
+        ],
+        "takeaway": "In Arctic work, exposure is designed, not endured.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Winter Weather - Cold Stress | Occupational Safety and Health Administration",
+            "https://www.osha.gov/winter-weather/cold-stress?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fhierarchy%2Fdefault.html&utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls",
+            "https://www.cdc.gov/niosh/learning/safetyculturehc/module-3/2.html?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Use OSHA cold-stress guidance and the hierarchy of controls to plan exposure before the shift begins; prioritize engineering and administrative controls before relying on PPE alone."
+          ],
+          [
+            "Question for the crew",
+            "What part of today\u2019s exposure can we eliminate or reduce before we start?"
+          ],
+          [
+            "Leadership lens",
+            "The best winter leadership is anticipatory: notice the hazard early, name the control in advance, and keep the crew from having to improvise under cold stress."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "A crescent middle",
+        "title": "December 15 under a thin moon",
+        "summary": "The moon on 2026-12-15 is a waxing crescent, and the larger December sky is already moving past the Geminids\u2019 peak.",
+        "paragraphs": [
+          "The U.S. Naval Observatory\u2019s primary-phase table places the new moon on December 9, 2026 and the first quarter on December 17, which puts December 15 in the waxing crescent interval. That makes the night a transition, not a climax. [S20]",
+          "NASA\u2019s December 2026 skywatching notes say the Geminids peak on December 13\u201314 and that the full moon arrives on December 23 as a supermoon. So the symbolic weather here is not spectacle; it is a thin, post-peak interval with enough light to suggest direction but not enough to erase ambiguity. [S21]",
+          "Planetary transits for December 15 were not available from the verified source set, so they are left unclaimed rather than guessed. If you want the Cancer/Scorpio/Cancer reading, keep it symbolic: a reflective lens, not a prediction engine. [S21]"
+        ],
+        "takeaway": "A waxing crescent is a good image for work in progress: visible, partial, and still forming.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=t&nump=5&submit=Get+Data"
+          ],
+          [
+            "What's Up: December 2026 Skywatching Tips from NASA - NASA Science",
+            "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "The grid as an operating system",
+        "title": "Swiss order, not Swiss nostalgia",
+        "summary": "The rabbit hole today is the Swiss grid as a visual control system: not a style package, but a method for making complexity read clearly.",
+        "paragraphs": [
+          "The historical anchor is Josef M\u00fcller-Brockmann\u2019s visual-information work for the Swiss Federal Railways, which the Design Museum describes as a cornerstone of uniform identity across stations and stops. That\u2019s the key move: the grid does not merely decorate information, it standardizes it so it can travel. [S2]",
+          "MoMA\u2019s design vocabulary gives the conceptual frame: balance, rhythm, emphasis. Put together, those ideas explain why the Swiss grid keeps surviving new tools. It is not nostalgic because it is old; it remains useful because it turns order into a repeatable language. [S2, S1]",
+          "For a creatively restless reader, the deeper lesson is operational. A grid is not a cage around expression; it is the thing that lets expression survive scale, speed, and repetition without turning into noise. [S2]"
+        ],
+        "takeaway": "A good grid is an ethics of clarity: it respects the reader\u2019s time and the system\u2019s limits.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "THE PRINCIPLES OF DESIGN",
+            "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Vocabulary_for_Discussing_Art.pdf?utm_source=openai#page=2"
+          ],
+          [
+            "Saul Bass | MoMA",
+            "https://www.moma.org/artists/372-saul-bass?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Blue Hour Edition \u2014 December 13, 2026",
     "dek": "A cobalt dispatch for the week\u2019s thin moon: one controlled disturbance in the layout, one clean motion workflow, and one way to notice the hazard before it notices you.",
     "palette": [

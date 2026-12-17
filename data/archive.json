@@ -1,5 +1,325 @@
 [
   {
+    "title": "First Quarter, Blue on Blue",
+    "dek": "A cobalt edition for a winter Thursday: grid logic, motion blur, archived memory, and the kind of judgment that starts before the weather does.",
+    "palette": [
+      "#0B1F3A",
+      "#123B6D",
+      "#1F5FA8",
+      "#4D7CFF",
+      "#D9E6FF"
+    ],
+    "colorName": "Cobalt Midnight",
+    "word": "liminal",
+    "wordMeaning": "occupying the threshold between one state and another; a useful word when a project, a season, or a decision is still becoming itself.",
+    "closing": "The cleanest systems don’t remove uncertainty; they make room to see it sooner.",
+    "challenge": [
+      "Build one 12-second type move with a single text selector and motion blur.",
+      "Write one sentence that distinguishes elimination from PPE.",
+      "Choose one archived-web artifact and treat it as provenance, not vibe.",
+      "Replace one “be careful” comment with a root-cause question."
+    ],
+    "moon": {
+      "phase": "First Quarter",
+      "theme": "threshold and decision",
+      "note": "USNO lists First Quarter at 2026-12-17 05:42 UT; the phase is the anchor, and the symbolic reading is all about momentum meeting resistance."
+    },
+    "id": "2026-12-17",
+    "number": "020",
+    "date": "Thursday, December 17, 2026",
+    "shortDate": "17 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "Aura",
+      "artist": "Cuco",
+      "note": "A feel-good, dreamlike catalog lane for late edits or a gym reset without flattening the room.",
+      "url": "https://music.apple.com/us/song/1620992678?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Grid as discipline, not nostalgia.",
+        "title": "Josef Müller-Brockmann still teaches the frame to think",
+        "summary": "A reductionist grid can clarify hierarchy without becoming decoration.",
+        "paragraphs": [
+          "Josef Müller-Brockmann remains a reliable anchor for anyone building a visual system that has to work under pressure. MoMA identifies him as a Swiss designer known for poster work, including concert posters and an anti-hazard poster from 1954, which makes his practice feel unusually close to this edition’s industrial mood. [S1]",
+          "The usable principle is simple: use the grid to clarify relationships, not to show that you know what a grid is. AIGA’s coverage of Swiss-minded studios frames Müller-Brockmann’s grid as a working method, which is exactly why it still holds up in editorial layouts, motion systems, and clean HSE visuals. [S2]",
+          "For a cobalt palette, think discipline over ornament. High contrast, clear spacing, and a fixed hierarchy let content carry the weight; the design feels calmer because it has fewer excuses. [S1][S2]"
+        ],
+        "takeaway": "Treat the grid as a decision tool: it helps the page say what matters first.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Josef Müller-Brockmann | MoMA",
+            "https://www.moma.org/artists/4154-josef-muller-brockmann?utm_source=openai"
+          ],
+          [
+            "Is There Anything Amazing Mexican Designers Anagrama Can’t Do? – Eye on Design",
+            "https://eyeondesign.aiga.org/is-there-anything-amazing-mexican-design-firm-anagrama-cant-do/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "One animator, one selector, one blur.",
+        "title": "A clean After Effects drill for moving type",
+        "summary": "Build motion from a single text selector and let motion blur do the smoothing.",
+        "paragraphs": [
+          "Adobe’s documentation is straightforward: add a Text Selector from the Timeline or Animation menu, then choose a selector type such as Range, Wiggly, or Expression. That makes a useful exercise possible without collapsing into a keyframe pile. [S4]",
+          "A practical drill: animate one short phrase with one text animator, one Range Selector, and motion blur turned on for the moving layer and the comp. Adobe notes that motion blur is the distortion created by movement, and that it’s rendered through those blur switches rather than by hand-waving. [S5]",
+          "Use it when the typography needs speed but not glare. The point is not to hide the move; it is to keep the move legible enough that the frame feels energetic instead of brittle. [S4][S5]"
+        ],
+        "takeaway": "If the motion feels messy, simplify the system before you add more keyframes.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Fine tune animations with Motion Blur",
+            "https://helpx.adobe.com/ph_fil/after-effects/how-to/fine-tune-animation-with-motion-blur.html?playlistPath=%2Fservices%2Fplaylist.helpx%2Fset-header%3Aanimating-essentials-more%2Fproducts%3ASG_AFTEREFFECTS_1_1%2Flearn-path%3Akey-techniques%2Fplaylist%3Atopic%2Ffil_PH.json&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night lane, soft edge, forward motion.",
+        "title": "Cuco, plus three nearby doors",
+        "summary": "One sourced anchor, plus adjacent catalog picks for edit flow and gym momentum.",
+        "paragraphs": [
+          "The anchor here is Cuco’s “Aura,” which Apple Music dates to *Fantasy Gateway* and which Cuco describes as a feel-good, dreamlike track. It’s the right kind of low-light energy: warm, but not sleepy. [S7]",
+          "Three nearby doors from the supplied catalog help widen the lane without changing the room too much: Marc Seguí’s “no me importa,” Miley Cyrus’s “Used To Be Young,” and Lana Del Rey’s “West Coast.” The first keeps the current-catalog edge; the second steadies the pace; the third slows the light down. [S6][S8][S11]",
+          "If the night needs more gloss, Rauw Alejandro’s Apple Music catalog presence gives you another forward-leaning option without turning the set brittle. Keep the rule simple: catalog first, novelty second. [S9]"
+        ],
+        "takeaway": "Build a playlist that can carry edits, cooldowns, and midnight thinking without changing its posture.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "‎no me importa - Song with Lyrics by Marc Segui - Apple Music",
+            "https://music.apple.com/us/song/6765883012?utm_source=openai"
+          ],
+          [
+            "‎Aura - Song with Lyrics by Cuco - Apple Music",
+            "https://music.apple.com/us/song/1620992678?utm_source=openai"
+          ],
+          [
+            "‎Used To Be Young - Song with Lyrics by Miley Cyrus - Apple Music",
+            "https://music.apple.com/us/song/1702776420?utm_source=openai"
+          ],
+          [
+            "‎Rauw Alejandro - Apple Music",
+            "https://music.apple.com/us/artist/rauw-alejandro/1107186883?utm_source=openai"
+          ],
+          [
+            "‎West Coast - Song with Lyrics by Lana Del Rey - Apple Music",
+            "https://music.apple.com/us/song/1440818520?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "The old web is a record, not a mood board.",
+        "title": "Web rings, archives, and provenance",
+        "summary": "Early internet subculture is most useful when you treat it as infrastructure and memory.",
+        "paragraphs": [
+          "The cleanest niche line here is early web organization: the Library of Congress notes that people organized online in the 1990s through Usenet, IRC, mailing lists, web rings, forums, and blogs. That’s a subculture with actual provenance, not just aesthetic residue. [S12]",
+          "The LoC also stresses that the internet has a history, and its web archives preserve decades of material. That matters because the editorial value is not “old web vibes”; it is the ability to trace what changed, when it changed, and what disappeared. [S13]",
+          "The Wayback Machine is the obvious preservation cousin in this story. It exists because the web forgets aggressively, and archive tools are one of the few ways to keep a disappearing interface readable. [S14]"
+        ],
+        "takeaway": "Use archives as evidence of change, not just as nostalgia machines.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Vidding: A History",
+            "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/05/25/11/2021052511/2021052511.pdf?utm_source=openai#page=148"
+          ],
+          [
+            "What Is Your Earliest Memory of the Internet? | The Signal",
+            "https://blogs.loc.gov/thesignal/2022/07/what-is-your-earliest-memory-of-the-internet/?utm_source=openai"
+          ],
+          [
+            "Wayback Machine - Wikipedia",
+            "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https%3A/en.wikipedia.org/wiki/Wayback_Machine?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Power is only interesting when it has a shape.",
+        "title": "Storm as leadership, not weather",
+        "summary": "Marvel’s official reading list makes Storm a useful study in command, scale, and restraint.",
+        "paragraphs": [
+          "Marvel’s Women of Marvel: Storm reading list frames her as an X-Men leader and regent with hurricane-force impact on the Marvel Universe and popular culture. That combination makes her more than a power display; she is a study in what it means to hold force with judgment. [S15]",
+          "The official framing also keeps the analysis grounded in character, not rumor. Storm’s presence is about authority that can move a room without becoming noise, which is part of why she stays such a durable figure for visual and ethical analysis. [S15]",
+          "For this edition, Storm belongs beside the grid: both are systems that can organize intensity. One does it on the page; the other does it in a room full of stakes. [S15]"
+        ],
+        "takeaway": "Strength becomes more interesting when it can guide, not just overwhelm.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Women of Marvel: Storm | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2397/women-of-marvel-storm?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Practical wisdom starts before the incident.",
+        "title": "What does good judgment look like when the story is too easy?",
+        "summary": "Virtue ethics meets incident learning when you stop asking who is to blame first.",
+        "paragraphs": [
+          "OSHA’s incident guidance says investigations should focus on root causes rather than blame, and should include both managers and employees because each brings different knowledge. That makes a strong bridge to virtue ethics: good judgment is not just rule-following, but seeing what the situation actually demands. [S17]",
+          "The hard question is the one that resists the neat story. If the easy explanation is “someone slipped,” what system condition, missed signal, or weak control made that slip more likely? [S17][S18]",
+          "That question matters because practical wisdom is collective before it is personal. A person can be careful and still be trapped inside a bad setup; the ethical move is to notice the setup sooner. [S17]"
+        ],
+        "takeaway": "Judgment improves when you ask what the system made easy, not just who made the mistake.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Incident Investigation - Overview | Occupational Safety and Health Administration",
+            "https://www.osha.gov/incident-investigation?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Identification and Assessment | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-identification?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Replace the slogan with a habit.",
+        "title": "Become the person who asks what was already there",
+        "summary": "A grounded challenge: move from caution language to repeatable observation.",
+        "paragraphs": [
+          "OSHA’s hazard-identification guidance is a useful antidote to vague self-help. It emphasizes identifying hazards, reviewing trends, and prioritizing by severity and likelihood, which turns “be more careful” into something operational. [S18]",
+          "So the challenge is to build one repeatable habit: whenever something goes wrong, ask what hazard, control, or missing signal was present before the moment turned. That question is small enough to repeat and sharp enough to change practice. [S17][S18]",
+          "The leadership move is not dramatics. It is making root-cause language normal enough that the crew can use it without waiting for an incident report to teach the lesson. [S17]"
+        ],
+        "takeaway": "A better habit is worth more than a louder warning.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Incident Investigation - Overview | Occupational Safety and Health Administration",
+            "https://www.osha.gov/incident-investigation?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Identification and Assessment | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-identification?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Plan the exposure before the weather does.",
+        "title": "Hierarchy of controls before heroics",
+        "summary": "For Arctic industrial work, the safest plan starts with removing or redesigning the hazard.",
+        "paragraphs": [
+          "NIOSH and OSHA define the hierarchy of controls in the same order: elimination, substitution, engineering controls, administrative controls, then PPE. That order matters because it keeps the burden on the system first and the worker last. [S19][S24]",
+          "OSHA’s hazard-prevention guidance reinforces the same logic: write the control decision early. If you can eliminate or substitute the hazard, do that before you ask people to carry the risk through behavior or gear. [S20]",
+          "Field application: in winter work, use the hierarchy when planning tasks, access, and exposure windows; do not let PPE become the plan. Crew question: what hazard could we remove, redesign, or isolate before we ask people to manage it? Leadership lens: the best HSE leadership makes controls visible, shared, and revisable before the shift starts. [S19][S20]"
+        ],
+        "takeaway": "Controls are strongest when they are designed upstream of exposure.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fhierarchy%2Fdefault.html&utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf?utm_source=openai#page=1"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Apply the hierarchy early in planning: eliminate or substitute first, then engineer, then administrate, and use PPE as the last layer. In Arctic conditions, that means thinking about access, exposure time, and isolation before the crew arrives at the task."
+          ],
+          [
+            "Question for the crew",
+            "What hazard could we remove, redesign, or isolate before we ask people to carry it?"
+          ],
+          [
+            "Leadership lens",
+            "Build a shared control language so the team can spot and prioritize hazards before they become incidents."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "A clean interval in the winter sky.",
+        "title": "First Quarter on December 17",
+        "summary": "The moon is at first quarter, and the symbolic reading is about momentum meeting resistance.",
+        "paragraphs": [
+          "The U.S. Naval Observatory lists First Quarter at 2026-12-17 05:42 UT. Because that time is in Universal Time, the local date can vary by time zone, but the phase itself is authoritative. [S21]",
+          "NASA’s 2026 sky calendars also anchor December’s lunar sequence, including December 17 as First Quarter. That is enough to hold the sky note even when planet-specific transits are not separately retrieved here. [S22][S23]",
+          "Astrologically, Cancer sun, Scorpio moon, and Cancer rising remain symbolic language only, not science or prediction. Read them as a mood frame: guarded depth, private intensity, and a need to protect what matters while it is still forming. [S21][S23]"
+        ],
+        "takeaway": "At first quarter, the useful question is what deserves effort now rather than later.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=p&nump=8&submit=Get+Data&utm_source=openai"
+          ],
+          [
+            "NASA - SKYCAL - Sky Events Calendar",
+            "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026"
+          ],
+          [
+            "2026 NASA Science Calendar",
+            "https://assets.science.nasa.gov/content/dam/science/cds/creative/calendars/2026/2026%20NASA%20Science%20Planning%20Guide%20%28print%20resolution%29.pdf?emrc=6a15148e27d6c&utm_source=openai#page=27"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole with a practical spine.",
+        "title": "Web archiving as a design discipline",
+        "summary": "The most distinctive rabbit hole here is preservation: how the web remembers itself.",
+        "paragraphs": [
+          "The deepest interesting thread in this edition is web archiving. The Library of Congress treats the internet as history, and that framing changes the game: archived pages are not just old content, they are evidence of how interfaces, communities, and assumptions changed over time. [S13][S14]",
+          "That matters to design because archive artifacts show decisions that contemporary interfaces often hide. You can study typography, navigation, tone, and disappearance in one place, then bring that intelligence back into motion work, editorial systems, or even incident communication. [S12][S13]",
+          "If the edition has a thesis, it is that memory only becomes useful when it can be inspected. Archives do not make the past prettier; they make it legible enough to learn from. [S14]"
+        ],
+        "takeaway": "Preservation is not nostalgia; it is a way of making change readable.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Vidding: A History",
+            "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/05/25/11/2021052511/2021052511.pdf?utm_source=openai#page=148"
+          ],
+          [
+            "What Is Your Earliest Memory of the Internet? | The Signal",
+            "https://blogs.loc.gov/thesignal/2022/07/what-is-your-earliest-memory-of-the-internet/?utm_source=openai"
+          ],
+          [
+            "Wayback Machine - Wikipedia",
+            "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https%3A/en.wikipedia.org/wiki/Wayback_Machine?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "The Frame That Catches Itself",
     "dek": "A cobalt edition on grids, practical wisdom, and the small discipline of setting controls before the room gets loud.",
     "palette": [

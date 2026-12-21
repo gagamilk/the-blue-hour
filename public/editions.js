@@ -1,5 +1,303 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "The Longest Night Teaches the Frame",
+    "dek": "A solstice issue for clean systems, cold air, and the discipline of noticing before things get loud.",
+    "palette": [
+      "#08152F",
+      "#143B66",
+      "#3F6FA8",
+      "#D7E3F4",
+      "#F5F7FA"
+    ],
+    "colorName": "Solstice Blue",
+    "word": "lucid",
+    "wordMeaning": "clear enough to be understood; bright without being noisy.",
+    "closing": "On the longest night, the best move is often the simplest one: reduce the variables, write the control, and let the frame hold.",
+    "challenge": [
+      "Build one text treatment that relies on alignment before ornament.",
+      "Animate a short phrase with one text animator and one range selector.",
+      "Write one hazard control before the shift starts, not after the hazard appears.",
+      "Watch the moon before midnight and note how the light changes the room."
+    ],
+    "moon": {
+      "phase": "Waxing Gibbous",
+      "theme": "accumulation, pressure, and almost-there visibility",
+      "note": "For December 21, 2026, the safest source-backed phrasing is waxing gibbous, with a full moon two days later; NASA also marks the winter solstice on this date. Exact transits were not clearly supported in the supplied sources."
+    },
+    "id": "2026-12-21",
+    "number": "023",
+    "date": "Monday, December 21, 2026",
+    "shortDate": "21 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 6,
+    "song": {
+      "name": "Let You Go",
+      "artist": "Nate Sib",
+      "note": "A current catalog lane with a clean late-night pulse\u2014good for edit flow, a focused lift, or any hour that needs forward motion without theatrical strain.",
+      "url": "https://music.apple.com/us/artist/nate-sib/1709203739?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Grid first, then personality.",
+        "title": "Josef M\u00fcller-Brockmann Still Teaches the Frame to Think",
+        "summary": "A clean evergreen design note: the grid is an ordering system, not decoration.",
+        "paragraphs": [
+          "Josef M\u00fcller-Brockmann\u2019s work and writing around *Grid Systems in Graphic Design* helped make the Swiss grid an operating method rather than a style cue. The useful principle is plain: use structure to make typography legible, repeatable, and calm under pressure. [S1][S2]",
+          "That matters because grids do not erase voice; they constrain noise so decisions become visible. If you need one takeaway for a layout, it is this: reduce variables before you increase expression. [S2][S10]"
+        ],
+        "takeaway": "Use the grid as a decision engine, not a garnish.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Space In-Between: Shizuko Yoshikawa and Josef M\u00fcller-Brockmann | Nakanoshima Museum of Art, Osaka",
+            "https://nakka-art.jp/en/exhibition-post/sib-2024-en/?utm_source=openai"
+          ],
+          [
+            "Grid and Design Philosophy: Josef M\u00fcller-Brockmann",
+            "https://www.neugraphic.com/muller-brockmann/muller-brockmann-text2.html?utm_source=openai"
+          ],
+          [
+            "The Swiss Grid",
+            "https://swissgrid.posterhouse.org/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Clean motion is usually disciplined motion.",
+        "title": "Animate Text in After Effects by Organizing It",
+        "summary": "Adobe\u2019s own docs point to text animators and selectors as the reliable path for kinetic type.",
+        "paragraphs": [
+          "Adobe documents several ways to animate text in After Effects: as whole layers, with presets, through source text changes, and with text animators plus selectors for characters or ranges. For a practical drill, build one phrase with a Range Selector and let position or opacity do the work instead of stacking effects. [S3][S4]",
+          "Exercise: type a 6\u20138 word line, add one Text Animator, then animate only the first 30\u201340 percent of the characters with a Range Selector and easy ease the keyframes. The goal is not flair; it is control, rhythm, and readable hierarchy. Adobe\u2019s examples and reference pages support this workflow directly. [S3][S5]"
+        ],
+        "takeaway": "Let selection do the shaping before you reach for decoration.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Adobe Learn - Learn After Effects - Animate text in After Effects",
+            "https://www.adobe.com/learn/after-effects/web/creating-animating-text?utm_source=openai"
+          ],
+          [
+            "Animate text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation-examples/examples-resources-text-animation.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late edits, steady pulse.",
+        "title": "One Track, Three Nearby Doors",
+        "summary": "A current-catalog pick, plus a few adjacent lanes that keep the room moving.",
+        "paragraphs": [
+          "**\u201cLet You Go\u201d by Nate Sib** is a source-backed current release on Apple Music, and it fits the hour well: forward-leaning, compact, and useful when you want momentum without turning the room brittle. [S6]",
+          "Three nearby doors: Dream, Ivory\u2019s **\u201csometimes\u201d** for soft-focus lift; Pol Granch\u2019s **\u201cid\u00edlico\u201d** for glossy, Spanish-language glide; and Marc Segu\u00ed\u2019s **\u201cno me importa\u201d** if you want a cleaner pop edge with more conversational motion. All four sit in a lane that should feel good for edit pacing, a late gym set, or a reset after too much screen glare. [S7][S8][S9]"
+        ],
+        "takeaway": "Pick the song that gives you motion without stealing the frame.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eNate Sib - Apple Music",
+            "https://music.apple.com/us/artist/nate-sib/1709203739?utm_source=openai"
+          ],
+          [
+            "\u200eSometimes - Song with Lyrics by Dream, Ivory - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1806518107?utm_source=openai"
+          ],
+          [
+            "\u200eid\u00edlico - Song by Pol Granch - Apple\u00a0Music",
+            "https://music.apple.com/us/song/6764378218?utm_source=openai"
+          ],
+          [
+            "\u200eno me importa - Song with Lyrics by Marc Segui - Apple\u00a0Music",
+            "https://music.apple.com/us/song/6765883012?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Provenance, not vibe.",
+        "title": "Swiss-Grid Discourse as a Tiny Internet Subculture",
+        "summary": "A niche design subculture lives in the comment-chains around Swiss order, archives, and citation.",
+        "paragraphs": [
+          "The cleanest evergreen internet rabbit hole here is the Swiss-grid discourse itself: a small but persistent subculture built around provenance, layout rules, and the recurring argument that structure is a form of thought. The Poster House Swiss Grid page is a good anchor for that lineage. [S10]",
+          "What makes it internet-native is the way the grid travels from print history into templates, screenshots, mockups, and argument threads. It becomes a meme only after it becomes a method; the provenance is the point, not an afterthought. [S10][S2]"
+        ],
+        "takeaway": "Some subcultures are really shared methods with a fandom attached.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "The Swiss Grid",
+            "https://swissgrid.posterhouse.org/?utm_source=openai"
+          ],
+          [
+            "Grid and Design Philosophy: Josef M\u00fcller-Brockmann",
+            "https://www.neugraphic.com/muller-brockmann/muller-brockmann-text2.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visual analysis before lore-hoarding.",
+        "title": "Spider-Man, Fantastic Four, and the Problem of Seeing Well",
+        "summary": "Marvel\u2019s official reading lists make a strong case for Spider-Man as a problem-solver and the Fantastic Four as a team of methodical discovery.",
+        "paragraphs": [
+          "Marvel\u2019s own start-here page for Spider-Man frames him as a clean entry point into the character: accessible, problem-solving, and built around the tension between responsibility and improvisation. That makes him a useful lens for visual analysis, especially when you want a hero who has to react faster than the world can settle. [S11]",
+          "For a different angle, Marvel\u2019s Fantastic Four list emphasizes the team as a family unit and a problem-solving machine, while the Silver Surfer appears in Marvel\u2019s villain reading list as the herald introduced with Galactus in *Fantastic Four (1961) #48*. That gives you two distinct visual ethics: collaboration as system, and sacrifice as distance. [S13][S12]"
+        ],
+        "takeaway": "Marvel is often most interesting when you treat powers as design problems.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Start Here: Spider-Man | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/1130/start-here-spider-man?utm_source=openai"
+          ],
+          [
+            "The Best of the Worst: Marvel Villains | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/185/the-best-of-the-worst-marvel-villains?utm_source=openai"
+          ],
+          [
+            "Start Here: Fantastic Four | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/1233/start-here-fantastic-four?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Virtue ethics is about the kind of person who shows up.",
+        "title": "What Practical Wisdom Asks When the Answer Looks Easy",
+        "summary": "The question is not only what is right, but who can see what matters in time.",
+        "paragraphs": [
+          "A virtue-ethics lens asks less about rule-following and more about formation: what kind of person notices the important thing early, judges it accurately, and acts without drama? That maps neatly onto the logic of disciplined systems like the grid, where clarity is not accidental but cultivated. [S2]",
+          "The deeper question is uncomfortable in a useful way: do you reward speed, or do you reward the person who slows down long enough to see the real shape of the problem? Practical wisdom is less glamorous than certainty, but it is usually what keeps a team from calling the first answer wisdom. [S2]"
+        ],
+        "takeaway": "Good judgment is trained, not merely possessed.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Grid and Design Philosophy: Josef M\u00fcller-Brockmann",
+            "https://www.neugraphic.com/muller-brockmann/muller-brockmann-text2.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Identity follows repeated decisions.",
+        "title": "Become the Person Who Writes the Control Early",
+        "summary": "Leadership is often just the habit of deciding where control belongs before the situation does.",
+        "paragraphs": [
+          "OSHA\u2019s hazard-prevention guidance and the broader safety hierarchy put the emphasis where it belongs: elimination, substitution, engineering controls, administrative controls, then PPE. The practical leadership lesson is simple: do not default to the last line of defense when you can design out exposure earlier. [S14]",
+          "That is also a creativity lesson. People who write the control early tend to build cleaner systems because they stop romanticizing improvisation. In the long run, the habit that matters is not boldness; it is the discipline to choose the better control before pressure starts improvising for you. [S14]"
+        ],
+        "takeaway": "The earliest control is often the strongest one.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Cold is not a mood; it is a hazard.",
+        "title": "Plan the Exposure Before the Weather Does",
+        "summary": "OSHA treats cold stress seriously even without a dedicated cold-environment standard, and its guidance matters on the North Slope.",
+        "paragraphs": [
+          "OSHA says there is no specific standard for working in cold environments, but employers still have a duty under the OSH Act to protect workers from recognized cold hazards. OSHA identifies frostbite, hypothermia, trench foot, and chilblains as key risks, with wind chill, wetness, and clothing choices all affecting exposure. [S15]",
+          "For prevention, OSHA recommends training, monitoring workers, warm dry breaks, the buddy system, warm beverages, avoiding bare-skin contact with cold metal or wet surfaces, and engineering controls such as radiant heaters. The supplied National Weather Service discussion for northern Alaska describes the North Slope as seasonably cold and quiet but cold, with many spots in the teens and 20s below zero, which is exactly the sort of setting where planning beats bravado. [S15][S16]"
+        ],
+        "takeaway": "Control cold stress with systems, not slogans.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Winter Weather - Cold Stress | Occupational Safety and Health Administration",
+            "https://www.osha.gov/winter-weather/cold-stress?utm_source=openai"
+          ],
+          [
+            "AFG Area Forecast Discussion 3cdd71b8-9baf-4691-be25-989976fb505e | National Weather Service",
+            "https://beta.weather.gov/tools/afd/afg/3cdd71b8-9baf-4691-be25-989976fb505e/?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Use the cold-stress guidance to plan rotations, breaks, monitoring, and warm-up access before crews are exposed. Treat wind, wetness, metal contact, and fatigue as interacting hazards, and verify the site plan against current weather rather than assumption."
+          ],
+          [
+            "Question for the crew",
+            "What is the first control we can improve today so people spend less time exposed and less time improvising in the cold?"
+          ],
+          [
+            "Leadership lens",
+            "The leader\u2019s job is to remove exposure early, not admire endurance after the fact."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "The longest night has a clean edge.",
+        "title": "Solstice, Waxing Gibbous, and a Little More Light Than Yesterday",
+        "summary": "December 21, 2026 brings the winter solstice, with the moon still building toward full.",
+        "paragraphs": [
+          "NASA marks December 21, 2026 as the winter solstice, the Northern Hemisphere\u2019s shortest day and longest night. That makes the date feel symbolically exact for a cobalt journal: the light is at its minimum, but the turning point is already in motion. [S17]",
+          "The supplied lunar calendar shows the Moon as waxing gibbous on December 21, 2026, with full moon arriving two days later. No clear authoritative planetary transit was supported in the supplied materials, so it is better to leave transits unclaimed than to guess. Astrology here is symbolic reflection, not prediction. [S18][S17]"
+        ],
+        "takeaway": "The sky says: the turning is already underway.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "What's Up: December 2026 Skywatching Tips from NASA - NASA Science",
+            "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/?linkId=1048651153"
+          ],
+          [
+            "Moon Phases 2026 \u2013 Lunar Calendar",
+            "https://www.timeanddate.com/moon/phases/?n=0&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole worth keeping.",
+        "title": "The Grid as an Argument About How to See",
+        "summary": "A deeper look at why Swiss-style layout keeps returning in design discourse.",
+        "paragraphs": [
+          "The best rabbit hole in this issue is not the grid as a visual trope but the grid as a cultural argument. M\u00fcller-Brockmann\u2019s writing and the Poster House framing both treat structure as a way of thinking: a method for clarity, objectivity, and repeatability that can travel across decades and tools. [S2][S10]",
+          "That makes the grid feel less like nostalgia and more like infrastructure. If the internet keeps rediscovering it, that may be because the grid answers a permanent problem: how to make a page, a screen, or a decision legible before emotion starts decorating it. [S2][S10]"
+        ],
+        "takeaway": "The grid lasts because it solves a recurring human problem: too much noise, not enough form.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Grid and Design Philosophy: Josef M\u00fcller-Brockmann",
+            "https://www.neugraphic.com/muller-brockmann/muller-brockmann-text2.html?utm_source=openai"
+          ],
+          [
+            "The Swiss Grid",
+            "https://swissgrid.posterhouse.org/?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "December 20, 2026 \u2014 Clear Frame, Cold Air",
     "dek": "A cobalt-edged edition about structure that holds under pressure: grids, selectors, practical wisdom, and winter judgment before the weather gets a vote.",
     "palette": [

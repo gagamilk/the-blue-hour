@@ -1,5 +1,297 @@
 [
   {
+    "title": "Waxing Gibbous, Tight Grid",
+    "dek": "A cobalt edition for December 22, 2026: the frame first, the hazard first, the decision first.",
+    "palette": [
+      "#08152F",
+      "#123B6B",
+      "#2F5AA8",
+      "#7E9CCB",
+      "#D7E3F4"
+    ],
+    "colorName": "Blue Hour Cobalt",
+    "word": "discernment",
+    "wordMeaning": "the practiced ability to notice what matters early and choose proportion over impulse",
+    "closing": "Keep the frame honest, keep the controls earlier than your pride, and let the night stay useful.",
+    "challenge": [
+      "Rebuild one title card on a stricter grid than yesterday.",
+      "Animate a 24-frame character reveal with an Opacity animator and selector End.",
+      "Write one hazard control you would implement before you would escalate it.",
+      "Save one archive link or provenance note for future you."
+    ],
+    "moon": {
+      "phase": "Waxing gibbous",
+      "theme": "accumulation and adjustment",
+      "note": "NASA’s 2026 sky calendar places this date between first quarter and full moon."
+    },
+    "id": "2026-12-22",
+    "number": "024",
+    "date": "Tuesday, December 22, 2026",
+    "shortDate": "22 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 7,
+    "song": {
+      "name": "Aura",
+      "artist": "Cuco",
+      "note": "A soft-focus catalog lane for late edits or a gym reset—more glide than glare.",
+      "url": "https://music.apple.com/us/song/1620992678?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "The frame can think before the styling does.",
+        "title": "Josef Müller-Brockmann Still Teaches the Frame to Think",
+        "summary": "A grid is not a nostalgic costume; it is an operating system for attention. Müller-Brockmann’s work at MoMA is a reminder that structure can carry intelligence without becoming sterile.",
+        "paragraphs": [
+          "MoMA’s record of Josef Müller-Brockmann’s *The Architectonic in Graphic Design* supports reading him as a designer of disciplined systems, not loose effects. The useful lesson is simple: decide the grid before you start decorating it. [S1]",
+          "In practice, that means aligning type, weight, and spacing first, then letting color and motion create variation inside a stable structure. A strong system makes the layout repeatable across stills, titles, and lower-thirds. [S1]",
+          "For a restless editor, the principle is merciful: one good grid can do more work than ten decorative moves. Reuse the structure until the structure becomes the voice. [S1]"
+        ],
+        "takeaway": "Build one grid you can trust, then make your variations within it.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Josef Müller-Brockmann. The Architectonic in Graphic Design. 1980 | MoMA",
+            "https://www.moma.org/collection/works/6704?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Cleaner motion comes from tighter organization.",
+        "title": "Animate Type by Giving It a Job",
+        "summary": "Adobe’s official workflow for text animation is straightforward: add an animator, use a selector to target characters, and shape timing with the properties and Graph Editor.",
+        "paragraphs": [
+          "Adobe’s text-animation guide describes the core method: add an animator, use a selector to choose which characters are affected, and adjust the animator properties rather than keyframing chaos. It is a system for control, not decoration. [S2][S3]",
+          "A useful exercise is to make a single-line title, add an Opacity animator set to 0, then animate the default selector’s End from 0% to 100% over about 24 frames. Adobe explicitly uses that example for a character-by-character reveal. [S2]",
+          "If the piece feels too raw, motion blur can soften the edges of movement, and presets or the Graph Editor can refine the pulse. The point is editorial clarity: the type should feel organized, not merely animated. [S2][S3]"
+        ],
+        "takeaway": "Animate the selector first; let movement come from order, not clutter.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Text animations and kinetic typography with After Effects | Adobe",
+            "https://www.adobe.com/products/aftereffects/text-animation.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night energy, but not brittle.",
+        "title": "One Track, Three Nearby Doors",
+        "summary": "Cuco’s “Aura” is the anchor here; the adjacent lanes are brightness, motion, and self-possession without overexposure.",
+        "paragraphs": [
+          "Cuco’s “Aura” is a good catalog anchor for low-lit focus and edit flow. Apple Music places it on *Fantasy Gateway* and dates it to May 27, 2022. [S5]",
+          "Nearby, Rauw Alejandro’s “Todo De Ti” brings a brighter motion option, while Miley Cyrus’s “Flowers” keeps the room forward-leaning and self-contained. Lana Del Rey’s “Video Games” remains the slow-glow reference point for when the night needs elegance more than speed. [S6][S7][S4]",
+          "If your benchmark lanes include 2hollis, The Hellp, Lana Del Rey, and the rest of that late-night roster, this is the useful spread: glide, lift, clean pulse, and control. Different hours ask for different forms of motion. [S5][S6][S7][S4]"
+        ],
+        "takeaway": "Choose the lane that matches the hour: drift, lift, or clean forward motion.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "‎Aura - Song with Lyrics by Cuco - Apple Music",
+            "https://music.apple.com/us/song/1620992678?utm_source=openai"
+          ],
+          [
+            "‎Todo De Ti - Song with Lyrics by Rauw Alejandro - Apple Music",
+            "https://music.apple.com/us/song/1696304494?utm_source=openai"
+          ],
+          [
+            "‎Flowers - Song with Lyrics by Miley Cyrus - Apple Music",
+            "https://music.apple.com/us/song/1702906535?utm_source=openai"
+          ],
+          [
+            "‎Video Games - Song with Lyrics by Lana Del Rey - Apple Music",
+            "https://music.apple.com/us/song/1440854274?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Before the feed, there were circles.",
+        "title": "Webrings Were Discovery With a Human Pulse",
+        "summary": "A webring is a circular link structure from the early web: next, previous, home, and a shared theme held together by curation rather than algorithmic recommendation.",
+        "paragraphs": [
+          "A webring is a cluster of sites linked in a circle, usually with next and previous navigation around a common subject. The basic structure is simple enough that it still reads as an alternative to feed logic. [S9]",
+          "What makes it interesting is provenance. These were human-moderated discovery systems, and the archive value is not just the links themselves but the fact that someone cared enough to keep the circle legible. [S9]",
+          "That makes webrings less like a meme and more like a design pattern for independent web memory. They show how discovery once depended on stewardship, not ranking. [S9]"
+        ],
+        "takeaway": "The old web’s circles are a reminder that curation can be infrastructural.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Webring",
+            "https://en.wikipedia.org/wiki/Webring?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Two heroes, two very different ways of seeing.",
+        "title": "Spider-Man and Daredevil Turn Visibility Into a Problem",
+        "summary": "Marvel’s official reading lists make Spider-Man a return-to-basics story and Daredevil a study in blindness, radar sense, and vigilance.",
+        "paragraphs": [
+          "Marvel’s Spider-Man reading list frames Peter Parker’s modern era as a back-to-basics reset. Marvel’s Daredevil reading list emphasizes Matt Murdock’s blindness, superhuman abilities, and his protection of Hell’s Kitchen. [S10][S11]",
+          "That pairing creates a useful visual question: what does it mean to see well when one hero cannot see and the other keeps getting forced back to fundamentals? The answer is not spectacle; it is discipline. [S10][S11]",
+          "For designers and editors, the lesson lands cleanly. Visibility is not the same thing as clarity, and clarity often comes from constraint. [S10][S11]"
+        ],
+        "takeaway": "Seeing well is a discipline, not a volume setting.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Start Here: Spider-Man | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/1130/start-here-spider-man?utm_source=openai"
+          ],
+          [
+            "Daredevil: Legacy | Reading Lists | Marvel Comics",
+            "https://latency.marvel.com/comics/discover/877/daredevil-legacy?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Character is a method, not a mood.",
+        "title": "Virtue Ethics Asks What Habit You Are Building",
+        "summary": "The Stanford Encyclopedia of Philosophy defines virtue ethics as an approach focused on virtues and moral character rather than rules alone or consequences alone.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy defines virtue ethics as an account of morality centered on virtues and character. That makes it especially useful when a situation cannot be solved by a simple rule lookup. [S12]",
+          "The live question is not only, “What is allowed?” It is also, “What sort of person is this decision training me to become?” That is the hard edge of practical wisdom. [S12]",
+          "For leadership, virtue ethics matters because discernment is repeatable. The better habit is usually the one that makes future judgment cleaner, calmer, and less performative. [S12]"
+        ],
+        "takeaway": "Ask what habit your decision is rehearsing.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Leadership is often just earlier noticing.",
+        "title": "Write the Control Before the Problem Writes Itself",
+        "summary": "A grounded practice for the week: capture the first hazard, the first fix, and the first decision you would repeat.",
+        "paragraphs": [
+          "OSHA’s safety-management guidance supports a simple review habit: at the end of a shift or edit, write down the first hazard you noticed, the first fix you made, and the first decision you would repeat. That habit turns noticing into a leadership practice. [S13]",
+          "OSHA also notes that workers often understand the conditions creating hazards better than anyone else, which means early observation is not a soft skill. It is operational intelligence. [S13]",
+          "The point is to train your eye to move before the situation hardens. A person who writes the control early usually sees the job clearly. [S13][S14]"
+        ],
+        "takeaway": "Review early, notice early, decide early.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf?utm_source=openai#page=3"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "In Arctic work, exposure is not a metaphor.",
+        "title": "Plan the Exposure Before the Weather Does",
+        "summary": "OSHA and NIOSH both put the hierarchy of controls first; NIOSH also warns that extreme cold can create cold stress and calls for warm breaks, training, and time limits in severe conditions.",
+        "paragraphs": [
+          "OSHA’s hierarchy of controls ranks elimination and substitution above engineering controls, then administrative controls, then PPE. In construction guidance, OSHA says to select controls according to that hierarchy and use interim controls while permanent measures are developed. [S14][S16]",
+          "NIOSH states that workers exposed to extreme cold may face cold stress and recommends warm break areas, training, warm liquids, extra workers for long jobs, and limiting time outside on extremely cold days. For Arctic conditions, that means planning exposure before the weather controls the shift. [S17]",
+          "The practical field application is not to bypass site procedures, but to use the hierarchy honestly: remove the hazard when possible, reduce exposure when not, and reserve PPE for the layer it is meant to serve. That sequence is the safest one available in the sources. [S14][S16][S17]"
+        ],
+        "takeaway": "Hierarchy first, exposure second, heroics last.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf?utm_source=openai#page=3"
+          ],
+          [
+            "Recommended Practices for Safety and Health Programs in Construction",
+            "https://www.osha.gov/sites/default/files/publications/OSHA3886.pdf?utm_source=openai#page=25"
+          ],
+          [
+            "Cold Stress and Workers | Cold Stress | CDC",
+            "https://www.cdc.gov/niosh/cold-stress/about/index.html?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "On a cold-weather job, ask whether the task can be eliminated, engineered out, or staged differently before you plan people, time, and PPE around it. If the answer is no, use the hierarchy honestly: reduce exposure, add warm breaks, verify supervision and training, and document the interim control until a permanent measure is in place. OSHA’s construction guidance and NIOSH’s cold-stress advice support that sequence, but they do not support shortcutting site procedures. [S14][S16][S17]"
+          ],
+          [
+            "Question for the crew",
+            "Where is the earliest point in this task where we can remove the hazard instead of merely managing it? [S14][S17]"
+          ],
+          [
+            "Leadership lens",
+            "Good HSE leadership is often the refusal to romanticize exposure; it is the discipline of choosing the earlier control, the clearer break plan, and the more durable fix. [S14][S16][S17]"
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "The sky is in the accumulation phase.",
+        "title": "Waxing Gibbous, With the Full Moon Approaching",
+        "summary": "NASA’s 2026 sky calendar places this date between first quarter and full moon, which makes December 22 a waxing gibbous night.",
+        "paragraphs": [
+          "NASA’s Sky Events Calendar shows first quarter on December 17, 2026, and full moon on December 24, 2026. That places December 22 squarely in the waxing gibbous phase. [S18]",
+          "For symbolic reflection, that phase fits the edition’s logic: not a beginning, not a culmination, but the tense, useful period where details are still adjustable. Astrology here is metaphor, not prediction. [S18]",
+          "Planetary transits were not separately sourced for this note set, so only the moon phase is treated as verified. For a Cancer sun, Scorpio moon, Cancer rising lens, the mood is private, cumulative, and protective. [S18]"
+        ],
+        "takeaway": "Use the brightening sky as a cue to refine, not rush.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "NASA - SKYCAL - Sky Events Calendar",
+            "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A small rabbit hole with a clean archival spine.",
+        "title": "The Web’s Original Curators Still Matter",
+        "summary": "Webrings are a compact case study in how early web culture kept discovery human, legible, and shared.",
+        "paragraphs": [
+          "The webring is a tiny but revealing invention: a circular discovery system that let independent sites stay findable without depending on one central feed. That matters because it makes curation visible rather than hidden behind ranking. [S9]",
+          "CERN’s history of the web and the Library of Congress’s web-archive playback both reinforce the same point from different angles: the web is not only a communication medium, it is a preservation problem. [S19]",
+          "That is why this rabbit hole is worth keeping. A webring is not just nostalgia; it is a design reminder that structure, stewardship, and memory can be built into the network itself. [S9][S19]"
+        ],
+        "takeaway": "Good systems don’t only distribute attention; they preserve the route back.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Webring",
+            "https://en.wikipedia.org/wiki/Webring?utm_source=openai"
+          ],
+          [
+            "The birth of the Web | CERN",
+            "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https%3A/home.cern/science/computing/birth-web?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "The Longest Night Teaches the Frame",
     "dek": "A solstice issue for clean systems, cold air, and the discipline of noticing before things get loud.",
     "palette": [

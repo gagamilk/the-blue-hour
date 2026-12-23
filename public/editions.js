@@ -1,5 +1,301 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "Control, Then Weather",
+    "dek": "A cobalt-lane edition for the last stretch before the year turns: build the frame first, let the night supply the atmosphere.",
+    "palette": [
+      "#08152F",
+      "#123B6D",
+      "#2D5B9A",
+      "#6FA3D8",
+      "#D9E8F5"
+    ],
+    "colorName": "Cobalt Midnight",
+    "word": "hierarchy",
+    "wordMeaning": "the order of things by rank, importance, or control; in HSE, the refusal to treat every option as equal.",
+    "closing": "Structure is not the enemy of feeling; it is what lets feeling arrive without collapsing the room.",
+    "challenge": [
+      "Rewrite one plan by naming the control before you name the risk.",
+      "Open After Effects and practice one text animator with a single range selector.",
+      "Find one early-web directory or archive and follow three links on purpose.",
+      "Replace one vague promise with one verifiable next step."
+    ],
+    "moon": {
+      "phase": "Waxing gibbous",
+      "theme": "accumulation, finish-line pressure, and the discipline to keep shaping before release",
+      "note": "USNO tables place the full moon after noon UTC on 2026-12-23, so the date still sits in waxing gibbous territory; planetary transits were not supplied here."
+    },
+    "id": "2026-12-23",
+    "number": "025",
+    "date": "Wednesday, December 23, 2026",
+    "shortDate": "23 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 7,
+    "song": {
+      "name": "Time Machine",
+      "artist": "Cuco",
+      "note": "A soft-focus catalog lane for late edits or a gym reset\u2014more glide than glare.",
+      "url": "https://music.apple.com/us/song/1620992696?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "The frame before the flourish",
+        "title": "Swiss order as a working method",
+        "summary": "The most durable design lesson in this edition is simple: hierarchy first, ornament second. That is less a style than a way to keep the page readable when the material gets busy, emotional, or overloaded.",
+        "paragraphs": [
+          "Josef M\u00fcller-Brockmann still matters because his grids make a blunt argument: structure is not decoration, it is a decision about where attention goes. The point is not to fetishize restraint; it is to give every element a job.",
+          "The early web offers a parallel logic. W3C\u2019s history pages describe the Web as a linked-information system, which means discovery once depended on ordered paths and curated pointers rather than infinite feed churn. That is a useful editorial analogy, not a claim that design and protocol are the same thing.",
+          "Usable principle: build the page from hierarchy outward. If the type system, spacing, and contrast already do the heavy lifting, the image can stay quiet and the copy can stay sharp."
+        ],
+        "takeaway": "Use structure as an editorial decision, not a fallback.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "About The World Wide Web",
+            "https://www.w3.org/WWW/Overview.html?utm_source=openai"
+          ],
+          [
+            "www.w3.org",
+            "https://www.w3.org/Press/FirstMonday.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "One layer, one job",
+        "title": "Animate text without building a mess",
+        "summary": "Adobe\u2019s current text-animation workflow is enough for a clean drill: one text layer, one animator, one range selector, then a measured reveal.",
+        "paragraphs": [
+          "Adobe\u2019s documentation explicitly supports animating text through Animators and Selectors, added from Animation > Animate Text. The built-in range selector gives you Start and End values, which is enough to drive a clean reveal without stacking unnecessary complexity.",
+          "A practical exercise: create one text layer, add an opacity animator, and keyframe the selector\u2019s End from 0% to 100% over a few seconds. If that works cleanly, add a second property only after the first reads well at full speed and in slow preview.",
+          "The useful habit is to keep the first pass legible. Motion gets expensive when every layer is trying to be a headline; let the timing do the work before you add secondary motion or texture."
+        ],
+        "takeaway": "Animate the system before you decorate the system.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night pulse",
+        "title": "Three nearby doors from the same room",
+        "summary": "Cuco\u2019s \u201cTime Machine\u201d is the anchor here: soft-focus, forward-leaning, and useful when the room needs glide more than glare. Nearby, a few catalog lanes keep the temperature right without repeating the exact same emotional contour.",
+        "paragraphs": [
+          "For a late edit or a gym reset, Cuco\u2019s \u201cTime Machine\u201d keeps the momentum light on its feet. It works as a catalog anchor rather than a novelty move: the track carries atmosphere without turning brittle or overbearing.",
+          "Three nearby doors: The Hellp\u2019s \u201cHere I Am\u201d for a sharper nocturnal edge; Lana Del Rey\u2019s \u201cVideo Games\u201d for slower, lower-lit focus; and 2hollis\u2019s \u201cWarhorse\u201d if the task needs more forward muscle than haze. These are catalog picks, not new-release claims.",
+          "If you want one practical rule, rotate according to the room. Choose the track that matches the amount of resistance you actually have, not the one that performs intensity for its own sake."
+        ],
+        "takeaway": "Match the song to the work\u2019s resistance, not its fantasy.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eTime Machine - Song by Cuco - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1620992696?utm_source=openai"
+          ],
+          [
+            "\u200eHere I Am - Song by The Hellp - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1845205471?utm_source=openai"
+          ],
+          [
+            "\u200eVideo Games - Song by Lana Del Rey - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1701896711?utm_source=openai"
+          ],
+          [
+            "\u200eWarhorse - Single - Album by 2hollis - Apple Music",
+            "https://music.apple.com/us/album/warhorse-single/6816292324?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Before the algorithm",
+        "title": "Discovery with a human pulse",
+        "summary": "The early web still offers a cleaner model of finding things: linked pages, curated pointers, and directories that assumed a person was doing the looking.",
+        "paragraphs": [
+          "W3C\u2019s history pages ground the Web in a linked-information model that began at CERN, and the old directory mentality still shows up as a useful counterpoint to feed-driven discovery. You had to move from page to page with intention; the path itself was part of the experience.",
+          "That is why early-web archives, portals, and libraries still feel like a subculture rather than a relic. They preserve a world where provenance was visible enough to follow and where browsing was a social act, not only an optimization problem.",
+          "The editorial value here is simple: curation can still feel alive when it points outward instead of enclosing you in a loop. The web\u2019s original pulse was exploratory, and that is worth keeping in view."
+        ],
+        "takeaway": "Discovery improves when the path stays visible.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "About The World Wide Web",
+            "https://www.w3.org/WWW/Overview.html?utm_source=openai"
+          ],
+          [
+            "www.w3.org",
+            "https://www.w3.org/Press/FirstMonday.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Metal, distance, and signal",
+        "title": "Silver Surfer as a visual ethics problem",
+        "summary": "Marvel\u2019s official reading list frames Silver Surfer as the herald of Galactus, which makes him a clean case for visual analysis: figure, distance, responsibility, and the burden of being a messenger.",
+        "paragraphs": [
+          "Marvel\u2019s reading lists identify Silver Surfer as the enigmatic herald introduced in Fantastic Four #48. That official framing is enough to support a visual-analysis lens without drifting into rumor or speculative canon chatter.",
+          "What makes him compelling is the contradiction: he is sleek, reflective, and almost abstract, yet his body is always doing ethical work for someone else. The character becomes a study in how form can carry obligation.",
+          "That same visibility problem follows Spider-Man in a different register: he is impossible to miss, yet still has to decide what to reveal, to whom, and when. Marvel\u2019s own materials make him a durable entry point for that kind of analysis."
+        ],
+        "takeaway": "Marvel\u2019s best characters often turn visibility into responsibility.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Practical wisdom",
+        "title": "What habit is this decision training?",
+        "summary": "Virtue ethics is less interested in isolated right answers than in the sort of person your repeated choices are making you into.",
+        "paragraphs": [
+          "A virtue-ethics lens asks a more demanding question than \u201cWhat is the correct move?\u201d It asks what habit you are rehearsing every time you choose speed, caution, honesty, vanity, or silence.",
+          "That question matters because judgment is rarely a single flash of brilliance. It is usually a practiced disposition: noticing earlier, telling the truth faster, and refusing to call wishful thinking a plan.",
+          "In that sense, virtue ethics pairs naturally with prevention-first thinking. If you want better decisions under pressure, you need better habits before pressure arrives."
+        ],
+        "takeaway": "Character is the repeatable shape of your decisions.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fhierarchy%2Fdefault.html%29&utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Before the work hardens",
+        "title": "Write the control early",
+        "summary": "The useful challenge today is not motivational; it is procedural: name the control before the problem gets a vote.",
+        "paragraphs": [
+          "OSHA\u2019s hazard-prevention guidance and the CDC/NIOSH hierarchy both put elimination and substitution at the top, followed by engineering controls, administrative controls, and PPE. That order matters because it stops people from treating the most convenient control as the only control.",
+          "A grounded challenge for leadership: write the control early. Put the hazard, the preferred control, the owner, and the follow-up in the open before the situation hardens into habit or excuses.",
+          "That is not just an HSE move. It is a creativity move too: clear constraints tend to sharpen rather than shrink the work, because they force you to decide what matters first."
+        ],
+        "takeaway": "Decide the control while the problem is still editable.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fhierarchy%2Fdefault.html%29&utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "North-slope logic",
+        "title": "Control the hazard before it controls the shift",
+        "summary": "OSHA and NIOSH both prioritize the same prevention logic: eliminate or substitute first, then engineer, then manage behavior, and only then lean on PPE.",
+        "paragraphs": [
+          "For industrial construction HSE, the reliable source-backed move is to start with the hierarchy of controls. NIOSH places elimination/substitution at the top, with engineering controls, administrative/work-practice controls, and PPE following below; OSHA\u2019s hazard-prevention guidance reinforces the same prevention-first structure.",
+          "OSHA also notes that engineering and work-practice controls are the primary means to reduce toxic-chemical exposure as far as feasible. That does not erase task-specific requirements, but it does keep the conversation honest: PPE is not the first answer just because it is visible.",
+          "In Arctic conditions, that hierarchy becomes more than theory. Cold, wind, reduced dexterity, visibility changes, and tight schedules all make it easier to default to procedural fixes. The discipline is to ask earlier: can we remove the hazard, isolate it, or change the work so exposure never becomes the main event?"
+        ],
+        "takeaway": "Use the hierarchy to prevent convenience from masquerading as control.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fhierarchy%2Fdefault.html%29&utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Apply the hierarchy at the planning stage: identify the hazard, test elimination/substitution, then engineering controls before administrative measures or PPE. Confirm site procedures, weather limits, and task-specific requirements before work starts."
+          ],
+          [
+            "Question for the crew",
+            "If we had to remove one layer of exposure today, which layer would buy us the most real protection?"
+          ],
+          [
+            "Leadership lens",
+            "Strong HSE leadership asks for controls early, resists PPE-only thinking, and checks whether the chosen control actually reduces exposure in the field."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "Night geometry",
+        "title": "Waxing gibbous, nearing the turn",
+        "summary": "On 2026-12-23, the moon is still waxing gibbous by USNO timing: the full moon lands after noon UTC on the following day.",
+        "paragraphs": [
+          "The U.S. Naval Observatory\u2019s moon-phase tables place the full moon on 2026-12-24 at 01:28 UTC, and their daily computation is based on noon for the requested date. That means 2026-12-23 remains in waxing gibbous territory rather than full.",
+          "Symbolically, that fits the season: more light is present, but the finish line is still ahead. For a Cancer sun / Scorpio moon / Cancer rising framing, the image is about accumulation, containment, and the pressure that builds before release.",
+          "Planetary transits were not available in the supplied source set, so they are left unclaimed here rather than guessed."
+        ],
+        "takeaway": "The sky is nearly full, but not quite resolved.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=p&nump=8&submit=Get+Data&utm_source=openai"
+          ],
+          [
+            "Moon Phases 2026 \u2013 Lunar Calendar",
+            "https://www.timeanddate.com/moon/phases/?n=64&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "Rabbit hole",
+        "title": "The early web as a provenance machine",
+        "summary": "The deepest useful rabbit hole today is the early web itself: not nostalgia for its own sake, but the old habit of following visible links, named sources, and curated routes.",
+        "paragraphs": [
+          "W3C\u2019s history pages and overview documents support a simple but rich idea: the web was designed as a linked-information environment, and early navigation depended on human-readable paths. That makes the pre-feed web feel less like a dead era and more like an alternate theory of attention.",
+          "The interesting part is what that implies for memory. A directory, archive, or linked pointer does not just store information; it records a relationship between one thing and the next. In that sense, curation becomes an ethics of trail-making.",
+          "That is the rabbit hole worth revisiting when the year gets noisy: not whether the old web was better in some absolute sense, but how much clearer it was about where knowledge came from and how you were supposed to move through it."
+        ],
+        "takeaway": "A good archive does more than store; it shows the route.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "About The World Wide Web",
+            "https://www.w3.org/WWW/Overview.html?utm_source=openai"
+          ],
+          [
+            "www.w3.org",
+            "https://www.w3.org/Press/FirstMonday.html?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Waxing Gibbous, Tight Grid",
     "dek": "A cobalt edition for December 22, 2026: the frame first, the hazard first, the decision first.",
     "palette": [

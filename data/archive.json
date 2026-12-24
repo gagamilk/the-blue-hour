@@ -1,5 +1,318 @@
 [
   {
+    "title": "Full Moon, Clean Frames",
+    "dek": "A December edition on grids, selectors, webrings, and the habit of writing the control before the shift does.",
+    "palette": [
+      "#08152F",
+      "#123B73",
+      "#2E5C9A",
+      "#6FA0D8",
+      "#D8E6F7"
+    ],
+    "colorName": "Cobalt Midnight",
+    "word": "provenance",
+    "wordMeaning": "the record of where something came from, how it changed, and why that trail matters now",
+    "closing": "Let the frame do some of the thinking, and let the controls arrive before the hazard gets a vote.",
+    "challenge": [
+      "Build one text reveal using only a Range Selector and Start/End, no per-letter keyframes.",
+      "Find one control at your site that could move upstream from PPE to engineering or elimination.",
+      "Trace one piece of internet ephemera back through an archive or source trail.",
+      "Write one sentence that names the habit your latest decision is training."
+    ],
+    "moon": {
+      "phase": "Full Moon",
+      "theme": "clarity under pressure",
+      "note": "For 2026-12-24, USNO and NASA both place the date at the Full Moon. Planetary transit detail was unavailable for this draft from the provided authoritative sources."
+    },
+    "id": "2026-12-24",
+    "number": "026",
+    "date": "Thursday, December 24, 2026",
+    "shortDate": "24 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "Hurt",
+      "artist": "2hollis",
+      "note": "A nocturnal current-catalog pull with forward motion and clean muscle—good for edit flow and gym momentum without flattening the room.",
+      "url": "https://music.apple.com/us/album/hurt-single/6791647900?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "A frame is a policy.",
+        "title": "Müller-Brockmann still teaches the room to think",
+        "summary": "Josef Müller-Brockmann remains useful because the grid is not decoration in his work; it is a discipline for organizing attention. That makes him less a museum reference than a working model for editing, systems, and restraint.",
+        "paragraphs": [
+          "MoMA’s record for Müller-Brockmann, including Weniger Lärm (1960), supports the central fact that his practice is tied to rigorous composition rather than ornamental excess. The useful takeaway is simple: a grid is an organizing system, not a style garnish. [S1][S2]",
+          "For a restless reader, that matters because the grid can absorb complexity without turning into visual noise. If the content is strong, the structure should make it legible; if the structure is weak, the content starts performing for itself. [S2]",
+          "Use the principle as a studio rule: establish the frame first, then let variation happen inside it. In editorial design, motion graphics, and even slide decks, clarity is often the most expressive choice in the room. [S2]"
+        ],
+        "takeaway": "Treat structure as a creative instrument, not a constraint.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Josef Müller-Brockmann. Weniger Lärm. 1960 | MoMA",
+            "https://www.moma.org/collection/works/7339?utm_source=openai"
+          ],
+          [
+            "Josef Müller-Brockmann | MoMA",
+            "https://www.moma.org/artists/4154-josef-muller-brockmann?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Clean motion beats decorative confusion.",
+        "title": "Animate text by giving it a job",
+        "summary": "Adobe’s current After Effects documentation shows a practical text-animation workflow built around animators, range selectors, and Start/End values. The point is to control the reveal, not hand-key every character into existence.",
+        "paragraphs": [
+          "Adobe’s tutorial path is straightforward: add text, use Animate Text, then shape the motion with a Range Selector rather than building a messy stack of individual keyframes. The official docs explicitly frame text animation around this workflow. [S3]",
+          "Exercise: create a three-line title, apply one text animator, and animate only the Start value from 0 to 100 over about 20 frames. Then duplicate the animator and offset the second pass slightly so the motion feels intentional instead of robotic. [S3]",
+          "A useful setting habit is to keep the first pass minimal: one animator, one selector, one clean timing curve. If the motion needs emphasis, add a second layer of motion after the basic reveal works, not before. [S3]"
+        ],
+        "takeaway": "Make the animation legible before you make it expressive.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night volume, not melodrama.",
+        "title": "A current-catalog lane with glide and muscle",
+        "summary": "For this date, 2hollis’s “Hurt” gives the edition a modern, nocturnal push without drifting into nostalgia. Nearby doors from the supplied catalog include The Hellp’s “Country Road,” Cuco’s “Angel,” and Miley Cyrus’s “Flowers.”",
+        "paragraphs": [
+          "Apple Music lists “Hurt” as a 2026 single by 2hollis, which makes it the cleanest current anchor from the supplied evidence. It fits the edit-and-gym lane: forward motion, but not the kind that crushes the room’s temperature. [S4]",
+          "Nearby doors from the catalog are worth keeping distinct from the anchor. The Hellp’s “Country Road” leans sharper and more nocturnal; Cuco’s “Angel” softens the edges; Miley Cyrus’s “Flowers” stays self-possessed and direct. [S5][S6][S7]",
+          "If you want the playlist logic in one sentence: keep the anchor current, then choose adjacent songs by texture rather than genre labels alone. That tends to work better for late edits, a reset set at the gym, or a night that needs momentum without glare. [S4][S5][S6][S7]"
+        ],
+        "takeaway": "Anchor with one track, then choose neighbors by feel and function.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "‎Hurt - Single - Album by 2hollis - Apple Music",
+            "https://music.apple.com/us/album/hurt-single/6791647900?utm_source=openai"
+          ],
+          [
+            "‎Country Road - Song by The Hellp - Apple Music",
+            "https://music.apple.com/us/song/1838126530?utm_source=openai"
+          ],
+          [
+            "‎Angel - Song by Cuco - Apple Music",
+            "https://music.apple.com/us/song/1836320978?utm_source=openai"
+          ],
+          [
+            "‎Flowers - Song with Lyrics by Miley Cyrus - Apple Music",
+            "https://music.apple.com/us/song/1702906535?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Before algorithms, discovery had handrails.",
+        "title": "Webrings were a provenance machine",
+        "summary": "A webring was a small, intentional network of related sites linked in a loop. Its appeal was not scale; it was the human-scale promise that discovery could be curated by shared interest rather than by ranking systems.",
+        "paragraphs": [
+          "Historical summaries describe webrings as a pre-feed discovery form: sites were linked with next/previous navigation, and the chain itself became the curatorial structure. That loop is the important part; it made the interface part of the editorial voice. [S10][S20]",
+          "The provenance angle matters because the Internet Archive’s Wayback Machine gives those older sites a recoverable trail. In other words, the archive is not just nostalgia storage; it is evidence that a site and its community actually existed in a particular form. [S9][S10]",
+          "There is a design lesson hiding inside the meme-adjacent history: navigation can be a thesis. When you choose what the next door is, you are also choosing what counts as related, worthy, or adjacent. [S9][S20]"
+        ],
+        "takeaway": "Good discovery systems are editorial systems in disguise.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Using The Wayback Machine – Internet Archive Help Center",
+            "https://archivesupport.zendesk.com/hc/en-us/articles/360004651732-Using-The-Wayback-Machine?utm_source=openai"
+          ],
+          [
+            "Webrings were a staple of the internet in the 90's. Where'd they go?",
+            "https://hover.blog/what-ever-happened-to-webrings/amp/?utm_source=openai"
+          ],
+          [
+            "Curlie - Computers: Internet: On the Web: Web Rings",
+            "https://www.curlie.org/en/Computers/Internet/On_the_Web/Web_Rings?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Cosmic power is also an ethics problem.",
+        "title": "Silver Surfer, Herald status, and the problem of visibility",
+        "summary": "Marvel’s official reading lists place Silver Surfer at the center of the herald-of-Galactus story, with Fantastic Four #48 as the key starting point. That setup makes the character useful for visual analysis: distance, agency, and service are all part of the image.",
+        "paragraphs": [
+          "Marvel’s reading list for The Heralds of Galactus identifies Fantastic Four (1961) #48 as the first appearance of Silver Surfer and Galactus. That gives the visual analysis a clean factual anchor instead of rumor or recall. [S11]",
+          "The Surfer’s role is compelling because he is never just a shiny body in motion; he is a messenger of a power larger than himself. In design terms, that creates a tension between radiance and obligation, between spectacle and function. [S11]",
+          "If Spider-Man is the better lens for street-level visibility and responsibility, Marvel’s official Start Here list keeps that door open without speculation. The contrast is useful: one hero asks how to move through a city; the other asks what it means to carry someone else’s message. [S12][S11]"
+        ],
+        "takeaway": "Marvel’s best visuals often turn power into a responsibility question.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ],
+          [
+            "Start Here: Spider-Man | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/1130/start-here-spider-man?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Character is built in repetition.",
+        "title": "Virtue ethics asks what habit you are training",
+        "summary": "Virtue ethics is less about isolated acts than about the kind of person a pattern of acts makes you. That makes it a useful lens for ambition, leadership, and the everyday decisions that quietly harden into character.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy presents virtue ethics as a tradition focused on character, motives, practical wisdom, and the question of what sort of life is worth living. Aristotle’s ethics deepens that by tying moral life to flourishing and phronesis, or practical wisdom. [S13][S14]",
+          "That framing matters because one good decision is not the same as a good habit. A repeated choice becomes a disposition; a disposition becomes a way of seeing; and a way of seeing eventually becomes the default under pressure. [S13][S14]",
+          "The question worth keeping is not merely “What should I do?” but “What habit is this decision training?” That question is annoying in the best way because it refuses to let self-image substitute for character. [S13]"
+        ],
+        "takeaway": "Ethics is not only about right action; it is about formed judgment.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Aristotle’s Ethics",
+            "https://plato.stanford.edu/entries/aristotle-ethics/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Leadership usually starts earlier than the crisis.",
+        "title": "Write the control early",
+        "summary": "OSHA’s hierarchy of controls is a practical reminder that the best fix is usually upstream: eliminate, substitute, engineer, then administrate, and only then lean on PPE. That sequence is a leadership habit, not just a compliance chart.",
+        "paragraphs": [
+          "OSHA’s hierarchy of controls ranks protection methods from most effective to least effective, with elimination and substitution above engineering, administrative controls, and PPE. OSHA also emphasizes looking to standards, NIOSH publications, manufacturer information, and engineering reports when identifying controls. [S15][S16]",
+          "That is a usable leadership principle: write the control before the problem writes the shift. If you wait until the job is underway to define the control, the easiest answer usually becomes the most brittle one. [S15][S16]",
+          "For creative work, the parallel is obvious. Put the structure in place before the chaos multiplies—whether that means a grid, a template, a naming convention, or a decision rule. The quieter the system, the less it asks from ego later. [S16]"
+        ],
+        "takeaway": "Good leaders design upstream relief, not downstream heroics.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf?utm_source=openai#page=1"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Field note from the hierarchy.",
+        "title": "Control the hazard before it controls the shift",
+        "summary": "OSHA’s hierarchy of controls should be the first frame, not the last resort. The CSB adds a second lesson: incidents recur when organizations learn too narrowly from them, so the job is to move controls upstream and widen the learning loop.",
+        "paragraphs": [
+          "OSHA defines the hierarchy of controls as a ranked approach to hazard prevention, with elimination and substitution preferred over lesser controls, and PPE as the last line. That is guidance, not a promise that every hazard can be removed; it still has to be matched to the site, task, and procedure. [S15][S16]",
+          "OSHA also says effective hazard prevention depends on identifying controls from authoritative sources such as standards and technical guidance. The point is evidence-based selection, not improvisation under stress. [S16]",
+          "The CSB’s incident-learning guidance warns that organizations can miss systemic causes if they rely on narrow causal chains; it argues for learning from both internal and external incidents. That makes near-miss review, field observation, and control review part of the same discipline. [S17]",
+          "Field application: in a pre-job discussion, ask which control can move one step upstream today—elimination, substitution, or engineering—before the crew settles for procedure reminders alone. Crew question: what is the first control we would still trust if attention dropped for a moment? Leadership lens: safer work is often the work of moving risk out of the human layer and into the system. [S15][S16][S17]"
+        ],
+        "takeaway": "The strongest control is the one that needs the least perfect behavior.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf?utm_source=openai#page=1"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "BPH_Investigation_June_2024.pdf",
+            "https://www.csb.gov/file.aspx?DocumentId=6275&utm_source=openai#page=132"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "In the pre-job plan, test whether the hazard can be removed, isolated, or engineered down before the team relies on reminders or PPE alone; use authoritative controls guidance and incident learning to compare options."
+          ],
+          [
+            "Question for the crew",
+            "What is the first control we would still trust if attention dropped for a moment?"
+          ],
+          [
+            "Leadership lens",
+            "Move risk out of the human layer and into the system whenever the work allows it."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "The sky is full, literally.",
+        "title": "Full Moon on the 24th",
+        "summary": "For 2026-12-24, the authoritative lunar data place the date at the Full Moon. Planetary-transit detail was not available from the supplied primary sources for this draft, so the symbolic reading has to stop at the moon phase itself.",
+        "paragraphs": [
+          "USNO lists the Full Moon at 2026 Dec 24 01:28 UT, and NASA’s 2026 sky calendar also marks December 24, 2026 as Full Moon. So the date lands at maximum lunar brightness, not in a crescent phase. [S18][S19]",
+          "Astrologically, that can be read as a symbolic moment of visibility, culmination, and emotional compression. That is reflection, not science, and it should stay labeled that way. [S18][S19]",
+          "For Cancer sun, Scorpio moon, Cancer rising as a symbolic lens, the image is of a sealed room under bright weather: privacy, intensity, and caretaking all trying to coexist. Planetary transits were unavailable in the provided verified sources, so no transit claim is made here. [S19]"
+        ],
+        "takeaway": "Use the full moon as a metaphor for what is hardest to ignore.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=t&nump=5&submit=Get+Data&utm_source=openai"
+          ],
+          [
+            "NASA - SKYCAL - Sky Events Calendar",
+            "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole with a trail.",
+        "title": "The early web as a discovery engine",
+        "summary": "The most interesting thing about the early web is not that it was quaint; it is that discovery was a visible design problem. Webrings, archives, and manual linking made provenance part of the interface, which is a lot closer to editing than to algorithmic scrolling.",
+        "paragraphs": [
+          "The Internet Archive’s Wayback Machine matters here because it gives older sites an evidentiary trail. Once a page can be checked against its earlier states, the web stops being a pure stream and starts becoming a record. [S9]",
+          "Webrings sharpen that idea. Curlie’s category history and later writeups describe the loop of related sites as a deliberate discovery structure, not an accident. The “next” button was doing curatorial work. [S10][S20]",
+          "That is the rabbit hole worth keeping: discovery systems shape taste. If the pathway is hidden, the recommendation feels inevitable; if the pathway is visible, the reader can see the hand that led them there. [S9][S10][S20]"
+        ],
+        "takeaway": "The interface is never neutral; it edits what can be found.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Using The Wayback Machine – Internet Archive Help Center",
+            "https://archivesupport.zendesk.com/hc/en-us/articles/360004651732-Using-The-Wayback-Machine?utm_source=openai"
+          ],
+          [
+            "Webrings were a staple of the internet in the 90's. Where'd they go?",
+            "https://hover.blog/what-ever-happened-to-webrings/amp/?utm_source=openai"
+          ],
+          [
+            "Curlie - Computers: Internet: On the Web: Web Rings",
+            "https://www.curlie.org/en/Computers/Internet/On_the_Web/Web_Rings?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Control, Then Weather",
     "dek": "A cobalt-lane edition for the last stretch before the year turns: build the frame first, let the night supply the atmosphere.",
     "palette": [

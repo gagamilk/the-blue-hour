@@ -1,5 +1,298 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "Christmas in the Control Room",
+    "dek": "A cobalt holiday edition for the people who still like their systems legible, their edits clean, and their leadership unsentimental.",
+    "palette": [
+      "#08152F",
+      "#123A6F",
+      "#3E6FB6",
+      "#7CA7D9",
+      "#DCEAF7"
+    ],
+    "colorName": "cobalt midnight glacier",
+    "word": "provenance",
+    "wordMeaning": "the traceable origin of an idea, object, or decision\u2014and the chain of responsibility that makes it trustworthy",
+    "closing": "The best systems do not hide their authorship; they make it visible enough to trust, revise, and carry forward.",
+    "challenge": [
+      "Strip one decorative layer from your next layout or motion pass.",
+      "Replace one vague transition with a deliberate hierarchy cue.",
+      "Write the control before the hazard description.",
+      "Name the source of one idea, not just the idea."
+    ],
+    "moon": {
+      "phase": "waning gibbous",
+      "theme": "release after fullness",
+      "note": "NASA\u2019s December 2026 skywatching notes place the full moon on December 23 UTC; by December 25 the Moon is waning gibbous, which makes this a good night for consolidation, review, and letting excess fall away."
+    },
+    "id": "2026-12-25",
+    "number": "027",
+    "date": "Friday, December 25, 2026",
+    "shortDate": "25 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "Spring (Love Me)",
+      "artist": "2hollis",
+      "note": "A source-supported current-catalog lane for forward motion\u2014clean muscle for an edit, a lift, or a night shift that needs momentum without glare.",
+      "url": "https://music.apple.com/us/album/pirouette/6812861964?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Structure first, expression second.",
+        "title": "M\u00fcller-Brockmann Still Teaches the Frame to Think",
+        "summary": "A useful grid is not nostalgia; it is a decision about clarity. Josef M\u00fcller-Brockmann\u2019s logic still holds because it reduces ambiguity before style enters the room.",
+        "paragraphs": [
+          "When the frame is severe and legible, motion can be meaningful instead of merely active. The grid gives typography a job: hold hierarchy, keep intervals honest, and stop the page from dissolving into atmosphere.",
+          "That does not mean the result has to feel cold. It means one accent, one disruption, or one piece of contrast can do more work because the rest of the system is not competing for attention.",
+          "For a creatively restless editor, the lesson is practical: design the container first, then let the image or type earn its exception. The less decorative noise you build into the system, the more force you have left for timing and rhythm."
+        ],
+        "takeaway": "A strict structure can create more room for expression, not less.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Make the movement feel assigned.",
+        "title": "Animate Type by Giving It a Job",
+        "summary": "In After Effects, the clean move is the one the viewer can parse instantly: hierarchy, timing, alignment, then motion. Build the animation around the text\u2019s role, not around a preset\u2019s personality.",
+        "paragraphs": [
+          "A selector-based move is usually clearer than a scattershot per-character pass. Animate the word or line as if it has an assignment: enter, emphasize, release, or redirect attention. That keeps the motion legible even when the pacing is aggressive.",
+          "Practical exercise: duplicate a text layer, add a text animator, and use opacity plus position with a simple range selector. Try a short offset, a modest y-shift, and an easy easing curve. Keep the first pass restrained; the goal is to feel intentional, not ornamental.",
+          "Adobe\u2019s official After Effects tutorials and text-animator documentation remain the best starting point for the mechanics; the broader principle here is borrowed from hazard control logic\u2014identify the structure first, then choose the least messy intervention that works.",
+          "If the animation looks like it happened by accident, it usually reads like a mistake. If it looks assigned, it reads like design."
+        ],
+        "takeaway": "Motion lands better when it looks governed, not improvised.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night, edit-ready, gym-safe.",
+        "title": "One Current-Catalog Lane, Three Nearby Doors",
+        "summary": "2hollis\u2019s \u201cSpring (Love Me)\u201d is the anchor here: current-catalog energy with clean motion. Nearby, The Hellp and Miley Cyrus offer adjacent tones without flattening the room.",
+        "paragraphs": [
+          "The anchor track is 2hollis\u2019s \u201cSpring (Love Me),\u201d supported by Apple Music\u2019s current catalog for *Pirouette*. It carries the kind of forward pressure that works for edits and late lifts without turning brittle.",
+          "Three nearby doors: The Hellp\u2019s \u201cCountry Road\u201d for nocturnal voltage, Cuco\u2019s \u201cTime Machine\u201d for soft-focus drift, and Miley Cyrus\u2019s \u201cMalibu\u201d for a cleaner, less glaring catalog anchor. Those lanes stay close to the atmosphere you want without repeating the same emotional temperature.",
+          "For a listener moving between 2hollis, Lana Del Rey, The Hellp, Trill Bans, Kona, Dream, Ivory, Nate Sib, Marc Segu\u00ed, Rauw Alejandro, Pol Granch, Cuco, and Miley Cyrus, the useful pattern is contrast with continuity: a little shine, a little grit, a little dusk.",
+          "This is catalog listening, not breaking news. The value is in sequencing, not novelty for its own sake."
+        ],
+        "takeaway": "Choose tracks that keep the room moving without overdecorating the mood.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200ePirouette - Album by 2hollis - Apple Music",
+            "https://music.apple.com/us/album/pirouette/6812861964?utm_source=openai"
+          ],
+          [
+            "\u200eCountry Road - Song by The Hellp - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1838126530?utm_source=openai"
+          ],
+          [
+            "\u200eFantasy Gateway - Album by Cuco - Apple Music",
+            "https://music.apple.com/us/album/fantasy-gateway/1620992391?utm_source=openai"
+          ],
+          [
+            "\u200eMiley Cyrus - Apple Music",
+            "https://music.apple.com/us/artist/miley-cyrus/137057909?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Discovery before algorithm.",
+        "title": "Webrings as a Provenance Machine",
+        "summary": "The old web had a social wayfinding system: webrings. They linked related sites in a visible chain of recommendation, which made discovery feel human and traceable.",
+        "paragraphs": [
+          "A webring told you who vouched for what. That matters aesthetically, but it also matters epistemically: you could see the path, not just the destination.",
+          "In an era of opaque feeds, the charm is not just nostalgia. A ring, archive, or hand-curated link trail is a visible trust chain, and visible trust is part of the design.",
+          "The internet has cycles of forgetting that discovery once depended on explicit human curation. The provenance story is the point: the route is part of the meaning.",
+          "That is why this subculture still feels alive. It treats browsing as a social act instead of a black-box recommendation event."
+        ],
+        "takeaway": "Provenance can be the interface, not a footnote.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Surfing in Circles And Loving It - The New York Times",
+            "https://archive.li/Fkzgr?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visibility is never simple.",
+        "title": "Daredevil as a Visual-Ethics Problem",
+        "summary": "Marvel\u2019s official Daredevil reading materials frame Matt Murdock as the Man Without Fear, but the deeper question is how judgment works when seeing is partial or compromised.",
+        "paragraphs": [
+          "Daredevil is useful because the character turns visibility into an ethical problem. What does it mean to act well when your information is incomplete, delayed, or unreliable?",
+          "That question is larger than powers or costumes. It is about disciplined attention, trust in imperfect signals, and the difference between reflex and judgment.",
+          "In comics terms, Daredevil, Spider-Man, and the Fantastic Four each surface a different version of the same issue: what can you know, and what do you owe the people around you when you know less than you want to?",
+          "The best analysis is not rumor, and not vibe alone. It is about how the character trains perception under constraint."
+        ],
+        "takeaway": "Marvel\u2019s most interesting heroes often expose the ethics of limited information.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Daredevil: Legacy | Reading Lists | Marvel Comics",
+            "https://latency.marvel.com/comics/discover/877/daredevil-legacy?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Not rules alone\u2014habits of character.",
+        "title": "Virtue Ethics Asks What Habit You Are Training",
+        "summary": "Virtue ethics is less interested in isolated outcomes than in the kind of person a choice makes you. That makes it especially useful for ambitious readers who keep asking whether speed is changing them.",
+        "paragraphs": [
+          "The central move in virtue ethics is to ask what sort of person is being formed by the decision. Practical wisdom matters because it is not enough to choose a workable action; the action should also shape character in a good direction.",
+          "That makes the question uncomfortably concrete: when you take the shortcut, the overcorrection, or the easy win, what habit are you rehearsing?",
+          "The tradition does not reject rules or results, but it puts them in a broader frame: moral education, perception, judgment, and the long training of character.",
+          "The most useful question to carry into the day is simple enough to be annoying: what habit is this decision training?"
+        ],
+        "takeaway": "Good choices are also exercises in becoming.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Leadership is formation, not branding.",
+        "title": "Write the Control Early",
+        "summary": "The strongest leadership move is often the least glamorous one: choose the control that actually changes the system and say it plainly before the work gets messy.",
+        "paragraphs": [
+          "Becoming is not self-branding. It is discipline under constraint: the repeated choice to act in ways that form a better crew habit, not just close a gap today.",
+          "That means deciding early which control belongs at the top of the stack. In safety, in editing, in management, the leader who writes the control first is usually the one who avoids the later scramble.",
+          "This is practical wisdom rather than posture. You are not just solving for today; you are training the team\u2019s reflexes for the next shift, the next file, the next call.",
+          "The point is to leave fewer things to improvisation when the stakes are high."
+        ],
+        "takeaway": "Lead in a way that trains good reflexes, not just quick fixes.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Hierarchy before heroics.",
+        "title": "Control the Hazard Before It Controls the Shift",
+        "summary": "OSHA and NIOSH both place the hierarchy of controls in the same order: elimination, substitution, engineering controls, administrative controls, then PPE. For HSE writing and field judgment, that order matters.",
+        "paragraphs": [
+          "NIOSH describes the hierarchy of controls as the preferred order for managing hazardous exposures: elimination, substitution, engineering controls, administrative controls, and PPE. OSHA similarly emphasizes engineering and work-practice controls as primary where feasible, with PPE as the later layer when higher controls are not feasible or are still being implemented.",
+          "That matters in Arctic industrial work because weather, visibility, and fatigue can tempt a crew to let PPE stand in for better design. Good safety leadership refuses that shortcut. It asks what can be removed, isolated, or mechanically controlled before anyone starts talking about gear.",
+          "Practical field application: lead your hazard note with the control already chosen, then explain why that control sits where it does in the hierarchy. That keeps the write-up aligned with the real system instead of turning it into a PPE story by default.",
+          "Crew question: what is the highest-level control we can actually apply before we discuss PPE? Leadership lens: good safety leadership is often the discipline of refusing to make PPE do engineering\u2019s job."
+        ],
+        "takeaway": "Use the hierarchy as a decision tool, not a slogan.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Chemical Hazards and Toxic Substances - Controlling Exposure | Occupational Safety and Health Administration",
+            "https://www.osha.gov/chemical-hazards/controlling-exposure?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Lead with the highest feasible control already selected, then justify its place in the hierarchy. Use elimination, substitution, engineering, and administrative controls before PPE whenever the work context allows, and verify the applicable site procedure before acting."
+          ],
+          [
+            "Question for the crew",
+            "What is the highest-level control we can actually apply before we discuss PPE?"
+          ],
+          [
+            "Leadership lens",
+            "Good safety leadership is the discipline of refusing to make PPE do engineering\u2019s job."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "A quiet night with a little afterglow.",
+        "title": "Waning Gibbous, the Day After Full",
+        "summary": "On 2026-12-25, the Moon is waning gibbous. NASA\u2019s December 2026 skywatching notes place the full moon on December 23 UTC; the local date can shift by timezone, so the exact fullness window may differ by place.",
+        "paragraphs": [
+          "For this edition, the Moon lands in waning gibbous territory: bright, but no longer at the peak. That fits the day after fullness better than a dramatic new beginning.",
+          "NASA\u2019s December 2026 skywatching page says the Moon reaches full phase on December 23rd UTC, while other authoritative calendars place the full moon on December 24 UTC; either way, December 25 sits on the far side of fullness.",
+          "Astrologically, this can still be held in a Cancer sun, Scorpio moon, Cancer rising voice as symbolic reflection rather than science. The tone is protective, exacting, and inwardly observant.",
+          "A waning gibbous mood favors review, release, and the gentler kind of clarity that comes after the room has already been full."
+        ],
+        "takeaway": "Let the light fade a little; the useful part is what remains legible.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "What's Up: December 2026 Skywatching Tips from NASA - NASA Science",
+            "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/?linkId=1048651153&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "The trail is the interface.",
+        "title": "Provenance as an Aesthetic Decision",
+        "summary": "The rabbit hole today is early-web provenance: when the route matters as much as the destination, design becomes a record of trust.",
+        "paragraphs": [
+          "Webrings, archives, and hand-built link trails all argue the same thing: discovery is not just retrieval. It is a relationship between sources, curators, and readers.",
+          "That makes provenance an aesthetic decision. You can hide the chain, or you can let the chain become part of the experience, which is often more honest and more interesting.",
+          "For editors, designers, and builders, the principle is portable: show where the work came from, show how it was chosen, and keep the trail visible enough that someone else can follow it later.",
+          "The cleanest systems are the ones that let you see who touched the work and why."
+        ],
+        "takeaway": "Make the path visible; trust follows clarity.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Surfing in Circles And Loving It - The New York Times",
+            "https://archive.li/Fkzgr?utm_source=openai"
+          ],
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Full Moon, Clean Frames",
     "dek": "A December edition on grids, selectors, webrings, and the habit of writing the control before the shift does.",
     "palette": [

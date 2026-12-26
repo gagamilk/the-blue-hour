@@ -1,5 +1,288 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "Blue Hour Edition \u2014 2026-12-26",
+    "dek": "A waning-gibbous dispatch for the in-between hours: reduce the system, move the type with intent, and keep the cold from becoming the boss of the shift.",
+    "palette": [
+      "#08152F",
+      "#123A63",
+      "#255C8A",
+      "#6C8FB8",
+      "#D9E6F2"
+    ],
+    "colorName": "Midnight Cobalt",
+    "word": "aperture",
+    "wordMeaning": "an opening that lets in light, but also a way to control how much arrives at once.",
+    "closing": "The room stays clearer when you choose restraint before it has to choose you.",
+    "challenge": [
+      "Build one motion study with only a single text animator and one selector.",
+      "Find one place in today\u2019s workflow where reduction would improve clarity.",
+      "Read one primary source before repeating a rule at the crew level.",
+      "Save one ruin, archive, or old page you would otherwise scroll past."
+    ],
+    "moon": {
+      "phase": "Waning gibbous",
+      "theme": "Release after fullness",
+      "note": "USNO lunar phases place the full moon on 2026-12-24 and the last quarter on 2026-12-30, so 2026-12-26 falls in the waning gibbous interval by inference. Planetary transits were not verified from the supplied authoritative sources, so any zodiac reading here is symbolic, not factual astronomy. [S1]"
+    },
+    "id": "2026-12-26",
+    "number": "028",
+    "date": "Saturday, December 26, 2026",
+    "shortDate": "26 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 6,
+    "song": {
+      "name": "Todo De Ti",
+      "artist": "Rauw Alejandro",
+      "note": "A source-supported catalog lane with motion and polish\u2014good for late edits, gym resets, and a night shift that needs forward movement without drama.",
+      "url": "https://music.apple.com/us/artist/rauw-alejandro/1107186883"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Reduce the system before you stylize it.",
+        "title": "Vera Moln\u00e1r\u2019s useful pressure",
+        "summary": "Vera Moln\u00e1r is a better December companion than another vague grid homage: her work shows how constraint can generate variation instead of deadening it.",
+        "paragraphs": [
+          "The Victoria and Albert Museum frames Vera Moln\u00e1r as an artist whose early computer and algorithmic experiments still matter to digital art. That matters because the value is not \u201ctech novelty,\u201d but a disciplined way of making variation from rules. [S7]",
+          "A practical takeaway for design work: define the rule set first, then allow the deviation to do the expressive work. Moln\u00e1r\u2019s logic is not decoration added to structure; it is structure learning how to breathe. [S8]"
+        ],
+        "takeaway": "Use constraint as a generator, not a cage.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Degrees of Disruption: Vera Molnar and Generative Art - Display at V&A South Kensington \u00b7 V&A",
+            "https://www.vam.ac.uk/exhibitions/degrees-of-disruption-vera-molnar-and-generative-art"
+          ],
+          [
+            "Vera Moln\u00e1r \u2014 Works and Interviews - DIGITAL ART MUSEUM",
+            "https://dam.org/museum/artists_ui/artists/molnar-vera/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "One animator, one selector, one clear move.",
+        "title": "Text that reveals itself cleanly",
+        "summary": "Adobe\u2019s official After Effects guidance gives you a restrained, reliable path for animated type: animator properties plus selectors, not a pile of effects.",
+        "paragraphs": [
+          "Adobe says text can be animated through text animator properties and selectors, added from Animation > Animate Text or the animator group\u2019s Add menu. The simplest useful drill is an Opacity animator set to 0, then a selector End keyframed from 0% to 100% to reveal the text character by character. [S5]",
+          "A practical exercise: set up a two-line title, animate only opacity, and keep the timing legible before you add motion blur, scale, or tracking. Adobe also points to presets and the U / UU shortcuts for isolating animated properties, which helps you audit whether the movement is actually doing work. [S6]"
+        ],
+        "takeaway": "Make motion earn its keep before you add more of it.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/ca/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night polish, not sentimental drift.",
+        "title": "Rauw, plus three nearby doors",
+        "summary": "The source-supported lane here is glossy and forward-leaning: Rauw Alejandro\u2019s catalog gives the edition momentum without pushing it into glare.",
+        "paragraphs": [
+          "\u201cTodo De Ti\u201d sits on Rauw Alejandro\u2019s Apple Music artist page as a durable catalog staple, which makes it a dependable late-edit and gym-reset track rather than a novelty pick. It carries motion with enough sheen to keep the room awake. [S11]",
+          "Nearby doors from the supplied catalog are Lana Del Rey\u2019s \u201cVideo Games,\u201d Miley Cyrus\u2019s \u201cFlowers,\u201d and Cuco\u2019s \u201cPlanet Express.\u201d Together they sketch three different kinds of after-hours energy: slow-glow focus, hard reset, and dreamier drift. [S10][S12][S13]"
+        ],
+        "takeaway": "Choose the song that supports the work you actually need to do.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eRauw Alejandro - Apple Music",
+            "https://music.apple.com/us/artist/rauw-alejandro/1107186883"
+          ],
+          [
+            "\u200eLana Del Rey - Apple Music",
+            "https://music.apple.com/us/artist/lana-del-rey/464296584?utm_source=openai"
+          ],
+          [
+            "\u200eHitchhiker - EP - Album by Cuco - Apple Music",
+            "https://music.apple.com/us/album/hitchhiker-ep/1713306990"
+          ],
+          [
+            "\u200eMiley Cyrus - Apple Music",
+            "https://music.apple.com/us/artist/miley-cyrus/137057909?at=&ct=art_15plus&itscg=80169&itsct=art_15plus&ls=1"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "The web leaves ruins; someone has to notice them.",
+        "title": "GeoCities as digital archaeology",
+        "summary": "The best niche internet rabbit hole today is not another meme format but a vanished neighborhood system: GeoCities, preserved as a digital ruin.",
+        "paragraphs": [
+          "Computer History Museum\u2019s Deleted City page says Yahoo! planned to erase 38 million GeoCities pages in 2009, and that volunteers preserved tens of millions more. The source also describes GeoCities as theme-based neighborhoods, which makes the platform feel less like a website and more like a city that can be mapped, lost, and excavated. [S14]",
+          "What makes this useful now is provenance. GeoCities is a case study in how online culture becomes archive the moment infrastructure disappears; the aesthetic survives because someone treated the page as evidence, not just content. [S14]"
+        ],
+        "takeaway": "Treat old web spaces as records of how people arranged themselves online.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Deleted City - CHM",
+            "https://computerhistory.org/exhibits/deleted-city/"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visibility is never neutral in Marvel.",
+        "title": "When the frame becomes the ethical problem",
+        "summary": "The Marvel lane here is less rumor than character analysis: figures like Spider-Man and Silver Surfer keep exposing how visibility changes responsibility.",
+        "paragraphs": [
+          "The supplied recent topics keep returning to visibility strain, and that is the right lens for Marvel. Spider-Man\u2019s public exposure and Silver Surfer\u2019s herald status both turn seeing into a moral problem: what you can see, what you must say, and what the system asks you to carry. [S9]",
+          "Saul Bass is not Marvel, but the Academy\u2019s description of his title work helps explain why this matters visually: reduction can clarify the argument before the image gets loud. That same ethic works in superhero storytelling when the design is allowed to carry moral tension without over-explaining it. [S9]"
+        ],
+        "takeaway": "In superhero design, visibility should create pressure, not just spectacle.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Saul Bass Collection | Oscars.org | Academy of Motion Picture Arts and Sciences",
+            "https://www.oscars.org/film-archive/collections/saul-bass-collection"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "A small question that outlives the date.",
+        "title": "What do you owe a system that is getting fragile?",
+        "summary": "The most durable humanities question in this edition is not abstract: it asks how responsibility changes once a system you helped build starts to crack.",
+        "paragraphs": [
+          "The notes point to a better question than \u201cwhat is the right style?\u201d: what do you owe a system you helped build once it becomes fragile, dated, or unsafe? That question can hold design, motion, curation, and field leadership without collapsing into nostalgia. [S7][S14]",
+          "Virtue ethics is useful here because it asks what habit you are training. If the repeated habit is haste, concealment, or overcomplication, then even a good system will eventually express that character. The point is not purity; it is formed judgment. [S7][S14]"
+        ],
+        "takeaway": "Character shows up in the way you maintain what you already made.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Degrees of Disruption: Vera Molnar and Generative Art - Display at V&A South Kensington \u00b7 V&A",
+            "https://www.vam.ac.uk/exhibitions/degrees-of-disruption-vera-molnar-and-generative-art"
+          ],
+          [
+            "Deleted City - CHM",
+            "https://computerhistory.org/exhibits/deleted-city/"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Practical growth is mostly enforced by repetition.",
+        "title": "Become the person who writes the control early",
+        "summary": "The challenge here is not inspiration; it is habit formation under pressure. Good work often comes from choosing the control before the mess gets a vote.",
+        "paragraphs": [
+          "The strongest through-line across this edition is that reduction and early control are forms of respect\u2014for the audience, the crew, and the work. Whether you are animating type or planning field exposure, the move is the same: identify what matters first, then spend your energy there. [S5][S2]",
+          "For this week, write one control early in a process you usually leave vague. The habit is tiny, but it changes the kind of operator you become: less reactive, less theatrical, more capable of deciding before urgency decides for you. [S2]"
+        ],
+        "takeaway": "Lead by making the hard choice earlier than usual.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf#page=1"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Cold is a hazard, not a mood.",
+        "title": "Field Notes: recognize the hazard before it ranks you",
+        "summary": "OSHA and NIOSH both treat cold stress as a real occupational hazard, and the hierarchy of controls gives you the order to think in before conditions get ugly.",
+        "paragraphs": [
+          "OSHA defines the hierarchy of controls from most effective to least effective: elimination, substitution, engineering controls, administrative controls, and PPE. That order matters because it stops the conversation from beginning with gloves and ending there; PPE is the last line, not the plan. [S2]",
+          "OSHA\u2019s cold-stress guidance says employers have a duty under the OSH Act to protect workers from recognized cold hazards, and that risk rises with wind speed; OSHA also notes that support activities for oil and gas operations are among the affected work types. NIOSH adds the practical habits: warm break areas, cold-stress training, avoidance of extreme cold when possible, and monitoring your own condition and your coworkers\u2019. [S3][S4]",
+          "For a North Slope-minded lens, the field application is straightforward: build the job around recognition, escalation, and recovery, not bravado. If cold, wind, and fatigue start compounding, the safe move is to treat those as changing hazard conditions and use the site\u2019s procedures and controls rather than improvising around them. [S2][S3][S4]"
+        ],
+        "takeaway": "Use hierarchy, not heroics, when cold stress is in play.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Identifying Hazard Control Options: The Hierarchy of Controls",
+            "https://www.osha.gov/sites/default/files/Hierarchy_of_Controls_02.01.23_form_508_2.pdf#page=1"
+          ],
+          [
+            "Winter Weather - Cold Stress | Occupational Safety and Health Administration",
+            "https://www.osha.gov/winter-weather%2Fcold-stress?utm_source=openai"
+          ],
+          [
+            "Cold Stress and Workers | Cold Stress | CDC",
+            "https://www.cdc.gov/niosh/cold-stress/about/?CDC_AAref_Val=https%3A%2F%2Fwww.cdc.gov%2Fniosh%2Ftopics%2Fcoldstress%2Fdefault.html%3Futm_medium%3Demail%26utm_source%3Dgovdelivery&utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Use the hierarchy of controls to frame cold-stress planning: look for elimination or substitution first, then engineering controls, then administrative controls, and keep PPE as the backup layer. In cold environments, watch for wind, fatigue, numbness, and reduced dexterity, and escalate through your site\u2019s procedures when conditions change. [S2][S3][S4]"
+          ],
+          [
+            "Question for the crew",
+            "What is the earliest sign on this site that tells us cold exposure is starting to outrun our controls?"
+          ],
+          [
+            "Leadership lens",
+            "Good HSE leadership is the habit of moving controls upstream before the crew starts improvising downstream."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "Astrology as reflection, astronomy as evidence.",
+        "title": "Waning gibbous, with the transit desk left blank",
+        "summary": "The Moon on 2026-12-26 sits between the full moon and last quarter, which makes waning gibbous the supported phase; planetary transits were not verified from the supplied authoritative sources.",
+        "paragraphs": [
+          "The U.S. Naval Observatory lists the full moon on 2026-12-24 and the last quarter on 2026-12-30, so 2026-12-26 falls in the waning gibbous interval by inference. That is the evidence-supported part. [S1]",
+          "For Cancer sun, Scorpio moon, and Cancer rising symbolism, this is a good night for release after intensity: keep what still works, loosen what is overfull, and let the room get quieter around the edges. Planetary-transit claims were unavailable from the supplied authoritative sources, so they remain unverified here. [S1]"
+        ],
+        "takeaway": "Let the phase name describe the feeling, not the physics.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=t&nump=5&submit=Get+Data"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "One rabbit hole worth keeping.",
+        "title": "Digital ruins are a design archive",
+        "summary": "GeoCities offers a compact rabbit hole: not nostalgia, but a study in how online spaces turn into archives once the platform dies.",
+        "paragraphs": [
+          "Computer History Museum\u2019s Deleted City framing is unusually rich because it treats a vanished web service as a ruin with structure. Theme neighborhoods, personal pages, and volunteer preservation efforts all show that the early web was not just content; it was a built environment with adjacency, mapping, and loss. [S14]",
+          "That makes the archive question bigger than web history. A digital ruin can teach designers and editors to value provenance, naming, and survivability as part of the aesthetic, not as afterthoughts. If something is worth making, it is worth making legible later. [S14]"
+        ],
+        "takeaway": "Build as though someone will need to find it after the platform is gone.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Deleted City - CHM",
+            "https://computerhistory.org/exhibits/deleted-city/"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Christmas in the Control Room",
     "dek": "A cobalt holiday edition for the people who still like their systems legible, their edits clean, and their leadership unsentimental.",
     "palette": [

@@ -1,5 +1,313 @@
 [
   {
+    "title": "Waning Gibbous, Clearer Edges",
+    "dek": "A cobalt dispatch on legibility, control, and the kind of leadership that removes friction before it asks for courage.",
+    "palette": [
+      "#08152F",
+      "#123A67",
+      "#2E5B8A",
+      "#7FA6C9",
+      "#DCE7F2"
+    ],
+    "colorName": "Vignelli Blue",
+    "word": "threshold",
+    "wordMeaning": "a point where one state gives way to another; in design and leadership, the place where clarity starts to matter more than momentum.",
+    "closing": "Make the thing easier to read before you ask it to be impressive.",
+    "challenge": [
+      "Strip one layout or slide down to the three elements that do the work.",
+      "In After Effects, animate type with position, opacity, and timing only—no decorative effects.",
+      "Write one control before the hazard meeting ends.",
+      "Notice one place where the room is asking for clarity, not more effort."
+    ],
+    "moon": {
+      "phase": "Waning gibbous",
+      "theme": "The light is still generous, but the emphasis shifts from arrival to refinement.",
+      "note": "NASA’s December 2026 skywatching guidance places the full moon on December 23, and the next quarter phase on December 30, putting December 28 in the waning gibbous interval."
+    },
+    "id": "2026-12-28",
+    "number": "029",
+    "date": "Monday, December 28, 2026",
+    "shortDate": "28 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 8,
+    "song": {
+      "name": "Spring (Love Me)",
+      "artist": "2hollis",
+      "note": "A current-catalog lane with clean forward motion—good for late edits, gym resets, and a night shift that needs momentum without glare.",
+      "url": "https://music.apple.com/us/artist/2hollis/1535847112?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Design that respects the eye",
+        "title": "Massimo Vignelli and the discipline of less",
+        "summary": "Massimo Vignelli remains the right anchor for a day about legibility: his MoMA record frames design as something that helps people understand and use a thing, and his subway-map work is a durable example of reduction without flattening meaning.",
+        "paragraphs": [
+          "MoMA identifies Vignelli as a designer across graphic design, furniture, and environmental systems, and the New York subway map remains the cleanest proof of his core method: reduce the system to what the user actually needs. That is not aesthetic minimalism as posture; it is legibility as ethics. [S1][S3]",
+          "The useful principle here is simple enough to apply tonight: remove everything that does not improve orientation. In a poster, interface, title card, or motion frame, if an element does not clarify hierarchy, it is likely charging rent without paying it. [S2][S3]",
+          "For a creatively restless reader, that is the productive constraint: make fewer decisions, but make them count harder. Vignelli’s work suggests that restraint is not a lack of imagination; it is an imagination that knows where the user’s attention actually lives. [S2][S3]"
+        ],
+        "takeaway": "Legibility is not a limitation on style; it is what lets style function at all.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Massimo Vignelli | MoMA",
+            "https://www.moma.org/artists/6155-massimo-vignelli?utm_source=openai"
+          ],
+          [
+            "Massimo Vignelli, Lella Vignelli. Stacking Dinnerware. 1964 | MoMA",
+            "https://www.moma.org/collection/works/4551?utm_source=openai"
+          ],
+          [
+            "Massimo Vignelli was a designer. He made all kinds of things. It’s easy to forget that everything made by humans has been designed, which means someone has thought about how a thing works and what it should look like. To Massimo, there wasn’t much difference between designing a city or a spoon: no matter what he was designing, he thought about what he was making, how people would use it, and why.",
+            "https://www.moma.org/d/pdfs/W1siZiIsIjIwMTkvMDcvMTAvMjQ2cWJhcHlhM19Nb01BX0dyZWF0X05ld19Zb3JrX1N1YndheV9NYXBfUFJFVklFVy5wZGYiXV0/MoMA%20Great%20New%20York%20Subway%20Map%20PREVIEW.pdf?sha=858eb833fe0c3157&utm_source=openai#page=3"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "After Effects with a spine",
+        "title": "Animate structure, not decoration",
+        "summary": "A practical motion exercise for this edition is to animate type so hierarchy is felt before ornament is even considered; the technique matches the system-first logic in Vignelli’s design thinking.",
+        "paragraphs": [
+          "Build a simple three-line title, then animate it with only position, scale, and opacity. Keep easing consistent, use one accent beat for arrival, and resist the temptation to “fix” weak structure with effects. The exercise is not about spectacle; it is about making hierarchy readable in motion. [S3]",
+          "Try this setup as a working drill: 1920×1080 comp, 24 fps, 5–7 seconds, one typeface, one accent color, and no more than two timing rhythms. Give the primary line the earliest entrance, keep secondary text slightly delayed, and leave enough quiet at the end for the frame to breathe. That pacing teaches the edit to think before it speaks. [S3]",
+          "If you want an editorial rule, use this: motion should clarify the system that already exists in the layout. When movement obscures hierarchy, it has become decoration; when it deepens hierarchy, it becomes structure. [S3]"
+        ],
+        "takeaway": "Animate the relationships between elements, not a pile of effects.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Massimo Vignelli was a designer. He made all kinds of things. It’s easy to forget that everything made by humans has been designed, which means someone has thought about how a thing works and what it should look like. To Massimo, there wasn’t much difference between designing a city or a spoon: no matter what he was designing, he thought about what he was making, how people would use it, and why.",
+            "https://www.moma.org/d/pdfs/W1siZiIsIjIwMTkvMDcvMTAvMjQ2cWJhcHlhM19Nb01BX0dyZWF0X05ld19Zb3JrX1N1YndheV9NYXBfUFJFVklFVy5wZGYiXV0/MoMA%20Great%20New%20York%20Subway%20Map%20PREVIEW.pdf?sha=858eb833fe0c3157&utm_source=openai#page=3"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Night-drive energy, no glare",
+        "title": "One clean lane: 2hollis and three nearby doors",
+        "summary": "The safest source-backed music lane is 2hollis’s current catalog, especially “Spring (Love Me),” which sits in the same forward-motion register as his 2026 releases on Apple Music.",
+        "paragraphs": [
+          "Apple Music lists 2hollis’s artist page with 2026 material including *Pirouette* and the tracks “Spring (Love Me),” “Hurt,” and “Warhorse.” For this edition, “Spring (Love Me)” is the cleanest fit: it has the lift, polish, and forward pull that suit an edit session or a gym reset without dragging the room into sentimentality. [S4]",
+          "Nearby doors from the same evidence set are still useful: if you want softer glow, Lana Del Rey’s “Video Games” remains a catalog anchor; if you want a brighter, more kinetic reset, Miley Cyrus’s “Flowers” stays in the lane of motion with clarity; and if you want a harder edge, Rauw Alejandro’s 2026 Apple Music presence suggests a polished, high-gloss current-catalog path. [S5][S6][S7]",
+          "The editorial note is to distinguish catalog from new release. Don’t pretend the old song is news, and don’t overstate the new one. Use the track for its texture: 2hollis here is not background; he is the room’s metronome. [S4][S5][S6][S7]"
+        ],
+        "takeaway": "Choose music for the state you need: forward, focused, and a little nocturnal.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "‎2hollis - Apple Music",
+            "https://music.apple.com/us/artist/2hollis/1535847112?utm_source=openai"
+          ],
+          [
+            "‎Lana Del Rey - Apple Music",
+            "https://music.apple.com/us/artist/lana-del-rey/464296584?utm_source=openai"
+          ],
+          [
+            "‎Miley Cyrus - Apple Music",
+            "https://music.apple.com/us/artist/miley-cyrus/137057909?utm_source=openai"
+          ],
+          [
+            "‎Rauw Alejandro - Apple Music",
+            "https://music.apple.com/us/artist/rauw-alejandro/1107186883?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Digital archaeology, not trend chasing",
+        "title": "The web as a provenance machine",
+        "summary": "The most durable internet rabbit hole in the source set is the early-web logic of archives, maps, and provenance—less meme, more method.",
+        "paragraphs": [
+          "If the internet is often treated as a stream of novelty, the better rabbit hole is how it preserves structure. MoMA’s Vignelli materials make that visible: design systems are archived not just as objects, but as ways of thinking about navigation, use, and public memory. [S1][S3]",
+          "That gives the subculture angle a real shape: provenance as a browsing habit. The old web, like a subway map, rewarded people who followed links as routes rather than consumed them as content. The pleasure was not endlessness; it was orientation. [S3]",
+          "For a reader who likes obscure corners, that is the actual treasure: not nostalgia, but traceability. The best archives do not merely save artifacts—they preserve the logic that made the artifacts discoverable in the first place. [S3]"
+        ],
+        "takeaway": "The web’s deepest interest is often not the meme but the map.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Massimo Vignelli | MoMA",
+            "https://www.moma.org/artists/6155-massimo-vignelli?utm_source=openai"
+          ],
+          [
+            "Massimo Vignelli was a designer. He made all kinds of things. It’s easy to forget that everything made by humans has been designed, which means someone has thought about how a thing works and what it should look like. To Massimo, there wasn’t much difference between designing a city or a spoon: no matter what he was designing, he thought about what he was making, how people would use it, and why.",
+            "https://www.moma.org/d/pdfs/W1siZiIsIjIwMTkvMDcvMTAvMjQ2cWJhcHlhM19Nb01BX0dyZWF0X05ld19Zb3JrX1N1YndheV9NYXBfUFJFVklFVy5wZGYiXV0/MoMA%20Great%20New%20York%20Subway%20Map%20PREVIEW.pdf?sha=858eb833fe0c3157&utm_source=openai#page=3"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visibility is never neutral",
+        "title": "Marvel’s best recurring problem: who gets seen, and at what cost?",
+        "summary": "With no new primary Marvel update in the source set, the stable lens is character-level analysis: Marvel stories repeatedly turn visibility into a burden, a weapon, or an ethical test.",
+        "paragraphs": [
+          "The strongest Marvel question is not whether a character is powerful, but what their power does to how they are seen. That is why figures like Spider-Man, the Fantastic Four, and the Silver Surfer keep returning to visibility as a problem rather than a trophy: being noticed can protect, expose, or isolate. [S12]",
+          "That dynamic is useful beyond comics because it mirrors leadership under pressure. Visibility is not automatically authority, and it is not automatically safety. Sometimes the character with the largest spotlight has the least freedom to choose the shape of the story. [S12]",
+          "So the Marvel reading for this edition is simple: ask what the frame does to the person inside it. The best character work in the line often comes from tension between public role and private cost. [S12]"
+        ],
+        "takeaway": "In Marvel, visibility is a force field, not a reward.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "What's Up: December 2026 Skywatching Tips from NASA - NASA Science",
+            "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/?linkId=1048651153"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Virtue before verdict",
+        "title": "What habit is this decision training?",
+        "summary": "Practical wisdom is the right humanities frame for a late-December edition because it keeps judgment tied to habit, not abstraction.",
+        "paragraphs": [
+          "Virtue ethics asks a better question than “What works?” or “What wins?” It asks what kind of person this choice is training you to become. That matters because repeated decisions do not just solve problems; they shape character. [S3]",
+          "The question worth carrying today is plain: what habit is this decision training? If the answer is speed at the cost of discernment, or confidence at the cost of listening, then the decision is already larger than the task in front of you. [S3]",
+          "This is where design and ethics overlap. A clear system makes good action easier to repeat, while a muddy system trains improvisation under strain. Practical wisdom is less about perfect answers than about building the conditions where good answers are easier to see. [S3]"
+        ],
+        "takeaway": "You become partly by what you practice deciding.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Massimo Vignelli was a designer. He made all kinds of things. It’s easy to forget that everything made by humans has been designed, which means someone has thought about how a thing works and what it should look like. To Massimo, there wasn’t much difference between designing a city or a spoon: no matter what he was designing, he thought about what he was making, how people would use it, and why.",
+            "https://www.moma.org/d/pdfs/W1siZiIsIjIwMTkvMDcvMTAvMjQ2cWJhcHlhM19Nb01BX0dyZWF0X05ld19Zb3JrX1N1YndheV9NYXBfUFJFVklFVy5wZGYiXV0/MoMA%20Great%20New%20York%20Subway%20Map%20PREVIEW.pdf?sha=858eb833fe0c3157&utm_source=openai#page=3"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Leadership that lowers the temperature",
+        "title": "Be the person who writes the control early",
+        "summary": "The becoming note for this edition is operational: the leader people trust is the one who surfaces the control before the situation gets theatrical.",
+        "paragraphs": [
+          "OSHA’s hazard-prevention guidance emphasizes identifying hazards, implementing controls, and checking whether those controls keep working. That is the real leadership move here: do not wait for the room to become brave; make the exposure smaller first. [S8]",
+          "NIOSH’s hierarchy of controls is the backbone of the idea. Elimination and substitution sit above engineering controls, administrative controls, and PPE because the highest-value move is to remove the hazard where possible, not simply ask people to manage around it. [S9]",
+          "So the developmental challenge is not motivational. It is procedural. Write the control early, ask what can be engineered out, and leave heroics as the exception rather than the operating plan. [S8][S9]"
+        ],
+        "takeaway": "Competence shows up early, before the crisis forces the question.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/NIOSH/Topics/Hierarchy/Default.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Field Notes from the cold side",
+        "title": "Hierarchy before heroics",
+        "summary": "A grounded HSE note for Arctic work: control hazards with the hierarchy of controls, then check whether the controls still hold when winter weather and fatigue arrive together.",
+        "paragraphs": [
+          "NIOSH states that the hierarchy of controls ranks hazard controls from most to least effective, starting with elimination and substitution, then engineering controls, administrative/work-practice controls, and finally PPE. OSHA’s hazard-prevention guidance aligns with that structure and adds that controls should be tracked, inspected, and maintained after implementation. [S9][S8]",
+          "For winter-weather work, OSHA says employers must prevent illness, injury, and fatalities in winter conditions and should train workers on hazards and use engineering controls and safe work practices. OSHA also notes it does not have a specific cold-environment standard, so the obligation is to recognize and control hazards that exist on the jobsite rather than wait for a special rule to appear. [S10]",
+          "Incident learning belongs in the same frame. OSHA’s incident-investigation guidance emphasizes root causes, not blame, and says near misses matter because they reveal weaknesses before they become injuries. That is especially important in remote or Arctic conditions, where a small miss can become an expensive one fast. [S11]"
+        ],
+        "takeaway": "The safest shift is engineered, not improvised.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ],
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/NIOSH/Topics/Hierarchy/Default.html?utm_source=openai"
+          ],
+          [
+            "Winter Weather - Preparedness | Occupational Safety and Health Administration",
+            "https://www.osha.gov/winter-weather%2Fpreparedness?utm_source=openai"
+          ],
+          [
+            "obis.osha.gov",
+            "https://obis.osha.gov/dcsp/products/topics/incidentinvestigation/?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Before the shift gets busy, ask where the hazard can be removed, reduced, or isolated before PPE is asked to carry the whole burden. In cold conditions, verify that the control still works when visibility drops, gloves slow dexterity, and the day gets longer than the plan."
+          ],
+          [
+            "Question for the crew",
+            "What control can we remove, redesign, or lock in before we ask people to compensate?"
+          ],
+          [
+            "Leadership lens",
+            "The best safety leadership is quiet: it lowers exposure early, then checks that the fix survives real weather, real fatigue, and real work."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "Astrology as atmosphere, not fact",
+        "title": "Waning gibbous, with the transit desk left blank",
+        "summary": "NASA’s December 2026 guidance places the full moon on December 23, and the next quarter phase on December 30, making December 28 a waning gibbous night; no specific planetary transit was cleanly extractable from the authoritative sources in this pass.",
+        "paragraphs": [
+          "NASA’s December 2026 skywatching guidance says the Full Moon occurred on December 23, 2026, and NASA’s lunar tools and sky-events calendar are the authoritative references for moon phases and planetary events. That places December 28 in the waning gibbous interval rather than near a full peak. [S12][S13][S14]",
+          "Symbolically, the waning gibbous fits a late-December mood: the room is still bright, but the point is no longer arrival. It is refinement, sorting, and noticing what remains after the obvious has already happened. Astrology here is only a reflective language, not a claim of scientific prediction. [S12][S13]",
+          "A specific planetary transit for the date was not reliably extractable from the accessible authoritative pages in this research pass, so the transit desk is left blank rather than filled with guesswork. That is the correct editorial move when evidence is incomplete. [S14]"
+        ],
+        "takeaway": "Not every sky detail should be forced; some nights are for clean observation.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "What's Up: December 2026 Skywatching Tips from NASA - NASA Science",
+            "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/?linkId=1048651153"
+          ],
+          [
+            "NASA's Daily Moon Guide",
+            "https://science.nasa.gov/moon/daily-moon-guide/"
+          ],
+          [
+            "NASA - SKYCAL - Sky Events Calendar",
+            "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?month="
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole with a spine",
+        "title": "The subway map as an ethics of attention",
+        "summary": "The deepest rabbit hole here is Vignelli’s subway-map logic: a design archive where public navigation, restraint, and meaning all have to survive the same system.",
+        "paragraphs": [
+          "Vignelli’s subway-map work is worth returning to because it makes a rare argument: clarity is not the enemy of personality, but the condition that lets personality be useful. The map is not only a graphic object; it is a public promise about how to move through complexity. [S2][S3]",
+          "That makes it a surprisingly rich archive for a creatively restless reader. The map sits at the intersection of information design, urban memory, and human behavior—an interface that must be reliable before it can be admired. In that sense, it is a better model for editorial systems than almost any moodboard. [S2][S3]",
+          "If you want the practical payoff, it is this: every system you build teaches someone how to behave inside it. The subway map’s genius is that it treats wayfinding as a moral act of service, not a stylistic flex. [S2][S3]"
+        ],
+        "takeaway": "The best archives do more than preserve style; they preserve a way of thinking clearly.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Massimo Vignelli, Lella Vignelli. Stacking Dinnerware. 1964 | MoMA",
+            "https://www.moma.org/collection/works/4551?utm_source=openai"
+          ],
+          [
+            "Massimo Vignelli was a designer. He made all kinds of things. It’s easy to forget that everything made by humans has been designed, which means someone has thought about how a thing works and what it should look like. To Massimo, there wasn’t much difference between designing a city or a spoon: no matter what he was designing, he thought about what he was making, how people would use it, and why.",
+            "https://www.moma.org/d/pdfs/W1siZiIsIjIwMTkvMDcvMTAvMjQ2cWJhcHlhM19Nb01BX0dyZWF0X05ld19Zb3JrX1N1YndheV9NYXBfUFJFVklFVy5wZGYiXV0/MoMA%20Great%20New%20York%20Subway%20Map%20PREVIEW.pdf?sha=858eb833fe0c3157&utm_source=openai#page=3"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Blue Hour Edition — 2026-12-26",
     "dek": "A waning-gibbous dispatch for the in-between hours: reduce the system, move the type with intent, and keep the cold from becoming the boss of the shift.",
     "palette": [

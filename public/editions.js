@@ -1,5 +1,297 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "The Grid Remembers",
+    "dek": "A cobalt-field edition for December 29: structure before decoration, motion before polish, and the kind of control that still works when the weather does not.",
+    "palette": [
+      "#08152F",
+      "#123A67",
+      "#2F5DA8",
+      "#6E8CCF",
+      "#DCE7F7"
+    ],
+    "colorName": "cobalt midnight grid",
+    "word": "provenance",
+    "wordMeaning": "the trail that explains where something came from, and why it should be trusted",
+    "closing": "Build the frame so the next version can survive it. Then keep the light low and the controls visible.",
+    "challenge": [
+      "Replace one decorative choice with a structural one today: spacing, hierarchy, or alignment.",
+      "Build a 10-second text move in After Effects using keyframes first, then add easing and motion blur.",
+      "Find one internet artifact whose trail of links matters more than its surface.",
+      "In one crew decision, name the control you would choose first if nobody were watching."
+    ],
+    "moon": {
+      "phase": "waning gibbous",
+      "theme": "releasing, refining, and making the last pass count",
+      "note": "For December 29, 2026, the verified lunar references place the Moon between the December 23 Full Moon and the December 30 Third Quarter, so waning gibbous is the best calendar-based reading."
+    },
+    "id": "2026-12-29",
+    "number": "030",
+    "date": "Tuesday, December 29, 2026",
+    "shortDate": "29 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 7,
+    "song": {
+      "name": "Flowers",
+      "artist": "Miley Cyrus",
+      "note": "A catalog anchor with a clean, self-possessed pulse\u2014good for late edits, a reset set, or the moment when you want forward motion without theatrical strain.",
+      "url": "https://music.apple.com/us/song/1702906535?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Structure is a form of mercy.",
+        "title": "Swiss grid thinking still earns its keep",
+        "summary": "Josef M\u00fcller-Brockmann remains useful because the grid is not nostalgia; it is a way to make content change without breaking the whole system.",
+        "paragraphs": [
+          "M\u00fcller-Brockmann\u2019s work is still a clean argument for starting with structure that can survive content changes. The point is not austerity for its own sake. It is a hierarchy that can hold as the page, screen, or format shifts around it.",
+          "The practical lesson is easy to use: let the grid carry the first pass of meaning. If the layout already knows where emphasis belongs, you can spend your energy on tone, not rescue operations.",
+          "That is why Swiss order keeps returning in motion design, editorial systems, and even in industrial communication: it reduces friction before anyone starts adding style."
+        ],
+        "takeaway": "Build the frame first; decoration should answer the structure, not replace it.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "syjmb.foundation",
+            "https://syjmb.foundation/en/josef-mueller-brockmann/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Start simple. Finish with feel.",
+        "title": "Animate text like it has a job",
+        "summary": "Adobe\u2019s own text-animation guidance points to a practical workflow: animate with keyframes or text animators first, then refine with easing and motion blur.",
+        "paragraphs": [
+          "The cleanest After Effects move is usually not the cleverest one. Adobe\u2019s tutorials emphasize animating text with keyframes, text properties, and the Animate Text menu. That gives you a stable spine before you start adding nuance.",
+          "A useful drill: animate a short title from off-screen to rest in 10 seconds or less. Keep the first pass mechanical, then add easing so the movement resolves naturally. Finish with motion blur if the move needs to feel less digital and more physical.",
+          "The exercise is the point: if the motion works while stripped down, it will probably hold up in the final piece. If it only works once you decorate it, the move was never stable."
+        ],
+        "takeaway": "Design the motion in layers: structure, timing, then feel.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Adobe Learn - Learn After Effects - Animate text in After Effects",
+            "https://www.adobe.com/learn/after-effects/web/creating-animating-text?utm_source=openai"
+          ],
+          [
+            "Adobe Learn - Learn After Effects - Add, edit, and animate text",
+            "https://www.adobe.com/learn/after-effects/web/add-edit-animate-text?ntd=1&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late light, low glare.",
+        "title": "A catalog lane for reset energy",
+        "summary": "Miley Cyrus\u2019s \u201cFlowers\u201d gives the edition a self-possessed, forward-moving pulse, with two nearby catalog doors for readers who want the same lane but a different texture.",
+        "paragraphs": [
+          "The main pick is Miley Cyrus \u2014 \u201cFlowers.\u201d It is a catalog track with enough lift to work for a late edit, a gym reset, or a night shift that needs motion without chaos. The song\u2019s confidence makes it fit this edition\u2019s theme of controlling your own frame.",
+          "Nearby doors: Cuco\u2019s \u201cTime Machine\u201d for softer glide, and The Hellp\u2019s \u201cHere I Am\u201d for sharper voltage. Together they sketch a narrow but useful corridor: late-night, reflective, and built for momentum rather than spectacle.",
+          "If you want the edit to stay focused, this is the lane: clean vocal presence, strong pulse, and a mood that does not collapse into background noise."
+        ],
+        "takeaway": "Choose music that supports the frame instead of competing with it.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eFlowers - Song with Lyrics by Miley Cyrus - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1702906535?utm_source=openai"
+          ],
+          [
+            "\u200eTime Machine - Song by Cuco - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1620992696?utm_source=openai"
+          ],
+          [
+            "\u200eHere I Am - Song by The Hellp - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1845205471?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "The web used to have neighborhoods.",
+        "title": "Webrings and the old art of finding your way",
+        "summary": "Before feeds did the sorting, webrings made the internet feel like a set of human-made trails: linked sites, local trust, and visible pathways.",
+        "paragraphs": [
+          "The early web\u2019s discovery logic was more manual than modern search or recommendations. Computer History Museum materials on the web\u2019s development point to a world of associative trails: links that let people move through related places by curiosity rather than algorithm.",
+          "That is why webrings matter as a subculture. They were not just navigation. They were provenance in motion: a visible statement that this site belongs to a neighborhood of related sites, not a feed.",
+          "For anyone who edits, archives, or curates, that older model still teaches something valuable. Discovery gets better when the route is legible."
+        ],
+        "takeaway": "A good trail is part of the artifact.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Networking & The Web | Timeline of Computer History | Computer History Museum",
+            "https://www.computerhistory.org/timeline/networking-the-web/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visibility is never neutral.",
+        "title": "Silver Surfer as a problem of seeing",
+        "summary": "Marvel\u2019s own reading list frames Silver Surfer and Galactus through heraldry, power, and mediated visibility: the one who announces a force larger than himself.",
+        "paragraphs": [
+          "Marvel identifies *Fantastic Four (1961) #48* as the first appearance of Silver Surfer and Galactus, and describes Galactus as the Devourer of Worlds who empowers heralds. That relationship is inherently visual: the herald is seen before the force behind him is understood.",
+          "That makes Silver Surfer useful as a character study. He is not just a sci-fi icon; he is a figure whose visibility carries responsibility. He appears, but he is not the endpoint. He delivers a message whose scale overwhelms him.",
+          "For readers who think in images, this is the core tension: when does being visible become service, and when does service become sacrifice?"
+        ],
+        "takeaway": "In Marvel terms, the herald is never only a costume; he is a role with a cost.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Character is a daily craft.",
+        "title": "Virtue ethics asks what your choices are teaching",
+        "summary": "Virtue ethics is less interested in isolated moves than in the person those moves are making you into.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy describes virtue ethics as centering character, motives, moral wisdom, friendship, emotions, and the question of what kind of person one should be. That means the moral question is not only, \u201cWas this action correct?\u201d but also, \u201cWhat habit did it train?\u201d",
+          "This is why the framework fits leadership so well. A decision made under pressure is never just operational; it becomes a rehearsal for future instincts. Repetition shapes judgment.",
+          "The sharper question, then, is not whether you can justify a one-off exception. It is whether you are building a character that can be trusted when the room gets difficult."
+        ],
+        "takeaway": "Ethics is not only about outcomes; it is about the habits that produce them.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Small repetitions shape the person.",
+        "title": "Write the control early",
+        "summary": "A grounded challenge for ambition: stop waiting for the heroic moment and begin with the control that makes the rest of the work possible.",
+        "paragraphs": [
+          "If virtue ethics is right, the repeatable action matters more than the dramatic gesture. So the challenge is not \u201cbe fearless.\u201d It is more practical: become the person who writes the control early, before everyone else has talked themselves into improvisation.",
+          "That habit changes how teams move. It creates a bias toward clarity, documentation, and shared expectations. It also makes your future self easier to trust, because you are reducing the number of times you have to rescue your own process.",
+          "This is the kind of ambition that lasts: not intensity for its own sake, but a pattern of decisions that quietly becomes leadership."
+        ],
+        "takeaway": "The person you become is built from the controls you choose first.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Arctic work rewards the person who plans ahead.",
+        "title": "Hierarchy before heroics",
+        "summary": "OSHA and NIOSH both support the same basic order: eliminate or isolate hazards first, then engineer, then administrate, and only then rely on PPE.",
+        "paragraphs": [
+          "For industrial construction HSE, the authoritative frame is the hierarchy of controls: elimination, substitution, engineering controls, administrative or work-practice controls, and PPE last. NIOSH presents that order clearly, and OSHA\u2019s hazard-prevention guidance emphasizes selecting controls from primary sources, checking effectiveness, and maintaining them.",
+          "In Arctic conditions, that order matters because weather can amplify every weak assumption. If a hazard can be removed or isolated, that is stronger than asking workers to outlast it. PPE still matters, but it is the last line, not the plan.",
+          "OSHA also uses the language of prioritizing the worst risks first. That is a useful leadership lens: do not let the loudest hazard outrank the most severe one just because it is more visible or easier to talk about."
+        ],
+        "takeaway": "Solve for removal or isolation first; treat PPE as a backstop, not the strategy.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ],
+          [
+            "Safety Management - Hazard Prevention and Control | Occupational Safety and Health Administration",
+            "https://www.osha.gov/safety-management/hazard-prevention?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Before the shift, ask which hazard can be eliminated, isolated, or engineered out before the crew ever depends on PPE. In cold, dark, windy conditions, prioritize the control that removes exposure rather than the one that only asks people to endure it. Verify the control is maintained and still effective after the weather changes."
+          ],
+          [
+            "Question for the crew",
+            "Which control did we choose first, and what are we still relying on only because the stronger control was not possible?"
+          ],
+          [
+            "Leadership lens",
+            "Write the control early, rank the worst hazard first, and make the safer choice the easiest one to repeat."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "The sky is a calendar, not a prophecy.",
+        "title": "Waning gibbous, with transit data left blank",
+        "summary": "The verified lunar data place December 29, 2026 between Full Moon on December 23 and Third Quarter on December 30, which makes the Moon waning gibbous.",
+        "paragraphs": [
+          "For December 29, 2026, the date-specific lunar references support a waning gibbous reading. That is an inference from the phase table, not a separately labeled phase entry.",
+          "NASA\u2019s Daily Moon Guide is the primary reference point, with the dated phase table providing the calendar context. The result is enough for a precise edition note without pretending there is more certainty than the source supports.",
+          "No reliable transit placement for that date surfaced in the supplied sources, so the responsible move is to leave the transit desk blank rather than invent a sky story. Astrology here stays symbolic: a way to reflect, not predict."
+        ],
+        "takeaway": "Use the moon as a symbol of timing and release, not as a claim about fate.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Moon Phases 2026 \u2013 Lunar Calendar",
+            "https://www.timeanddate.com/moon/phases/"
+          ],
+          [
+            "NASA's Daily Moon Guide",
+            "https://science.nasa.gov/moon/daily-moon-guide/"
+          ],
+          [
+            "NASA - SKYCAL - Sky Events Calendar",
+            "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?cal=2026"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A rabbit hole with a trail marker.",
+        "title": "The associative trail as an editorial ethic",
+        "summary": "The early web\u2019s link culture offers a model for curation that is slower, clearer, and more human than feed logic.",
+        "paragraphs": [
+          "The Computer History Museum\u2019s account of the web\u2019s development helps explain why the early internet felt navigable in a different way: the links themselves were the argument. You moved from place to place through visible human choices.",
+          "That makes the associative trail more than a nostalgia object. It is an editorial method. If a page, playlist, archive, or motion system exposes its references cleanly, it gives the audience agency instead of hiding the route.",
+          "For a reader who likes design systems, Marvel, music lanes, and safety culture, the lesson is oddly consistent: the best systems do not just deliver content. They show their structure well enough that trust can be earned, not assumed."
+        ],
+        "takeaway": "Good curation leaves breadcrumbs on purpose.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Networking & The Web | Timeline of Computer History | Computer History Museum",
+            "https://www.computerhistory.org/timeline/networking-the-web/?utm_source=openai"
+          ],
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "syjmb.foundation",
+            "https://syjmb.foundation/en/josef-mueller-brockmann/?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Waning Gibbous, Clearer Edges",
     "dek": "A cobalt dispatch on legibility, control, and the kind of leadership that removes friction before it asks for courage.",
     "palette": [

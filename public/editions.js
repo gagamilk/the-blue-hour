@@ -1,5 +1,289 @@
 window.BLUE_HOUR_EDITIONS = [
   {
+    "title": "Blue Hour Edition \u2014 December 30, 2026",
+    "dek": "A cobalt issue on grids, visibility, and the discipline of choosing the higher control before the night gets loud.",
+    "palette": [
+      "#08152F",
+      "#123A63",
+      "#2A5D8F",
+      "#6FA3C8",
+      "#D7E7F5"
+    ],
+    "colorName": "Midnight Cobalt",
+    "word": "apercu",
+    "wordMeaning": "A brief glimpse or partial view\u2014useful when you need to see enough to choose, not enough to get distracted.",
+    "closing": "Choose the structure that outlives the mood.",
+    "challenge": [
+      "Tighten one headline using only hierarchy, not decoration.",
+      "Build a two-stage text reveal in After Effects and test it with motion blur.",
+      "Queue one song from a catalog anchor and one from a current-catalog lane, then compare the emotional temperature.",
+      "Write one hazard control before the exposure becomes the default way of working."
+    ],
+    "moon": {
+      "phase": "Last Quarter",
+      "theme": "Release and recalibration",
+      "note": "USNO lists Last Quarter for 2026-12-30 at 18:59 UT; that same phase is also called Third Quarter in some skywatching references."
+    },
+    "id": "2026-12-30",
+    "number": "031",
+    "date": "Wednesday, December 30, 2026",
+    "shortDate": "30 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 7,
+    "song": {
+      "name": "Summertime Sadness",
+      "artist": "Lana Del Rey",
+      "note": "A catalog anchor with slow-glow momentum: good for a late edit, a reset set, or a walk home when you want atmosphere without drag.",
+      "url": "https://music.apple.com/us/album/summertime-sadness/493341469?i=493341575&utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "Structure first, then voltage.",
+        "title": "M\u00fcller-Brockmann still knows how to hold a page together",
+        "summary": "Josef M\u00fcller-Brockmann remains a durable model for grid-led design because his work and teaching were rooted in constructive principles and strict functional criteria.",
+        "paragraphs": [
+          "The Museum f\u00fcr Gestaltung Z\u00fcrich describes M\u00fcller-Brockmann as the most internationally recognized representative of Swiss graphic art and says his constructive principles shaped both his teaching and practice. That makes him more than a style reference; he is a working case for discipline as a design material. [S1]",
+          "A usable principle follows cleanly: stabilize the hierarchy with a strict grid, then let scale, spacing, and contrast do the expressive work. The point is not austerity for its own sake, but a system sturdy enough to carry tension without collapsing into noise. [S1]",
+          "For a restless editor or designer, that means the grid is not a cage. It is the thing that lets the page feel inevitable after the fact. [S1]"
+        ],
+        "takeaway": "Use structure to earn intensity; don\u2019t ask decoration to do the job of order.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "The teaching activities of Josef M\u00fcller-Brockmann | Museum f\u00fcr Gestaltung Z\u00fcrich",
+            "https://museum-gestaltung.ch/en/article/teaching-activities-josef-muller-brockmann?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "Make the type earn its entrance.",
+        "title": "A clean After Effects drill for text that doesn\u2019t fumble",
+        "summary": "Adobe\u2019s official guidance points to text animators, range selectors, and keyframes as the core workflow for animating type cleanly.",
+        "paragraphs": [
+          "Adobe\u2019s help docs recommend animating text with text animator groups and range selectors, accessed through Animation > Animate Text. That\u2019s the official spine of the technique: add structure first, then animate the property you actually need instead of layering on excess effects. [S2]",
+          "A practical drill: animate opacity from 0% to 100% with a range selector to create a two-stage reveal, then add motion blur to smooth the movement and soften the edges. Adobe\u2019s reference manual explicitly notes that motion blur can smooth animated text, which makes the result feel less mechanical without making it mushy. [S3]",
+          "If you want a clean walkthrough, Adobe Learn\u2019s \u201cAdd, edit, and animate text\u201d is the best companion reference. Use it as a checklist, then strip the idea back until the movement feels like one decision, not five. [S4]"
+        ],
+        "takeaway": "Animate the hierarchy of attention, not just the letters.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "After Effects",
+            "https://helpx.adobe.com/content/dam/help/en/pdf/after_effects_reference.pdf?as_campaign=prodesigntools&as_camptype=&as_channel=affiliate&as_source=partnerize&clickref=&mv=affiliate&mv2=pz&utm_source=openai#page=470"
+          ],
+          [
+            "Adobe Learn - Learn After Effects - Add, edit, and animate text",
+            "https://www.adobe.com/learn/after-effects/web/add-edit-animate-text?ntd=1&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night lane, no theatrical strain.",
+        "title": "One catalog anchor, three nearby doors",
+        "summary": "Lana Del Rey\u2019s \u201cSummertime Sadness\u201d is the anchor track, and the surrounding lanes lean toward soft-focus drift, restless polish, and current-catalog forward motion.",
+        "paragraphs": [
+          "**Song:** \u201cSummertime Sadness\u201d \u2014 Lana Del Rey. Apple Music lists it on *Born to Die* (2012), and it sits well as a late-edit track: slow enough to hold a room, strong enough to keep motion alive. [S5]",
+          "Nearby door one: Cuco\u2019s catalog is the soft-focus exit ramp. His Apple Music artist page is an easy place to start if you want something gentler and more suspended than a hard gym cue. [S6]",
+          "Nearby door two: Rauw Alejandro gives you the polished, restless lane. Apple Music\u2019s *VICE VERSA* page is the cleaner fit when you want the edit to move rather than haze. Nearby door three: 2hollis is the current-catalog edge, and Apple Music\u2019s source-supported listing for \u201csafe\u201d gives you a more contemporary pulse without leaving the source lane. [S7][S8]"
+        ],
+        "takeaway": "Choose the song by the kind of motion you need: glide, drive, or reset.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "\u200eApple\u00a0Music - Web Player",
+            "https://music.apple.com/us/album/summertime-sadness/493341469?i=493341575&utm_source=openai"
+          ],
+          [
+            "\u200eCuco - Apple Music",
+            "https://music.apple.com/us/artist/cuco/1457270880?utm_source=openai"
+          ],
+          [
+            "\u200eVICE VERSA - Album by Rauw Alejandro - Apple Music",
+            "https://music.apple.com/us/album/vice-versa/1596868386?utm_source=openai"
+          ],
+          [
+            "\u200esafe - Song with Lyrics by 2hollis - Apple\u00a0Music",
+            "https://music.apple.com/us/song/1803726531?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "A meme with a provenance trail.",
+        "title": "corecore and the afterlife of the edit",
+        "summary": "corecore is worth the rabbit hole because its history is messy in a way that actually teaches you something about platform culture.",
+        "paragraphs": [
+          "Know Your Meme traces corecore to earlier \u201c-core\u201d aesthetics, notes early Tumblr traces around 2020, and describes the term as later becoming associated with a TikTok video style. The interesting part is that the label arrives after the language is already moving. [S9]",
+          "That makes corecore a useful subculture to study if you care about provenance. It is not a single-origin meme so much as a name that catches up to a style drifting across platforms. [S9]",
+          "For an editor, that\u2019s a reminder: the best forms often look accidental from a distance, but they still have a history you can audit. [S9]"
+        ],
+        "takeaway": "Treat provenance as part of the aesthetic, not paperwork after the fact.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Corecore | Know Your Meme",
+            "https://knowyourmeme.com/memes/cultures/corecore?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visibility is never neutral.",
+        "title": "Silver Surfer as a problem of seeing",
+        "summary": "Marvel\u2019s official reading lists frame Silver Surfer as Galactus\u2019s enigmatic herald, which makes him a strong lens for looking at visibility, duty, and witness.",
+        "paragraphs": [
+          "Marvel identifies Fantastic Four #48 as the first appearance of Silver Surfer and Galactus, and Marvel\u2019s own wording casts Surfer as the \u201cenigmatic herald.\u201d That matters because the character is built around a paradox: he announces power while never fully belonging to it. [S10][S11]",
+          "The visual-analysis angle is straightforward. Silver Surfer is a body turned into signal\u2014bright, reflective, almost impossible to ignore\u2014yet the role he performs is still morally unstable. He is seen, but not necessarily free. [S11]",
+          "That tension is why he keeps working as a symbol: not just cosmic scale, but the burden of representing something larger than yourself while remaining legible to others. [S10][S11]"
+        ],
+        "takeaway": "Marvel\u2019s best cosmic characters are also problems of ethics and visibility.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Fantastic Four's First Major Villains | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2514/fantastic-fours-first-major-villains?utm_source=openai"
+          ],
+          [
+            "The Heralds of Galactus | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2511/the-heralds-of-galactus?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Character is the long game.",
+        "title": "Virtue ethics asks what your decisions are teaching",
+        "summary": "Stanford\u2019s account of virtue ethics centers character and stable disposition rather than isolated acts.",
+        "paragraphs": [
+          "The Stanford Encyclopedia of Philosophy defines virtue ethics as an approach that emphasizes character and virtue rather than duty or consequences, and it treats virtue as a stable trait of character. That framing shifts the question from \u201cWhat did I do?\u201d to \u201cWhat kind of person is this becoming?\u201d [S12]",
+          "That is why virtue ethics fits editorial work so well. Repeated choices train a posture: what you tolerate, what you sharpen, what you let slide, and what you make normal under pressure. [S12]",
+          "So the question for the day is not abstract. If virtue is a settled disposition, what habit is this decision training? [S12]"
+        ],
+        "takeaway": "A choice is rarely just a choice; it is rehearsal for the self.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Use the day to practice the self you want to keep.",
+        "title": "Become the person who writes the control early",
+        "summary": "A grounded challenge for ambition: don\u2019t wait for urgency to do the thinking for you.",
+        "paragraphs": [
+          "The hard habit is not courage in the dramatic sense. It is the quieter discipline of naming the control before the problem gets to define the response. That idea is aligned with virtue ethics because it treats repetition as character formation, not just efficiency. [S12]",
+          "Try this today: identify one choice you have been postponing, and write the first control that would make the situation safer, cleaner, or simpler. The point is to move from reactive competence to proactive judgment. [S12]",
+          "For leadership, this matters because people copy what you normalize. If you consistently write the control early, you teach the crew that order is a form of respect, not a slowdown. [S12]"
+        ],
+        "takeaway": "Leadership is often just the discipline of making the better option visible early.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "Start with removal, not bravado.",
+        "title": "Hierarchy before heroics",
+        "summary": "CDC/NIOSH says the hierarchy of controls is the preferred order for controlling workplace exposures, beginning with elimination and substitution.",
+        "paragraphs": [
+          "CDC/NIOSH states that the hierarchy of controls is the preferred order for controlling workplace exposures: elimination, substitution, engineering controls, administrative controls, and PPE. OSHA guidance matches that ordering in emphasizing controls that remove or reduce exposure at the source first. [S13]",
+          "For Arctic industrial work, the practical takeaway is simple: write the control early, before weather, fatigue, or schedule pressure turns PPE into the default answer. That is not a site-specific procedure; it is an application of the hierarchy\u2019s logic to a demanding environment. [S13]",
+          "Crew question: what higher-level control can remove the exposure instead of merely managing it? Leadership lens: the best HSE decision is often the one that makes the hazard less available to the shift in the first place. [S13]"
+        ],
+        "takeaway": "The strongest control is the one that keeps the exposure from becoming everyone\u2019s problem.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "Before the work starts, ask whether the hazard can be eliminated, substituted, or engineered out before you reach for PPE or administrative workarounds. Use the hierarchy as the discussion order, especially when weather, visibility, or fatigue make reactive fixes tempting."
+          ],
+          [
+            "Question for the crew",
+            "What higher-level control can remove the exposure instead of merely managing it?"
+          ],
+          [
+            "Leadership lens",
+            "Model the habit of naming the control early so the crew learns that prevention is a leadership skill, not a paperwork afterthought."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "The sky says: release, recalibrate, continue.",
+        "title": "Last Quarter, with transit data left blank",
+        "summary": "The moon phase is verified; the planetary transit call was not sourced cleanly enough to use.",
+        "paragraphs": [
+          "USNO lists the Moon at Last Quarter on 2026-12-30 at 18:59 UT. Some skywatching references call the same phase Third Quarter; the naming differs, but the geometry does not. [S14]",
+          "Planetary transit data for this date was not available in a reliable, editorially useful form from the authoritative sources checked, so it stays blank rather than becoming guesswork. [S15]",
+          "Symbolically, Cancer sun, Scorpio moon, Cancer rising reads like a private weather system: protective, intense, and not interested in performance for its own sake. Astrology remains a reflective language, not a scientific one. [S14][S15]"
+        ],
+        "takeaway": "Let the phase suggest release, not rush.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=t&nump=5&submit=Get+Data&utm_source=openai"
+          ],
+          [
+            "Topocentric Positions of Major Solar System Objects and Bright Stars",
+            "https://aa.usno.navy.mil/data/topocentric?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A label that arrives after the language moves.",
+        "title": "corecore as a provenance machine",
+        "summary": "The deep rabbit hole is not the meme itself, but the way the meme\u2019s name arrives after the visual habit has already spread.",
+        "paragraphs": [
+          "corecore is a clean deep-dive subject because its chronology is useful: Know Your Meme traces earlier aesthetic roots, then a later label that gathers a drifting visual language under one name. That delay between practice and naming is the whole lesson. [S9]",
+          "In editorial terms, corecore behaves like a provenance machine. It forces you to ask where an image-language came from, who first named it, and whether the label clarifies the work or just makes it easier to circulate. [S9]",
+          "That makes it a good reference point for anyone building video, moodboards, or motion systems from found material. The real question is not whether the style is coherent; it is whether the archive is honest about how coherence gets assembled. [S9]"
+        ],
+        "takeaway": "The best rabbit holes don\u2019t just show you a trend; they show you how naming catches up to culture.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Corecore | Know Your Meme",
+            "https://knowyourmeme.com/memes/cultures/corecore?utm_source=openai"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "The Grid Remembers",
     "dek": "A cobalt-field edition for December 29: structure before decoration, motion before polish, and the kind of control that still works when the weather does not.",
     "palette": [

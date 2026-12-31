@@ -1,5 +1,322 @@
 [
   {
+    "title": "Waning Crescent at the Edge of the Year",
+    "dek": "A cobalt dispatch on systems that hold, moves that clean up the frame, and the quiet discipline of writing the control before the weather, the workload, or the room gets loud.",
+    "palette": [
+      "#08152F",
+      "#123A63",
+      "#245D8A",
+      "#6E86A6",
+      "#D7E2F0"
+    ],
+    "colorName": "Midnight Cobalt",
+    "word": "phronesis",
+    "wordMeaning": "practical wisdom: the judgment that grows from habit, experience, and choosing well under pressure",
+    "closing": "Endings are useful when they strip the story down to what can actually be carried forward. Keep the line clean, keep the controls early, and let the year close without asking the room to perform more certainty than it has.",
+    "challenge": [
+      "Rewrite one recurring task so the control is obvious before the work starts.",
+      "Build a 12-second text animation using one animator and one range selector only.",
+      "Replace one feed habit with one human-curated link trail for a week.",
+      "Name one hazard you can remove, isolate, or redesign before relying on PPE."
+    ],
+    "moon": {
+      "phase": "Waning crescent",
+      "theme": "release, review, and the last clean pass",
+      "note": "USNO and NASA sources place December 31, 2026 just after the Last Quarter on December 30, so the sourced reading is waning crescent."
+    },
+    "id": "2026-12-31",
+    "number": "032",
+    "date": "Thursday, December 31, 2026",
+    "shortDate": "31 DEC 2026",
+    "cover": "botanical",
+    "coverCaption": "THE BLUE HOUR / ORIGINAL EDITORIAL ILLUSTRATION",
+    "minutes": 7,
+    "song": {
+      "name": "Spring (Love Me)",
+      "artist": "2hollis",
+      "note": "A current-catalog lane with clean forward motion—good for late edits, gym resets, and a night shift that needs momentum without glare.",
+      "url": "https://music.apple.com/us/artist/2hollis/1535847112?utm_source=openai"
+    },
+    "sections": [
+      {
+        "id": "creative",
+        "kicker": "A frame that thinks is more useful than a frame that shows off.",
+        "title": "Massimo Vignelli and the discipline of use",
+        "summary": "MoMA’s account of Massimo Vignelli is the cleanest evergreen anchor here: design as problem-solving across graphics, objects, and systems. The useful principle is not minimalism for its own sake, but information arranged for how people will move through it.",
+        "paragraphs": [
+          "MoMA describes Vignelli as a designer who worked across many kinds of things, and its subway-map material frames his thinking as something closer to navigation than ornament. That matters because it changes the question from “does this look finished?” to “can someone use this without friction?”",
+          "The practical takeaway is simple: let sequence, hierarchy, and purpose lead the composition. If the page, reel, or motion system gets harder to read when it gets prettier, the design is paying the wrong rent."
+        ],
+        "takeaway": "Design for use first; style should clarify the path, not replace it.",
+        "label": "Creative Direction",
+        "image": "botanical",
+        "links": [
+          [
+            "Massimo Vignelli | MoMA",
+            "https://www.moma.org/artists/6155-massimo-vignelli?utm_source=openai"
+          ],
+          [
+            "Massimo Vignelli was a designer. He made all kinds of things. It’s easy to forget that everything made by humans has been designed, which means someone has thought about how a thing works and what it should look like. To Massimo, there wasn’t much difference between designing a city or a spoon: no matter what he was designing, he thought about what he was making, how people would use it, and why.",
+            "https://www.moma.org/d/pdfs/W1siZiIsIjIwMTkvMDcvMTAvMjQ2cWJhcHlhM19Nb01BX0dyZWF0X05ld19Zb3JrX1N1YndheV9NYXBfUFJFVklFVy5wZGYiXV0/MoMA%20Great%20New%20York%20Subway%20Map%20PREVIEW.pdf?sha=858eb833fe0c3157&utm_source=openai#page=3"
+          ]
+        ]
+      },
+      {
+        "id": "motion",
+        "kicker": "The cleanest AE moves are usually the ones that expose their own structure.",
+        "title": "Animate text by giving it a job",
+        "summary": "Adobe’s official After Effects guidance points to a reliable drill: add a text animator, use a range selector, keyframe Offset or Start/End, and study presets with U/UU to see how they’re built. Start with opacity or position, then add motion blur if the movement needs softer edges.",
+        "paragraphs": [
+          "Build a text layer, choose Animation > Animate Text, and begin with Opacity from 0% to 100% so the structure stays legible. Then vary Character Offset or try a Wiggly selector to break the perfect machine feel without turning the layer into noise.",
+          "A good exercise is to animate a line of copy three ways: straight reveal, staggered reveal, and a slightly imperfect reveal with motion blur enabled. The point is to learn how selectors shape rhythm, not to stack effects until the comp starts sweating."
+        ],
+        "takeaway": "Use one animator, one selector, and one clear goal before adding texture.",
+        "label": "Motion & Mixed Media",
+        "image": "texture",
+        "links": [
+          [
+            "Animating text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html?utm_source=openai"
+          ],
+          [
+            "Animate text in After Effects",
+            "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation-examples/examples-resources-text-animation.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "music",
+        "kicker": "Late-night atmosphere, edit fuel, no theatrical drag.",
+        "title": "One current-catalog lane, three nearby doors",
+        "summary": "For 2026-12-31, the catalog anchor is 2hollis’ “Spring (Love Me),” which Apple Music lists on his 2026 release *Pirouette*. Nearby doors: The Hellp’s “Here I Am,” Cuco’s “Time Machine,” and Rauw Alejandro’s “Todo De Ti.”",
+        "paragraphs": [
+          "The anchor track gives you forward motion without glare: clean, quick, and good for the kind of edit where you want momentum but not sentimentality. That makes it the right kind of song for a year-end reset, especially if the room needs focus more than drama.",
+          "The nearby doors cover a useful range: The Hellp adds nocturnal voltage, Cuco brings reflective glide, and Rauw supplies a brighter club-pop counterweight. Together they sketch the same lane from three angles—gym energy, late-night atmosphere, and edit inspiration—without flattening the room into one mood.",
+          "If you want the playlist logic in one sentence: keep the pulse moving, but let the texture shift. That is usually enough to carry a long edit or a long night."
+        ],
+        "takeaway": "Choose one anchor, then one shade darker and one shade brighter around it.",
+        "label": "Underground Frequency",
+        "image": "sound",
+        "links": [
+          [
+            "‎2hollis - Apple Music",
+            "https://music.apple.com/us/artist/2hollis/1535847112?utm_source=openai"
+          ],
+          [
+            "‎Here I Am - Song by The Hellp - Apple Music",
+            "https://music.apple.com/us/song/1845205471?utm_source=openai"
+          ],
+          [
+            "‎Time Machine - Song by Cuco - Apple Music",
+            "https://music.apple.com/us/song/1620992696?utm_source=openai"
+          ],
+          [
+            "‎Todo De Ti - Single - Album by Rauw Alejandro - Apple Music",
+            "https://music.apple.com/us/album/todo-de-ti-single/1567154675?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "internet",
+        "kicker": "Before feeds, the web was a chain of hand-built doors.",
+        "title": "Webrings as a provenance machine",
+        "summary": "Webrings were a small but real internet subculture: a circular set of related sites linked with next/previous navigation. The historical value is not nostalgia alone; it’s discovery by human curation rather than by algorithmic feed.",
+        "paragraphs": [
+          "The provenance angle is what makes webrings still interesting. They turn the web into a navigable chain of choices—sites that declare their kinship openly, then hand you to the next page instead of trapping you in a platform loop.",
+          "That makes them useful as a model for editorial work too. A good ring does not pretend to be universal; it proves its taste by linking outward with intention. In that sense, it is both archive and argument."
+        ],
+        "takeaway": "Curation can be a path, not just a list.",
+        "label": "Internet Rabbit Hole",
+        "image": "portal",
+        "links": [
+          [
+            "Webring History: Social Media Before Social Media",
+            "https://tedium.co/2020/11/20/webring-history/?utm_source=openai"
+          ],
+          [
+            "Webring History",
+            "https://brisray.com/web/webring-history.htm?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "marvel",
+        "kicker": "Visibility is never neutral in Marvel; it is usually a cost.",
+        "title": "Daredevil, the problem of seeing well",
+        "summary": "Marvel’s Daredevil reading list supports a clean visual-ethics reading: Matt Murdock is defined by blindness and heightened perception, which makes observation itself part of the character’s moral load. The Silver Surfer adds a second angle: heraldhood, duty, and being sent ahead of catastrophe.",
+        "paragraphs": [
+          "Daredevil works here because the character turns limitation into a question of judgment. Seeing more is not the same as seeing well, and Marvel’s own framing lets that become a leadership problem as much as a superhero one.",
+          "The Silver Surfer broadens the issue: when you are the one sent ahead, visibility carries responsibility. You are not just witnessing the danger—you are announcing it, translating it, and deciding what the people behind you need to know.",
+          "That pairing gives you a strong editorial lens: perception without restraint can fail, and duty without clarity can fail just as hard. The better question is what kind of seeing serves the people who depend on it."
+        ],
+        "takeaway": "In Marvel, perception is rarely the whole answer; judgment is.",
+        "label": "The Multiverse",
+        "image": "comic",
+        "links": [
+          [
+            "Daredevil: Legacy | Reading Lists | Marvel Comics",
+            "https://latency.marvel.com/comics/discover/877/daredevil-legacy?utm_source=openai"
+          ],
+          [
+            "Fantastic Four's First Major Villains | Reading Lists | Marvel Comics",
+            "https://share.marvel.com/comics/discover/2514/fantastic-fours-first-major-villains?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "philosophy",
+        "kicker": "Virtue ethics is less about the rulebook than the person being formed by the rulebook.",
+        "title": "What habit is this decision training?",
+        "summary": "Stanford’s virtue-ethics entries emphasize character, flourishing, and practical wisdom over isolated acts. Aristotle’s framework matters because it treats judgment as something built through repeated practice rather than improvised in the moment.",
+        "paragraphs": [
+          "Virtue ethics asks what sort of person you are becoming through your choices. That is a better question than “did I technically comply?” when the work is messy, the stakes are real, and the situation will outlast one good intention.",
+          "Phronesis, or practical wisdom, is the key term because it keeps judgment tied to lived conditions. You do not become reliable by announcing that you value reliability; you become it by choosing, repeatedly, under pressure and with enough self-knowledge to notice what your habits are teaching.",
+          "The uncomfortable part is that the answer is often visible only after the pattern repeats. That is why the question matters: what habit is this decision training?"
+        ],
+        "takeaway": "Character is not a slogan; it is a pattern of rehearsed judgment.",
+        "label": "The Examined Life",
+        "image": "thought",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Ancient Ethical Theory",
+            "https://plato.stanford.edu/entries/ethics-ancient/?utm_source=openai"
+          ],
+          [
+            "Aristotle’s Ethics",
+            "https://plato.stanford.edu/entries/aristotle-ethics/index.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "becoming",
+        "kicker": "Big changes usually arrive disguised as tiny repetitions.",
+        "title": "Write the control early",
+        "summary": "The strongest grounded insight from the ethics sources is that good judgment is built, not improvised. The work of becoming is to choose one repeated action that trains the person you want to be, and make it small enough to survive fatigue, weather, and shift work.",
+        "paragraphs": [
+          "If you want a different self, stop waiting for a dramatic mood to authorize it. Pick one repeatable behavior—one note, one check, one cleanup, one handoff—and make it the first thing that happens when the day starts to wobble.",
+          "This is not heroics; it is conditioning. The habit you protect under low energy is usually the one that will stay available when the stakes rise. That is why the best growth plan is often the least glamorous one.",
+          "The year-end version is especially useful: write the control before the problem gets a vote. Once the control is visible, the rest of the work has less room to improvise its way into trouble."
+        ],
+        "takeaway": "Small, repeatable actions are how judgment becomes dependable.",
+        "label": "Becoming",
+        "image": "stairs",
+        "links": [
+          [
+            "Virtue Ethics",
+            "https://plato.stanford.edu/entries/ethics-virtue/?utm_source=openai"
+          ],
+          [
+            "Aristotle’s Ethics",
+            "https://plato.stanford.edu/entries/aristotle-ethics/index.html?utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "hse",
+        "kicker": "In Arctic work, the best control is the one you do not have to defend later.",
+        "title": "Hierarchy before heroics",
+        "summary": "NIOSH and OSHA both place elimination and substitution ahead of engineering controls, administrative controls, and PPE. For North Slope work, that means pushing hazard reduction into design, isolation, and method before leaning on gear alone; NOAA/NWS discussion for late December conditions also points to snow, wind, and frontal systems as active operational drivers.",
+        "paragraphs": [
+          "The authoritative rule is the hierarchy of controls: eliminate the hazard if you can, substitute if you can’t, then use engineering controls, administrative/work-practice controls, and finally PPE. OSHA and NIOSH are aligned on the structure, and OSHA emphasizes using higher-level controls where feasible rather than treating PPE as the first answer.",
+          "For Arctic or North Slope conditions, that means planning around cold exposure, wind, snow corridors, and changing visibility before the crew is already fighting them. The field discipline is to ask what can be removed, isolated, or redesigned at the source, because that is where risk drops fastest.",
+          "A practical reading for shift leadership: do not let a familiar hazard become a routine one. If the control only exists in the JHA, it is weaker than the one built into the work itself."
+        ],
+        "takeaway": "Design out the hazard first; PPE is the last line, not the first instinct.",
+        "label": "Field Notes / HSE",
+        "image": "field-context",
+        "links": [
+          [
+            "Hierarchy of Controls | CDC",
+            "https://www.cdc.gov/niosh/hierarchy-of-controls/about/?utm_source=openai"
+          ],
+          [
+            "AFG Area Forecast Discussion 432bde6a-a439-4c88-883e-0a840a6d78ec | National Weather Service",
+            "https://beta.weather.gov/tools/afd/afg/432bde6a-a439-4c88-883e-0a840a6d78ec/?utm_source=openai"
+          ]
+        ],
+        "fieldNotes": [
+          [
+            "Field application",
+            "For Arctic or North Slope work, use the hierarchy of controls to push hazard reduction into design, isolation, and work method before relying on PPE. That is the practical move when wind, snow, and cold can change the job faster than the crew can improvise."
+          ],
+          [
+            "Question for the crew",
+            "Where can we remove, isolate, or redesign the hazard before we talk about PPE?"
+          ],
+          [
+            "Leadership lens",
+            "Make the control visible early, and make the higher-order control the default discussion instead of the fallback."
+          ]
+        ]
+      },
+      {
+        "id": "celestial",
+        "kicker": "The year ends in a quieter lunar register than it began.",
+        "title": "Waning crescent, just after last quarter",
+        "summary": "USNO and NASA source the date as just after the Last Quarter on December 30, 2026, which places December 31 in the waning crescent phase. Planetary transit tables were not pinned from a clean primary source in this pass, so the moon is the reliable daily sky marker.",
+        "paragraphs": [
+          "The sourced reading for December 31, 2026 is waning crescent: the moon has passed last quarter and is on the way toward the next new moon. That gives the day a release-and-review feel rather than a peak or a push.",
+          "For a Cancer sun, Scorpio moon, Cancer rising symbolic reading, that’s a useful blend: water-sign sensitivity with less need to announce itself. Astrology here is reflection, not prediction, so treat it like weather for the inner room—suggestive, not scientific.",
+          "If you want a clean way to use it, think in terms of closure, trimming, and quiet preparation. The moon is not asking for a performance; it is asking for a final pass."
+        ],
+        "takeaway": "Waning crescent energy is about release, review, and a clean close.",
+        "label": "Celestial Forecast",
+        "image": "moon",
+        "links": [
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=t&nump=5&submit=Get+Data"
+          ],
+          [
+            "Dates of Primary Phases of the Moon",
+            "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=t&nump=12&utm_source=openai"
+          ],
+          [
+            "NASA - SKYCAL - Sky Events Calendar",
+            "https://eclipse.gsfc.nasa.gov/SKYCAL/SKYCAL.html?tab=2030&utm_source=openai"
+          ]
+        ]
+      },
+      {
+        "id": "deep-dive",
+        "kicker": "A good rabbit hole should change how you navigate, not just what you admire.",
+        "title": "The early web as a discovery engine",
+        "summary": "Webrings are a small but surprisingly rich rabbit hole: a pre-feed system of human-curated pathways that makes the web feel finite, local, and navigable. The deeper lesson is not just nostalgia; it is that discovery can be structured around trust, adjacency, and clear links instead of endless recommendation loops.",
+        "paragraphs": [
+          "What makes the webring interesting is its scale. It is tiny enough to be personal, but structured enough to create a recognizable map of related taste. That is why it still matters as a design and editorial idea: it makes discovery legible, and legibility is a form of care.",
+          "There is also an ethical angle. A ring assumes that a reader may want to arrive somewhere because a human placed the doorway there. That is a very different stance from the feed, where arrival is often the residue of engagement math rather than editorial judgment.",
+          "If you want the rabbit hole in one sentence: a webring is a provenance machine that turns browsing into affiliation. Once you notice that logic, it starts showing up everywhere—from zines to playlists to the way you build a folder of references."
+        ],
+        "takeaway": "Discovery gets better when the path has authorship.",
+        "label": "The Deep Dive",
+        "image": "atlas",
+        "links": [
+          [
+            "Webring History: Social Media Before Social Media",
+            "https://tedium.co/2020/11/20/webring-history/?utm_source=openai"
+          ],
+          [
+            "Webring History",
+            "https://brisray.com/web/webring-history.htm?utm_source=openai"
+          ],
+          [
+            "Massimo Vignelli | MoMA",
+            "https://www.moma.org/artists/6155-massimo-vignelli?utm_source=openai"
+          ],
+          [
+            "Massimo Vignelli was a designer. He made all kinds of things. It’s easy to forget that everything made by humans has been designed, which means someone has thought about how a thing works and what it should look like. To Massimo, there wasn’t much difference between designing a city or a spoon: no matter what he was designing, he thought about what he was making, how people would use it, and why.",
+            "https://www.moma.org/d/pdfs/W1siZiIsIjIwMTkvMDcvMTAvMjQ2cWJhcHlhM19Nb01BX0dyZWF0X05ld19Zb3JrX1N1YndheV9NYXBfUFJFVklFVy5wZGYiXV0/MoMA%20Great%20New%20York%20Subway%20Map%20PREVIEW.pdf?sha=858eb833fe0c3157&utm_source=openai#page=3"
+          ]
+        ]
+      }
+    ],
+    "mode": "ai"
+  },
+  {
     "title": "Blue Hour Edition — December 30, 2026",
     "dek": "A cobalt issue on grids, visibility, and the discipline of choosing the higher control before the night gets loud.",
     "palette": [
